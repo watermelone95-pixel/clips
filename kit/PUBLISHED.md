@@ -11,3 +11,4 @@
 | 2026-12-26 | Dancing Plague 1518 | Respawn_clips TikTok, All Around Clips TikTok | |
 | 2026-12-26 | Roy Sullivan, lightning 7 times | Respawn Clips YouTube | https://www.youtube.com/shorts/mxSjjIYSwew |
 | 2026-12-27 | Deer glow under ultraviolet light (trend: Univ. of Georgia deer study, in the news Dec 10-25, e.g. SciTechDaily Dec 25, WBAL Dec 22) | All Around Clips TikTok | sent |
+| 2026-12-27 | Al Michaels traded for Oswald the rabbit, 2006 (trend: 'Disney Oswald' trailer, Google Trends US Dec 26; AWN Dec 25) | Respawn Clips YouTube | https://www.youtube.com/shorts/37xDOslYXj8 |

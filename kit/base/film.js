@@ -114,7 +114,7 @@
   // close-up: the set goes out of focus behind one face
   function close(ctx, name, who, pose, expr, u, t, o = {}) {
     wide(ctx, name, o.bu ?? u, t, { drop: 0.6, ...o }, 0.3); soften(ctx, o.dark);
-    const p = Math.floor(t * 5) % 12 === 11 && expr !== 'shock' ? 11 : 0, sp = ART.sprite(who, pose, p, expr, [60, 20, 520, 760], 2.2), z = (1 + 0.035 * u) * (o.z || 1), j = expr === 'shock' ? 3 : 0, w = (WIDE ? 900 : 1210) * z, h = w * (760 / 520), cx = W / 2 + (o.x || 0) + Math.sin(t * 0.8) * 7 + U.noise1(t * 18, 1) * j, top = (WIDE ? (o.y ?? 400) - 330 : o.y ?? 470) + Math.sin(t * 1.9) * 6 + U.noise1(t * 18, 2) * j - (z - 1) * 260;
+    const p = Math.floor(t * 5) % 12 === 11 && expr !== 'shock' ? 11 : 0, sp = ART.sprite(who, pose, p, expr, WIDE ? [0, 20, 640, 760] : [60, 20, 520, 760], 2.2), z = (1 + 0.035 * u) * (o.z || 1), j = expr === 'shock' ? 3 : 0, w = (WIDE ? 1107.7 : 1210) * z, h = w * (760 / (WIDE ? 640 : 520)), cx = W / 2 + (o.x || 0) + Math.sin(t * 0.8) * 7 + U.noise1(t * 18, 1) * j, top = (WIDE ? (o.y ?? 400) - 330 : o.y ?? 470) + Math.sin(t * 1.9) * 6 + U.noise1(t * 18, 2) * j - (z - 1) * 260;
     ctx.save(); if (o.flip) { ctx.translate(W, 0); ctx.scale(-1, 1); } ctx.drawImage(sp, cx - w / 2, top, w, h); ctx.restore();
   }
   function bokeh(ctx, t, n, col, vy, size, seed) { for (let k = 0; k < n; k++) { const s = size * (0.5 + R(seed + k)), x = R(seed + k + 50) * W + Math.sin(t + k) * 40, y = ((R(seed + k + 90) * 2300 + t * vy * (0.6 + R(k))) % 2300) - 190, g = ctx.createRadialGradient(x, y, 0, x, y, s); g.addColorStop(0, col); g.addColorStop(0.55, col); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = g; ctx.fillRect(x - s, y - s, s * 2, s * 2); } }

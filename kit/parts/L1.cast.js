@@ -69,3 +69,6 @@
     { coat: '#d9b45a', trim: '#f4ead2', skin: '#edbf9f', hair: '#c98f4a', bob: 1, dress: 1, kid: 1 }, // 68 girl
     { coat: '#8a5a7a', trim: '#f4ead2', skin: '#8a5a3e', hair: '#1a1210', bob: 1, dress: 1, kid: 1 }, // 69 girl
     { coat: '#2f3f63', lapel: '#d0a13e', legs: '#26304a', long: 1, skin: '#dfb091', hair: '#e2ddd2', beard: 1, old: 1, tunic: 1, badge: 1, trim: '#d0a13e' }, // 70 the emperor
+    { coat: '#4a5a6b', lapel: '#d9a24c', legs: '#4a5a6b', skin: '#d9ab88', hair: '#8f877c', stache: 1, hat: 'cap', hatc: '#2f3d4b', tunic: 1, pocket: 1, trim: '#e6dcc4' }, // 71 port officer
+    { coat: '#8a7a5a', lapel: '#6b5d42', legs: '#4a4338', skin: '#d39c77', hair: '#cfc9bd', old: 1, hat: 'beret', hatc: '#4a4a30', hatb: '#e6dcc4', tie: '#7a2f2a' }, // 72 old soldier visiting
+    { beast: 'bear2', beret: 1, strap: 1 }, // 73 Corporal Wojtek

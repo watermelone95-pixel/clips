@@ -43,6 +43,15 @@ Look at final.png and at full-size frames of any shot you doubt. Post only if al
 | Respawn Clips YouTube (one real person per story) | youtube | 272920 |
 
 YouTube: public, not made for kids, category 27, title under 70 characters ending in #shorts. TikTok: caption with 4 or 5 hashtags, is_ai_generated true.
-Windsor needs a public link. Put finished videos on the `media` branch, which holds only the newest files:
-`cd kit/done && rm -rf .git && git init -q -b media && git add *.mp4 && git commit -qm media && git push -f https://github.com/watermelone95-pixel/clips media`
-Link: https://raw.githubusercontent.com/watermelone95-pixel/clips/media/FILE.mp4 (check it answers 200 with the full size first). Force-push only `media`, never `main`.
+Windsor needs a public link. Finished videos go on the `media` branch, which holds only the videos waiting to be posted (the user wants everything posted together once a day). A file must be under 100 MB.
+
+## Making now, posting later
+- `kit/QUEUE.json` on `main` lists every finished video that is not posted yet: [{"file": "name.mp4", "topic": "...", "channel": "...", "connector": "...", "account": "...", "title": "...", "description": "...", "caption": "...", "made": "date"}].
+- **Add to the queue** (from the clone; keeps the videos already waiting):
+  `rm -rf /tmp/media && mkdir /tmp/media && cd /tmp/media && git init -q -b media && (git fetch -q --depth 1 https://github.com/watermelone95-pixel/clips media && git checkout -q FETCH_HEAD -- . || true)`
+  Then delete any file there that is not in QUEUE.json, copy in the new ones from kit/done, and
+  `git add -A && git commit -qm media && git push -f https://github.com/watermelone95-pixel/clips media`
+  Update QUEUE.json, commit it and push `main`.
+- Link: https://raw.githubusercontent.com/watermelone95-pixel/clips/media/FILE.mp4 (check it answers 200 with the full size before posting).
+- **After a video is posted**, take it out of QUEUE.json and add it to PUBLISHED.md straight away, commit and push, so it can never be posted twice.
+- Force-push only `media`, never `main`.

@@ -21,7 +21,7 @@
     { coat: '#7a4c6a', trim: '#e6dcc4', skin: '#e4b996', hair: '#6a3d22', bob: 1, dress: 1, hat: 'cloche', hatc: '#5a3650', trim2: 1 }, // 20 lady passenger
     { coat: '#a8674a', trim: '#f0e4c8', skin: '#e4b996', hair: '#8a5a2c', bob: 1, dress: 1 }, // 21 mother
     { coat: '#5a6b52', lapel: '#4b5a44', legs: '#443c33', skin: '#d8a07a', hair: '#5a3a22', stache: 1, hat: 'cap', hatc: '#4a5644', tie: '#7a2f2a' }, // 22 father
-    { coat: '#f0e6d0', trim: '#c9dbe6', skin: '#edbf9f', hair: '#c98f4a', robe: 1, stole: '#dfe9ee', kid: 1 }, // 23 baby
+    { beast: 'baby' }, // 23 baby
     { coat: '#3d5a78', lapel: '#334c66', legs: '#334c66', skin: '#d39c77', hair: '#6b4a2c', stache: 1, hat: 'cap', hatc: '#2c4460', tunic: 1, badge: 1, pocket: 1, trim: '#e6dcc4' }, // 24 mailman
     { coat: '#c25a4a', trim: '#f4ead2', skin: '#edbf9f', hair: '#7a4a24', bob: 1, dress: 1, kid: 1 }, // 25 May
     { coat: '#5a5f7a', trim: '#e6dcc4', skin: '#dcb088', hair: '#d7d2c8', bob: 1, dress: 1, old: 1, glasses: 1 }, // 26 grandmother
@@ -61,3 +61,10 @@
     { coat: '#8a7a9a', trim: '#f0e4c8', skin: '#e2b391', hair: '#3a261b', bob: 1, dress: 1, old: 1 }, // 60 older woman
     { coat: '#7a6a52', lapel: '#69593f', legs: '#4a4338', skin: '#d6a07a', hair: '#8f877c', old: 1, stache: 1, hat: 'fedora', hatc: '#5a4a34', tie: '#5a2f2a' }, // 61 old man
     { coat: '#e9e0c9', cape: '#8f2a2c', stole: '#d0a13e', skin: '#dcae90', hair: '#e2ddd2', robe: 1, beard: 1, old: 1, hat: 'pope', hatc: '#efe6d0' }, // 62 Formosus alive
+    { coat: '#2f4358', lapel: '#26384a', legs: '#5a4634', shin: '#b98a54', peg: 1, skin: '#d8a07a', hair: '#8a4f2a', stache: 1, hat: 'cap', hatc: '#223244', tunic: 1, badge: 1, trim: '#e6dcc4' }, // 63 Jumper with wooden legs
+    { beast: 'baboon', cap: 1, vest: 1 }, // 64 Jack, official
+    { coat: '#8a5a3a', trim: '#e8b13c', skin: '#7a4e34', hair: '#120c0a', bob: 1, dress: 1, coif: 1 }, // 65 market woman
+    { coat: '#c9a868', lapel: '#b08f50', legs: '#6b4a34', skin: '#6b4430', hair: '#120c0a', tunic: 1, trim: '#e6dcc4', hat: 'fedora', hatc: '#a5813f' }, // 66 market man
+    { coat: '#4f7a94', lapel: '#416880', legs: '#6b5a43', skin: '#e4b48c', hair: '#6a3d22', tunic: 1, kid: 1, trim: '#f0e4c8' }, // 67 boy
+    { coat: '#d9b45a', trim: '#f4ead2', skin: '#edbf9f', hair: '#c98f4a', bob: 1, dress: 1, kid: 1 }, // 68 girl
+    { coat: '#8a5a7a', trim: '#f4ead2', skin: '#8a5a3e', hair: '#1a1210', bob: 1, dress: 1, kid: 1 }, // 69 girl

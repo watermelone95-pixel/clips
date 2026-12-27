@@ -102,10 +102,10 @@
   }
   // a real-looking rabbit sitting up and looking at you
   function rabbit(c, o, pose, p, { ell, shape, line }, expr) {
-    const a = (p / 12) * TAU, B = o.col || '#a07a55', D = '#6f5138', L = '#f0e2c8', w = Math.sin(a) * 6, y = -700, sh = expr === 'shock';
-    ell(0, -240, 205, 245, B, 8); ell(0, -210, 118, 195, L); for (const s of [-1, 1]) { ell(s * 118, -42, 92, 40, B, 7); ell(s * 46, -250, 34, 62, B, 6, s * 0.2); for (const k of [-1, 0, 1]) line(`M${s * 118 + k * 26} -30v24`, 5); }
-    for (let k = 0; k < 90; k++) { const q = R(k) * TAU, r = 0.75 + R(k + 9) * 0.22; line(`M${Math.cos(q) * 200 * r} ${-240 + Math.sin(q) * 235 * r}q-3 12 1 26`, 4, k % 2 ? 'rgba(30,16,8,.4)' : 'rgba(255,230,190,.35)'); }
-    for (const s of [-1, 1]) { c.save(); c.translate(s * 56, y - 100); c.rotate(s * (0.13 + (s > 0 ? w * 0.012 : 0))); shape('M-40 20Q-66 -200 -14 -372Q0 -396 14 -372Q66 -200 40 20Z', B, 8); shape('M-20 0Q-36 -190 -4 -330Q0 -340 4 -330Q36 -190 20 0Z', '#d99c8a'); c.restore(); }
+    const a = (p / 12) * TAU, B = o.col || '#c0966a', D = '#7d5c40', L = '#f0e2c8', w = Math.sin(a) * 6, y = -700, sh = expr === 'shock';
+    ell(0, -300, 200, 305, B, 8); ell(0, -260, 116, 230, L); for (const s of [-1, 1]) { ell(s * 118, -42, 92, 40, B, 7); ell(s * 46, -250, 34, 62, B, 6, s * 0.2); for (const k of [-1, 0, 1]) line(`M${s * 118 + k * 26} -30v24`, 5); }
+    for (let k = 0; k < 90; k++) { const q = R(k) * TAU, r = 0.75 + R(k + 9) * 0.22; line(`M${Math.cos(q) * 195 * r} ${-300 + Math.sin(q) * 290 * r}q-3 12 1 26`, 4, k % 2 ? 'rgba(30,16,8,.4)' : 'rgba(255,230,190,.35)'); }
+    for (const s of [-1, 1]) { c.save(); c.translate(s * 56, y - 100); c.rotate(s * (0.13 + (s > 0 ? w * 0.012 : 0))); shape('M-42 20Q-70 -160 -16 -284Q0 -306 16 -284Q70 -160 42 20Z', B, 8); shape('M-21 0Q-38 -150 -5 -250Q0 -258 5 -250Q38 -150 21 0Z', '#d99c8a'); c.restore(); }
     ell(0, y, 158, 136, B, 8); for (const s of [-1, 1]) { ell(s * 92, y + 40, 52, 44, B); ell(s * 34, y + 58, 48, 40, L, 5); const e = s * 78; if (p === 11 && !sh) line(`M${e - 26} ${y - 18}q26 14 52 0`, 7); else { ell(e, y - 20, 34, sh ? 40 : 35, '#efdcb8'); ell(e, y - 20, 27, sh ? 33 : 28, '#150c08', 4); ell(e - 9, y - 31, 9, 9, '#fff'); ell(e + 9, y - 8, 4.5, 4.5, '#d99a5a'); } for (const k of [-1, 0, 1]) line(`M${s * 56} ${y + 54 + k * 11}l${s * 128} ${k * 26 - 6 + w}`, 4, '#fff6e6'); }
     shape(`M-34 ${y + 88}h28v36h-28ZM6 ${y + 88}h28v36h-28Z`, null, 0); shape(`M-17 ${y + 84}h34v34q-17 8 -34 0Z`, '#fff8ea', 5); line(`M0 ${y + 84}v34`, 4); shape(`M-24 ${y + 26 + w * 0.4}Q0 ${y + 14 + w * 0.4} 24 ${y + 26 + w * 0.4}L0 ${y + 50}Z`, '#c9706a', 5); line(`M0 ${y + 50}V${y + 66}M-38 ${y + 76}Q-14 ${y + 90} 0 ${y + 66}Q14 ${y + 90} 38 ${y + 76}`, 6); line(`M-110 ${y - 72}Q-78 ${y - 90} -48 ${y - 74}M110 ${y - 72}Q78 ${y - 90} 48 ${y - 74}`, 7, D);
   }

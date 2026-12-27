@@ -32,7 +32,7 @@ i=a.index('  const CAST = ['); j=a.index('  ].map((o, id)'); a=a[:i]+'  const CA
 open(d+'art.js','w').write(a)
 f=open('base/film.js').read()
 i=f.index('  // ---------- sets ----------'); j=f.index('  const built = {}; let gl;')
-f=f[:i]+open('parts/extra.js').read()+(open('parts/long.js').read() if '16:9' in film[:200] else '')+'  const SETS = {\n'+sets+'  };\n'+f[j:]
+f=f[:i]+open('parts/extra.js').read()+(open('parts/long.js').read() if '16:9' in film[:200] or '"long":1' in film[:200] else '')+'  const SETS = {\n'+sets+'  };\n'+f[j:]
 i=f.index('  function title(ctx, u)'); j=f.index('  function white('); f=f[:i]+titl+f[j:]
 i=f.index('  const CUTS = ['); j=f.index('  function caption('); f=f[:i]+'  const CUTS = [\n'+cuts+'  ];\n'+f[j:]
 f=f.replace('&& ![5, 13].includes(k)','').replace('(/\\.$/.test(w)','(/[.?]$/.test(w)'); assert '[.?]$' in f

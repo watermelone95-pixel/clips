@@ -60,3 +60,4 @@
     { beast: 'ox' }, // 59 ox
     { coat: '#8a7a9a', trim: '#f0e4c8', skin: '#e2b391', hair: '#3a261b', bob: 1, dress: 1, old: 1 }, // 60 older woman
     { coat: '#7a6a52', lapel: '#69593f', legs: '#4a4338', skin: '#d6a07a', hair: '#8f877c', old: 1, stache: 1, hat: 'fedora', hatc: '#5a4a34', tie: '#5a2f2a' }, // 61 old man
+    { coat: '#e9e0c9', cape: '#8f2a2c', stole: '#d0a13e', skin: '#dcae90', hair: '#e2ddd2', robe: 1, beard: 1, old: 1, hat: 'pope', hatc: '#efe6d0' }, // 62 Formosus alive

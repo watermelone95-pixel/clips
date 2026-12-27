@@ -59,7 +59,7 @@
    "status": "drawn"
   }
  ],
- "heartbeat": "2026-12-27T03:08:56Z",
+ "heartbeat": "2026-12-27T03:26:46Z",
  "timings": "",
  "notes": "Script = parts/L1_NN.lines.json (facts checked). All chapters share parts/L1.cast.js. L1_00 is the cold open and is drawn LAST, from sets of the other chapters.",
  "sources": [

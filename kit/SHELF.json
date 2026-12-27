@@ -8,7 +8,7 @@
    {
     "name": "L1_00",
     "topic": "Opening: quick look at the wildest scenes + title",
-    "status": "drawn"
+    "status": "rendered"
    },
    {
     "name": "L1_01",
@@ -33,35 +33,35 @@
    {
     "name": "L1_05",
     "topic": "Children sent by mail 1913",
-    "status": "drawn"
+    "status": "rendered"
    },
    {
     "name": "L1_06",
     "topic": "Pig War 1859",
-    "status": "drawn"
+    "status": "rendered"
    },
    {
     "name": "L1_07",
     "topic": "Oregon exploding whale 1970",
-    "status": "drawn"
+    "status": "rendered"
    },
    {
     "name": "L1_08",
     "topic": "Wojtek the soldier bear",
-    "status": "drawn"
+    "status": "rendered"
    },
    {
     "name": "L1_09",
     "topic": "Lake Peigneur 1980",
-    "status": "drawn"
+    "status": "rendered"
    },
    {
     "name": "L1_10",
     "topic": "1904 Olympic marathon",
-    "status": "drawn"
+    "status": "rendered"
    }
   ],
-  "timings": "",
+  "timings": "script and facts 20 min, drawing about 1 h, rendering 17 to 25 min per chapter (about 3.5 h), join and checks 15 min",
   "notes": "Script = parts/L1_NN.lines.json (facts checked). All chapters share parts/L1.cast.js. L1_00 is the cold open and is drawn LAST, from sets of the other chapters.",
   "sources": [
    "en.wikipedia.org/wiki/Kentucky_meat_shower",
@@ -85,7 +85,9 @@
    "64parishes.org/entry/lake-peigneur-drilling-accident",
    "smithsonianmag.com/history/how-the-1904-marathon-became-one-of-the-weirdest-olympic-events-of-all-time-14910747",
    "olympics.com/ioc/news/the-strange-case-of-the-st-louis-1904-marathon"
-  ]
+  ],
+  "posted": "https://www.youtube.com/watch?v=yWSn9SOloCA",
+  "heartbeat": null
  },
  "number_2": {
   "number": 2,
@@ -137,5 +139,5 @@
   "branch": "long4",
   "brief": "'You' wake up one morning and every other person has simply vanished: no bodies, nobody knows why. Told on a clock, for example: the silent first hour, the empty cars, the first night when the lights go out, the pets and the zoo, the food and water you can still find, the subways filling with water, the power plants shutting themselves down, the first winter alone, what being alone does to a mind (gently, no self-harm), the city turning into a forest, animals coming back, which of our things last longest, and an ending twist that is hopeful or gives chills."
  },
- "resumed": "Dec 27, 2026, 3:25 PM: the user asked to finish number 1. The session that made it is rendering and will post it on A.R.C YouTube. Other runs: do not post it."
+ "resumed": "Number 1 was finished and posted on Dec 27, 2026 at the user's request. Do not post it again. Number 2 (5 People Who Survived the Impossible) is fully drawn but not rendered: parts L2_00 to L2_10, 14:01 long."
 }

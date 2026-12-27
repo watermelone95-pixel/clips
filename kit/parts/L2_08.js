@@ -16,7 +16,7 @@
       const s = roomW(['#8ab0c4', '#e8f0ee'], '#cfe0dc', '#b8a88a', ['#fff6e4', 1.6, [-4, 9, 9]], ['#eef4f4', '#8a8a80', 1.15], { wins: [[-3.6, 2.2, 2.2, 2.8], [3.6, 2.2, 2.2, 2.8]], glass: '#bfe0f0' }); for (const x of [-1.2, 1.2]) { } for (const x of [-2.1, 1.9]) box(s, x, 0, -1.5, 0.12, 1.7, 1.6, '#f4f4f0'); box(s, -0.1, 0.5, -1.5, 4, 0.36, 1.5, '#f7f5ee'); ball(s, -1.4, 1.1, -1.4, 0.45, '#ffffff', 1, 0.5, 1.1); box(s, 0.5, 0.86, -1.5, 2.6, 0.14, 1.56, '#7aa8c0', 0.03); const b = person(s, 26, -0.2, -0.5, 0.72), a = person(s, 25, -1.25, 0.3), n = person(s, 8, 2.9, -0.2);
       return { s, at(u, t) { act(b, 'cheer', 'smile', t * 0.7); act(a, 'reach', 'smile', t); act(n, 'hold', 'smile', t); return cam([-0.9, 2, 4.8], [0.6, 2.1, 4.2], u / 5, [0, 2.6, -2]); } };
     },
-    sea8() { const s = set(['#1f4a6a', '#d8a884'], '#1f4a5e', ['#ffd8a8', 1.5, [-5, 9, 8]], ['#c9d8e4', '#2a4a5a', 1.0], null, 9); s.fog.near = 14; s.fog.far = 60; noGround(s); const sea = seaW(s, 9, -52, '#2f6480', 0.24, 0.12), r = new T3.Group(); for (let k = 0; k < 7; k++) box(r, -1.2 + k * 0.4, 0, 0, 0.36, 0.2, 2.2, '#a07a4c', 0.025); s.add(r); const p = person(r, 37, 0, 0, 0.72); return { s, at(u, t) { sea(t); r.position.set(0, 0.35 + Math.sin(t * 1.3) * 0.1, 0); r.rotation.z = Math.sin(t * 1.1) * 0.05; p.position.y = 0.2; act(p, 'sit', 'worry', t); return cam([-0.8, 2, 6 + u * 1.4], [0.8, 2.6, 7 + u * 1.4], u / 5, [0, 1.7, -4]); } }; },
+    sea8() { return raftSet(); },
 //@@CUTS
     [0, (c, u, t) => wide(c, 'win', u, t, { m: 'chop' })],
     [AT(0, 3.0), (c, u, t) => wide(c, 'tent8', u, t, { feed: 1 })],
@@ -38,18 +38,18 @@
     [AT(8, 3.2), (c, u, t) => { flash(c, 0); wide(c, 'sum', 1, t, { m: 'none' }, 0.3); soften(c, 0.3); photo8(c, u, t); flash(c, 0.9 * (1 - u / 0.3)); }],
     [AT(9), (c, u, t) => { close(c, 'tent8', 24, 'hold', 'smile', u, t, { bu: 1 + u, dark: 0.12, knight: 0, ada: 0, x: -320 }); shoes8(c, u); }],
     [AT(9, 2.7), (c, u, t) => { wide(c, 'tent8', 1, t, { ada: 0, knight: 0 }, 0.3); soften(c, 0.3); think8(c, u, t); }],
-    [AT(10), (c, u, t) => { close(c, 'sum', 24, 'ear', 'shock', u, t, { bu: 1 + u, dark: 0.04, m: 'none', x: -300 }); big(c, 'AUGUST 20, 1923', u - 0.3, 190, 110); }],
+    [AT(10), (c, u, t) => { close(c, 'sum', 24, 'ear', 'shock', u, t, { bu: 1 + u, dark: 0.04, m: 'none', x: -300 }); big(c, 'AUGUST 20, 1923', u - 0.3, 330, 104, null, 400); }],
     [AT(10, 2.5), (c, u, t) => wide(c, 'sum', u, t, { m: 'ship' })],
     [AT(11), (c, u, t) => wide(c, 'sum', u, t, { m: 'run' })],
     [AT(12), (c, u, t) => wide(c, 'shipdeck8', u, t)],
     [AT(12, 2.2), (c, u, t) => { duo(c, 'shipdeck8', [34, 'idle', 'smile'], [24, 'idle', 'smile'], u, t, { bu: 1 + u }); stampW(c, '+1 YEAR', u - 1.1, 960, 230, 120, '#ffd25a'); }],
     [AT(13), (c, u, t) => { wide(c, 'shipdeck8', 2, t, {}, 0.3); soften(c, 0.4); drop(c, paper8(), u); }],
-    [AT(14), (c, u, t) => { close(c, 'hosp8', 25, 'hold', 'grief', u, t, { bu: 1 + u, dark: 0.1, x: -280 }); pay8(c, u); }],
+    [AT(14), (c, u, t) => { close(c, 'hosp8', 25, 'hold', 'grief', u, t, { bu: 1 + u, dark: 0.1, x: -440 }); pay8(c, u); }],
     [AT(15), (c, u, t) => { duo(c, 'hosp8', [25, 'reach', 'smile'], [26, 'cheer', 'smile'], u, t, { bu: 1 + u }); }],
     [AT(15, 1.7), (c, u, t) => wide(c, 'hosp8', u, t)],
-    [AT(16), (c, u, t) => { close(c, 'sum', 24, 'idle', 'smile', u, t, { bu: 1 + u, dark: 0.04, m: 'none', x: -260 }); big(c, '1898 - 1983', u - 0.3, 330, 150, null, 440); }],
-    [AT(17), (c, u, t) => wide(c, 'sea8', u, t)],
-    [AT(17, 1.9), (c, u, t) => { wide(c, 'sea8', u + 1.9, t); big(c, '133 DAYS', u - 0.7, 230, 190); }],
+    [AT(16), (c, u, t) => { close(c, 'sum', 24, 'idle', 'smile', u, t, { bu: 1 + u, dark: 0.04, m: 'none', x: -260 }); big(c, '1898 - 1983', u - 0.3, 330, 150, null, 500); }],
+    [AT(17), (c, u, t) => wide(c, 'sea8', u, t, { dusk: 1 })],
+    [AT(17, 1.9), (c, u, t) => { wide(c, 'sea8', u + 1.9, t, { dusk: 1, far: 1.5 }); big(c, '133 DAYS', u - 0.7, 230, 190); }],
 //@@TITLE
   function rifle8(p) { const g = new T3.Group(); bar(g, [0, 0, 0], [1.25, 0.04, 0], 0.06, '#3a3d44', 0.015); bar(g, [-0.5, -0.12, 0], [0.35, 0, 0], 0.13, '#6b4326', 0.02); p.add(g); return g; }
   function isle8(snow) { // the same camp, summer or winter

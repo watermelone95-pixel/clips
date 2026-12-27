@@ -1,6 +1,6 @@
 # Style guide and how to make a short
 
-Approved examples: parts/molasses.js, emu.js, dance.js, roy.js. **Read two of them fully before writing a new one, and copy their structure.** Never change the look: base/, engine/, parts/extra.js, beasts.js and song.js are shared. Only add to them, and only when an old film still previews the same.
+Newer examples: deer.js, rabbit.js, ball.js, almanac.js. Approved examples: parts/molasses.js, emu.js, dance.js, roy.js. **Read two of them fully before writing a new one, and copy their structure.** Never change the look: base/, engine/, parts/extra.js, beasts.js and song.js are shared. Only add to them, and only when an old film still previews the same.
 
 ## The look
 - 1080x1920, 30 fps. Painted 2D people with thick dark outlines standing in a 3D world. Warm light, soft film grain, big sky.
@@ -41,6 +41,13 @@ The user's words: don't just make them about history, make them about things tha
 - Close-ups need y about 400 and z of 1 or more, or the body is cut off at the bottom.
 - An option read as `o.x` must become a real true/false (`!!o.x`) before it goes into .visible.
 - Night and storm scenes need stronger light than feels right.
+- Speech of 53 to 55 seconds is the most that fits: voice.py leaves a short silence in every line, so use pads of about 0.2 to 0.35 and check the length with build.py first.
+- In a wide shot keep people within x -1.3 to 1.3 near the camera, or the edges cut them. Look a little lower (camera target y about 2.5 to 3.3) so animals and props sit above the captions.
+- Soft light cannot be painted inside a sprite (it gets a hard edge). Add it in the set, like glowAt in deer.js.
+- Rabbits need their own close-up (closeR in rabbit.js), the normal one shows only the ears.
+- Anything with a year printed on it (books, signs) must match the year of the scene.
+- Never wait with `pgrep -f "go.sh NAME"` inside `bash -c`: it finds itself and waits forever. Put the renders in one script, one after the other.
+- `"long":1` in @@META lets a short use the helpers in parts/long.js. `python3 look.py NAME` works for shorts too and is the fastest check.
 
 ## Must pass before posting
 Look at final.png and at full-size frames of any shot you doubt. Post only if all of these are true: every fact was checked; no cut-off heads, odd props or empty shots; captions spelled right and matching the voice; length 50 to 60 seconds; go.sh reported no black, frozen or silent stretch and max volume below 0 dB. If one fails, fix it and render again. If it still fails, do not post it, and say so.

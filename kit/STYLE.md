@@ -64,10 +64,10 @@ Windsor needs a public link. Shorts go on the `media` branch, long videos on the
 - `kit/QUEUE.json` lists finished videos that could not be posted (limit, sign-in). Try those first next time, and take them out once posted. Keep their files on the branch.
 - Force-push only `media` and `long`, never `main`. The shorts run and the long-video run can overlap, so always pull with rebase before pushing main.
 
-## Long videos (16:9, about 14 to 14:50 minutes)
-Never longer than 14:55: YouTube refuses more than 15 minutes on channels that are not phone-verified.
-- Built from 8 to 11 chapters of 75 to 110 seconds. Each chapter is its own film in the kit, named L<number>_<two digits>, for example L1_03, with `"format":"16:9"` as the first key in @@META. Same steps as a short, but finish with `bash chapter.sh NAME`, then `bash join.sh OUT NAME1 NAME2 ...`.
-- About 2000 to 2300 spoken words in all. The first 5 seconds are the wildest moment of the whole video, with no "welcome back". Each chapter: hook line, title card on line 1 (countdown number in the title, such as "NUMBER 7"), 18 to 28 shots, a surprise, an ending that makes you want the next one. Save the best for last. One short, natural call to action at the end.
+## Long videos (16:9, 9:45 to 10:30 minutes)
+Length changed on Dec 27, 2026: the user wants 10-minute videos now, not 15.
+- Built from 7 or 8 chapters of 70 to 95 seconds, including a short cold open. Each chapter is its own film in the kit, named L<number>_<two digits>, for example L1_03, with `"format":"16:9"` as the first key in @@META. Same steps as a short, but finish with `bash chapter.sh NAME`, then `bash join.sh OUT NAME1 NAME2 ...`.
+- About 1450 to 1600 spoken words in all. The first 5 seconds are the wildest moment of the whole video, with no "welcome back". Each chapter: hook line, title card on line 1 (countdown number in the title, such as "NUMBER 7"), 18 to 28 shots, a surprise, an ending that makes you want the next one. Save the best for last. One short, natural call to action at the end.
 - Widescreen shows about three times more to the left and right than a short. Build sets out to x = -14..14 near the back and look for empty edges. Spread people across the picture; use the `x` option in close() (about -380 or 380) so faces are not always in the middle.
 - The topic follows "Picking topics" too: one trending subject told in depth, or a countdown around it. Pick one that will still interest people next week.
 - New stories only: nothing from PUBLISHED.md, and no scenes copied from earlier videos. Shared helpers and building pieces are fine.
@@ -79,10 +79,16 @@ Never longer than 14:55: YouTube refuses more than 15 minutes on channels that a
 - Real speed (Dec 26, 2026): script and fact check about 20 minutes, drawing about 4 minutes a chapter, rendering about 20 minutes a chapter, so one long video renders for about 4 hours. Two a day fit in one run only because the second is drawn while the first renders.
 - Mistakes already made once in long videos: never run build.py on a chapter that is rendering; count the total length with build.py before rendering anything (pads and extra lines are cheap then, not later); a period inside a caption ("Mrs.") splits it; the sea must sit higher than twice its wave height or the ground pokes through; animals and sitting people need a smaller `y` in close(); children need `kid`, or they look like tiny adults; things hanging in front of a face hide it.
 
-## "What If" long videos (the user likes these; asked for two on Dec 26, 2026)
+## If a video is a "What If" (one possible shape, only when the trend fits it)
 - One big question, told to "you". The same hero is in the whole video (one face, one outfit that wears down as things get worse), so people care what happens to them.
 - It is a story on a clock: "the first second", "8 minutes later", "day 3", "one year later". Put the time on screen as the chapter title card. Every chapter ends on a question or a new problem, and things keep getting bigger. The best twist comes last.
 - Open in the middle of the wildest moment, then ask the question, then go back to the first second.
 - The science is real even though the event is made up. Check every number against two good sources, say "about" or "scientists think" where it is a guess, and say "nobody knows for sure" when that is true. Never state a guess as a fact.
 - No gore, no real people, no real companies. Danger and loss are fine; end on something hopeful or amazing.
-- Each big run-off video uses its own progress file (kit/LONG3.json, kit/LONG4.json) and its own branch (long3, long4), so two runs never touch each other's files.
+
+## Saving the plan limit (it stopped three runs on Dec 26, 2026)
+The user's Claude plan has a 5-hour limit that all runs and his own chats share. When it is hit, a run just stops.
+- Push after every script, every drawn chapter and every rendered chapter, so the next run can continue.
+- Read files once. Look at each chapter one time with look.py, fix everything you saw in one edit, and look again only at the shots you changed.
+- While something renders, wait with one long sleep per check (about 9 minutes), not many short ones. Do not print long logs.
+- Finish and post one video before starting the script of the next one.

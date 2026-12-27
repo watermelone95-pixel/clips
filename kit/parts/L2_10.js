@@ -1,4 +1,4 @@
-//@@META{"format":"16:9","title":0,"pad":[0.8,0.8,0.8,0.8,0.8,1.0,0.9,0.9,0.8,0.9,0.8,0.8,0.8,0.8,0.8,1.1,0.8],"ev":{"clunk":[0,3.0],"splash":[1,3.0],"splash2":[6,2.4],"rattle":[7,0.5],"clunk2":[7,2.3],"cheer":[10,2.6]},"mood":[[0,"hope",1.8,0.13,1],[3,"jig",1.8,0.12,0],[5,"dark",1.4,0.15,2],[8,"sad",2.2,0.12,0],[10,"hope",1.4,0.15,2],[13,"jig",1.8,0.12,0],[15,"sad",2.4,0.12,0],[16,"hope",1.5,0.15,2]]}
+//@@META{"format":"16:9","title":0,"pad":[0.87,0.87,0.87,0.87,0.87,1.07,0.97,0.97,0.87,0.97,0.97,0.87,0.87,0.87,0.87,0.97,0.87,1.17,0.87],"ev":{"clunk":[0,3.0],"splash":[1,3.0],"splash2":[6,2.4],"rattle":[7,0.5],"clunk2":[7,2.3],"cheer":[11,2.6]},"mood":[[0,"hope",1.8,0.13,1],[3,"jig",1.8,0.12,0],[5,"dark",1.4,0.15,2],[8,"sad",2.2,0.12,0],[11,"hope",1.4,0.15,2],[14,"jig",1.8,0.12,0],[17,"sad",2.4,0.12,0],[18,"hope",1.5,0.15,2]]}
 //@@CAST
 @cast L2.cast.js
 //@@SETS
@@ -38,21 +38,24 @@
     [AT(7, 2.75), (c, u, t) => { close(c, 'raft10', 37, 'cheer', 'smile', u, t, { bu: 1 + u, dark: 0.04, man: 0, empty: 1 }); }],
     [AT(8), (c, u, t) => { wide(c, 'raft10', u, t, { night: 1, empty: 1, fish: 1, ap: 'hold', ae: 'calm' }); }, 1],
     [AT(8, 2.4), (c, u, t) => { close(c, 'raft10', 37, 'hold', 'worry', u, t, { bu: 1 + u, dark: 0.12, man: 0, night: 1, empty: 1, x: -300 }); knot10(c, u, 1); }],
-    [AT(9), (c, u, t) => { wide(c, 'raft10', 1, t, { man: 0, night: 1, empty: 1 }, 0.3); soften(c, 0.3); knot10(c, u, 9); }],
-    [AT(9, 1.5), (c, u, t) => { wide(c, 'raft10', 1.5 + u, t, { night: 1, empty: 1, far: 2.4, ly: 0.6 }); moons10(c, u); }],
-    [AT(10), (c, u, t) => { wide(c, 'raft10', u, t, { m: 'sail', empty: 1, ap: 'ear', ae: 'shock', lx: 1.4, fish: 1 }); big(c, 'APRIL 5, 1943', u - 0.2, 170, 104, null, 470); }],
-    [AT(10, 2.6), (c, u, t) => { wide(c, 'raft10', u, t, { m: 'sail', near: 1, empty: 1, ap: 'cheer', ae: 'smile', x: 0.4, lx: 1.7, far: 1 }); }],
-    [AT(11), (c, u, t) => { wide(c, 'raft10', 1, t, { man: 0, empty: 1 }, 0.3); soften(c, 0.25); drop(c, map10(), u, { on: (x) => mark10(x, clamp((u - 0.4) / 1.7)) }); }],
-    [AT(12), (c, u, t) => { close(c, 'beach10', 37, 'idle', 'worry', u, t, { bu: 1 + u, dark: 0.06, x: -240 }); stampW(c, '-20 POUNDS', u - 0.6, 1370, 400, 130, '#d8322a'); }],
-    [AT(12, 1.75), (c, u, t) => wide(c, 'beach10', u, t)],
-    [AT(13), (c, u, t) => wide(c, 'hall10', u, t)],
-    [AT(13, 1.8), (c, u, t) => { wide(c, 'navy10', u, t); bubble(c, 'A SHARK?!', u - 0.7, 1240, 200, 66, -1); }],
-    [AT(14), (c, u, t) => wide(c, 'ny10', u, t)],
-    [AT(14, 2.8), (c, u, t) => { close(c, 'ny10', 45, 'idle', 'smile', u, t, { bu: 2 + u, dark: 0.06, x: -300 }); big(c, '1918 - 1991', u - 0.2, 330, 140, null, 430); }],
-    [AT(15), (c, u, t) => { wide(c, 'ny10', 1, t, {}, 0.3); soften(c, 0.3); drop(c, rec10(), u); }],
-    [AT(15, 2.1), (c, u, t) => { close(c, 'ny10', 45, 'idle', 'calm', u, t, { bu: 2 + u, dark: 0.12, z: 1 + u * 0.03 }); }],
-    [AT(16), (c, u, t) => { wide(c, 'raft10', 1, t, { man: 0, empty: 1, dusk: 1 }, 0.3); soften(c, 0.3); five10(c, u, t); }],
-    [AT(16, 5.6), (c, u, t) => { wide(c, 'raft10', u, t, { m: 'sail', near: 1, empty: 1, ap: 'wave', ae: 'smile', x: 0.4, lx: 1.7, far: 1.6, dusk: 1 }); stampW(c, 'SUBSCRIBE', u - 0.2, 1000, 200, 130, '#ffd25a', -0.05); }],
+    [AT(9), (c, u, t) => { wide(c, 'raft10', u, t, { m: 'swim', empty: 1, fish: 1 }); }],
+    [AT(9, 3.4), (c, u, t) => { close(c, 'raft10', 37, 'up', 'smile', u, t, { bu: 1 + u, dark: 0.05, man: 0, empty: 1, x: -240 }); stampW(c, 'TWICE A DAY', u - 0.35, 1390, 380, 110, '#ffd25a'); }],
+    [AT(10), (c, u, t) => { wide(c, 'raft10', 1, t, { man: 0, night: 1, empty: 1 }, 0.3); soften(c, 0.3); knot10(c, u, 9); }],
+    [AT(10, 1.5), (c, u, t) => { wide(c, 'raft10', 1.5 + u, t, { night: 1, empty: 1, far: 2.4, ly: 0.6 }); moons10(c, u); }],
+    [AT(11), (c, u, t) => { wide(c, 'raft10', u, t, { m: 'sail', empty: 1, ap: 'ear', ae: 'shock', lx: 1.4, fish: 1 }); big(c, 'APRIL 5, 1943', u - 0.2, 170, 104, null, 470); }],
+    [AT(11, 2.6), (c, u, t) => { wide(c, 'raft10', u, t, { m: 'sail', near: 1, empty: 1, ap: 'cheer', ae: 'smile', x: 0.4, lx: 1.7, far: 1 }); }],
+    [AT(12), (c, u, t) => { wide(c, 'raft10', 1, t, { man: 0, empty: 1 }, 0.3); soften(c, 0.25); drop(c, map10(), u, { on: (x) => mark10(x, clamp((u - 0.4) / 1.7)) }); }],
+    [AT(13), (c, u, t) => { close(c, 'beach10', 37, 'idle', 'worry', u, t, { bu: 1 + u, dark: 0.06, x: -240 }); stampW(c, '-20 POUNDS', u - 0.6, 1370, 400, 130, '#d8322a'); }],
+    [AT(13, 1.75), (c, u, t) => wide(c, 'beach10', u, t)],
+    [AT(14), (c, u, t) => wide(c, 'hall10', u, t)],
+    [AT(14, 1.8), (c, u, t) => { wide(c, 'navy10', u, t); bubble(c, 'A SHARK?!', u - 0.7, 1240, 200, 66, -1); }],
+    [AT(15), (c, u, t) => { close(c, 'navy10', 45, 'idle', u > 2.2 ? 'worry' : 'smile', u, t, { bu: 1 + u, dark: 0.08, x: -320 }); form10(c, u); }],
+    [AT(16), (c, u, t) => wide(c, 'ny10', u, t)],
+    [AT(16, 2.8), (c, u, t) => { close(c, 'ny10', 45, 'idle', 'smile', u, t, { bu: 2 + u, dark: 0.06, x: -300 }); big(c, '1918 - 1991', u - 0.2, 330, 140, null, 430); }],
+    [AT(17), (c, u, t) => { wide(c, 'ny10', 1, t, {}, 0.3); soften(c, 0.3); drop(c, rec10(), u); }],
+    [AT(17, 2.1), (c, u, t) => { close(c, 'ny10', 45, 'idle', 'calm', u, t, { bu: 2 + u, dark: 0.12, z: 1 + u * 0.03 }); }],
+    [AT(18), (c, u, t) => { wide(c, 'raft10', 1, t, { man: 0, empty: 1, dusk: 1 }, 0.3); soften(c, 0.3); five10(c, u, t); }],
+    [AT(18, 5.6), (c, u, t) => { wide(c, 'raft10', u, t, { m: 'sail', near: 1, empty: 1, ap: 'wave', ae: 'smile', x: 0.4, lx: 1.7, far: 1.6, dusk: 1 }); stampW(c, 'SUBSCRIBE', u - 0.2, 1000, 200, 130, '#ffd25a', -0.05); }],
 //@@TITLE
   const line10 = (c, P, w, col) => { c.lineCap = 'round'; c.lineJoin = 'round'; for (const [a, b] of [[w + 16, O], [w, col]]) { c.lineWidth = a; c.strokeStyle = b; c.beginPath(); P(c); c.stroke(); } };
   function hook10(c, u) { const s = u > 2.75; c.save(); c.translate(1260, 420); if (!s) { const g = clamp((u - 0.7) / 0.8) * 70; c.rotate(-0.25); c.strokeStyle = O; c.lineWidth = 11; c.fillStyle = '#7a8692'; c.beginPath(); c.roundRect(-290 - g, -62, 170, 124, 16); c.fill(); c.stroke(); c.beginPath(); c.roundRect(-100, -62, 230, 124, 10); c.fill(); c.stroke(); c.fillStyle = '#c9a24a'; c.beginPath(); c.roundRect(-96 - g * 0.45, -34, 30, 68, 6); c.fill(); c.stroke(); c.fillStyle = '#7a8692'; c.beginPath(); c.moveTo(130 + g, -62); c.lineTo(220 + g, -110); c.lineTo(220 + g, 110); c.lineTo(130 + g, 62); c.closePath(); c.fill(); c.stroke(); c.fillStyle = '#ffeeb0'; c.beginPath(); c.ellipse(222 + g, 0, 26, 108, 0, 0, TAU); c.fill(); c.stroke(); } else { const e = ease.outBack(clamp((u - 2.75) / 0.3), 1.3), q = clamp((u - 2.85) / 0.6); c.scale(e, e); line10(c, (x) => { x.moveTo(60, -230); x.lineTo(60, 60); x.bezierCurveTo(60, 60 + 170 * q, -150 * q + 60 * (1 - q), 60 + 170 * q + 160 * (1 - q), -150 * q + 60 * (1 - q), 60 + 170 * (1 - q)); if (q > 0.95) { x.lineTo(-95, 10); } }, 30, '#c4ccd4'); line10(c, (x) => { x.arc(60, -258, 28, 0, TAU); }, 14, '#c4ccd4'); } c.restore(); }
@@ -66,4 +69,5 @@
   function mark10(x, q) { x.lineCap = 'round'; x.strokeStyle = '#b3261e'; x.lineWidth = 12; x.setLineDash([22, 18]); x.beginPath(); x.moveTo(590, 330); for (let k = 1; k <= 24 * q; k++) { const f = k / 24; x.lineTo(lerp(590, 345, f), lerp(330, 322, f) + Math.sin(f * 9) * 24 * (1 - f)); } x.stroke(); x.setLineDash([]); x.fillStyle = '#b3261e'; x.beginPath(); x.arc(590, 330, 15, 0, TAU); x.fill(); if (q >= 1) { x.beginPath(); x.moveTo(317, 292); x.lineTo(357, 332); x.moveTo(357, 292); x.lineTo(317, 332); x.lineWidth = 15; x.stroke(); } }
   function rec10() { return sheet('rec10', 900, 700, '#f0e2bc', (x, w, h) => { x.strokeStyle = '#b8923a'; x.lineWidth = 14; x.strokeRect(34, 34, w - 68, h - 68); x.lineWidth = 4; x.strokeRect(56, 56, w - 112, h - 112); txt(x, 'WORLD RECORD', w / 2, 150, 84, '#4a3018', '900', 'Cinzel', 740); txt(x, '133', w / 2, 330, 220, '#b3261e', '900', 'Cinzel'); txt(x, 'DAYS ALONE ON A RAFT', w / 2, 480, 54, '#4a3018', '900', 'Cinzel', 720); x.fillStyle = '#d9a93c'; x.beginPath(); x.arc(w / 2, 580, 46, 0, TAU); x.fill(); x.lineWidth = 6; x.stroke(); txt(x, '★', w / 2, 584, 50, '#7a5418', '900'); }); }
   function five10(c, u, t) { [[0, 'FALLING MAN'], [7, 'VIOLET'], [16, 'HUGH GLASS'], [24, 'ADA'], [37, 'POON LIM']].forEach(([w, s], k) => { const e = ease.outBack(clamp((u - 0.15 - k * 0.22) / 0.28), 1.2); if (e <= 0) return; const x = 240 + k * 360, hop = u > 1.6 ? Math.max(0, Math.sin((t * 1.1 + k * 0.6) * 2.2)) * 16 : 0; c.save(); c.translate(x, 420 - hop); c.scale(e, e); c.fillStyle = ['#4a6a94', '#7a4a5a', '#6b7a44', '#5a8aa4', '#3a7a84'][k]; c.strokeStyle = O; c.lineWidth = 12; c.beginPath(); c.roundRect(-165, -290, 330, 560, 34); c.fill(); c.save(); c.clip(); c.drawImage(ART.sprite(w, 'idle', 0, 'smile', [0, 20, 640, 760], 1.2), -272, -250, 544, 646); c.fillStyle = 'rgba(16,10,12,.88)'; c.fillRect(-170, 186, 340, 90); c.restore(); c.beginPath(); c.roundRect(-165, -290, 330, 560, 34); c.stroke(); txt(c, s, 0, 229, 44, '#ffd25a', '900', 'Inter', 300); txt(c, String(5 - k), -118, -238, 74, '#fff', '900'); c.restore(); }); }
+  function form10(c, u) { const e = ease.outBack(clamp((u - 0.2) / 0.3), 1.1); if (e <= 0) return; c.save(); c.translate(1370, 420); c.rotate(0.04); c.scale(e, e); c.fillStyle = '#f4ecd6'; c.strokeStyle = O; c.lineWidth = 10; c.beginPath(); c.roundRect(-300, -350, 600, 700, 12); c.fill(); c.stroke(); c.fillStyle = '#2f4a74'; c.fillRect(-295, -345, 590, 110); txt(c, 'UNITED STATES', 0, -288, 58, '#f7f1e4', '900', 'Cinzel', 520); txt(c, 'IMMIGRATION', 0, -190, 46, '#2a221c', '900', 'Cinzel'); txt(c, 'POON LIM', 90, -70, 58, '#2a221c', '900'); c.save(); c.beginPath(); c.rect(-255, -140, 170, 190); c.fillStyle = '#c4d2dc'; c.fill(); c.lineWidth = 6; c.stroke(); c.clip(); c.drawImage(ART.sprite(45, 'idle', 0, 'smile', [130, 20, 380, 430], 1), -255, -140, 170, 192); c.restore(); c.fillStyle = 'rgba(50,42,34,.45)'; for (let k = 0; k < 6; k++) c.fillRect(-250, 100 + k * 36, 500 - R(k) * 120, 10); c.restore(); if (u < 6.1) stampW(c, 'FULL', u - 4.0, 1370, 470, 170); else stampW(c, 'APPROVED', u - 6.1, 1370, 470, 120, '#2f8a4a'); }
   function title(ctx, u) { }

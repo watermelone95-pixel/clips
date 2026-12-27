@@ -1,4 +1,4 @@
-//@@META{"format":"16:9","title":0,"pad":[0.8,0.9,1.4,1.2,0.7,0.8,0.8,0.8,0.8,1.0,0.8,0.8,0.8,0.7,0.8,0.8,1.1,0.9],"ev":{"gun":[4,3.0],"rattle":[7,1.4],"clunk":[8,1.6],"cheer":[11,0.2]},"mood":[[0,"sad",2.0,0.13,0],[2,"sad",2.8,0.13,0],[4,"hope",1.9,0.13,1],[7,"fun",1.7,0.12,1],[9,"hope",2.2,0.13,0],[10,"hope",1.4,0.15,2],[13,"jig",1.9,0.12,0],[15,"hope",2.1,0.13,0],[17,"dark",1.7,0.13,1]]}
+//@@META{"format":"16:9","title":0,"pad":[0.87,0.97,1.47,1.07,1.27,0.77,0.87,0.87,0.87,0.87,1.07,0.87,0.87,0.87,0.77,0.87,0.87,1.17,0.97],"ev":{"gun":[5,3.0],"rattle":[8,1.4],"clunk":[9,1.6],"cheer":[12,0.2]},"mood":[[0,"sad",2.0,0.13,0],[2,"sad",2.8,0.13,0],[5,"hope",1.9,0.13,1],[8,"fun",1.7,0.12,1],[10,"hope",2.2,0.13,0],[11,"hope",1.4,0.15,2],[14,"jig",1.9,0.12,0],[16,"hope",2.1,0.13,0],[18,"dark",1.7,0.13,1]]}
 //@@CAST
 @cast L2.cast.js
 //@@SETS
@@ -22,34 +22,35 @@
     [AT(0, 3.0), (c, u, t) => wide(c, 'tent8', u, t, { feed: 1 })],
     [AT(1), (c, u, t) => close(c, 'tent8', 24, 'ear', 'grief', u, t, { bu: 1 + u, dark: 0.12, x: 160, ada: 0 })],
     [AT(2), (c, u, t) => wide(c, 'sum', u, t, { m: 'grave' })],
-    [AT(3), (c, u, t) => wide(c, 'sum', u, t, { m: 'far' })],
-    [AT(3, 2.4), (c, u, t) => { close(c, 'sum', 24, 'idle', 'worry', u, t, { bu: 1 + u, dark: 0.1, m: 'none' }); }],
-    [AT(4), (c, u, t) => wide(c, 'sum', u, t, { m: 'shoot' })],
-    [AT(4, 2.95), (c, u, t) => { close(c, 'sum', 24, 'idle', u < 0.25 ? 'shock' : 'smile', u, t, { bu: 1 + u, dark: 0.05, m: 'none', x: -260 }); target8(c, u); flash(c, 0.4 * (1 - u / 0.15)); }],
-    [AT(5), (c, u, t) => { close(c, 'win', 44, 'idle', 'calm', u, t, { bu: 1 + u, dark: 0.04, m: 'none', y: 40 }); count8(c, u); }],
-    [AT(5, 1.35), (c, u, t) => { close(c, 'sum', 24, 'hold', 'smile', u, t, { bu: 1 + u, dark: 0.05, m: 'none', x: -300 }); eggs8(c, u); }],
-    [AT(5, 2.4), (c, u, t) => wide(c, 'win', u, t, { m: 'seal' })],
-    [AT(6), (c, u, t) => wide(c, 'tent8', u, t, { knight: 0, ap: 'point', ae: 'calm', ax: 0.7, az: -1 })],
-    [AT(6, 1.7), (c, u, t) => wide(c, 'sum', u, t, { m: 'look' })],
-    [AT(7), (c, u, t) => wide(c, 'sum', u, t, { m: 'boat' })],
-    [AT(7, 1.35), (c, u, t) => wide(c, 'sum', u, t, { m: 'storm' })],
-    [AT(7, 3.2), (c, u, t) => { wide(c, 'sum', u, t, { m: 'boat2' }); stampW(c, 'BOAT NUMBER 2', u - 0.3, 1010, 240, 96, '#ffd25a'); }],
-    [AT(8), (c, u, t) => wide(c, 'sum', u, t, { m: 'photo' })],
-    [AT(8, 3.2), (c, u, t) => { flash(c, 0); wide(c, 'sum', 1, t, { m: 'none' }, 0.3); soften(c, 0.3); photo8(c, u, t); flash(c, 0.9 * (1 - u / 0.3)); }],
-    [AT(9), (c, u, t) => { close(c, 'tent8', 24, 'hold', 'smile', u, t, { bu: 1 + u, dark: 0.12, knight: 0, ada: 0, x: -320 }); shoes8(c, u); }],
-    [AT(9, 2.7), (c, u, t) => { wide(c, 'tent8', 1, t, { ada: 0, knight: 0 }, 0.3); soften(c, 0.3); think8(c, u, t); }],
-    [AT(10), (c, u, t) => { close(c, 'sum', 24, 'ear', 'shock', u, t, { bu: 1 + u, dark: 0.04, m: 'none', x: -300 }); big(c, 'AUGUST 20, 1923', u - 0.3, 330, 104, null, 400); }],
-    [AT(10, 2.5), (c, u, t) => wide(c, 'sum', u, t, { m: 'ship' })],
-    [AT(11), (c, u, t) => wide(c, 'sum', u, t, { m: 'run' })],
-    [AT(12), (c, u, t) => wide(c, 'shipdeck8', u, t)],
-    [AT(12, 2.2), (c, u, t) => { duo(c, 'shipdeck8', [34, 'idle', 'smile'], [24, 'idle', 'smile'], u, t, { bu: 1 + u }); stampW(c, '+1 YEAR', u - 1.1, 960, 230, 120, '#ffd25a'); }],
-    [AT(13), (c, u, t) => { wide(c, 'shipdeck8', 2, t, {}, 0.3); soften(c, 0.4); drop(c, paper8(), u); }],
-    [AT(14), (c, u, t) => { close(c, 'hosp8', 25, 'hold', 'grief', u, t, { bu: 1 + u, dark: 0.1, x: -440 }); pay8(c, u); }],
-    [AT(15), (c, u, t) => { duo(c, 'hosp8', [25, 'reach', 'smile'], [26, 'cheer', 'smile'], u, t, { bu: 1 + u }); }],
-    [AT(15, 1.7), (c, u, t) => wide(c, 'hosp8', u, t)],
-    [AT(16), (c, u, t) => { close(c, 'sum', 24, 'idle', 'smile', u, t, { bu: 1 + u, dark: 0.04, m: 'none', x: -260 }); big(c, '1898 - 1983', u - 0.3, 330, 150, null, 500); }],
-    [AT(17), (c, u, t) => wide(c, 'sea8', u, t, { dusk: 1 })],
-    [AT(17, 1.9), (c, u, t) => { wide(c, 'sea8', u + 1.9, t, { dusk: 1, far: 1.5 }); big(c, '133 DAYS', u - 0.7, 230, 190); }],
+    [AT(3), (c, u, t) => { wide(c, 'tent8', 1, t, { ada: 0 }, 0.3); soften(c, 0.3); type8(c, u, t); }],
+    [AT(4), (c, u, t) => wide(c, 'sum', u, t, { m: 'far' })],
+    [AT(4, 2.4), (c, u, t) => { close(c, 'sum', 24, 'idle', 'worry', u, t, { bu: 1 + u, dark: 0.1, m: 'none' }); }],
+    [AT(5), (c, u, t) => wide(c, 'sum', u, t, { m: 'shoot' })],
+    [AT(5, 2.95), (c, u, t) => { close(c, 'sum', 24, 'idle', u < 0.25 ? 'shock' : 'smile', u, t, { bu: 1 + u, dark: 0.05, m: 'none', x: -260 }); target8(c, u); flash(c, 0.4 * (1 - u / 0.15)); }],
+    [AT(6), (c, u, t) => { close(c, 'win', 44, 'idle', 'calm', u, t, { bu: 1 + u, dark: 0.04, m: 'none', y: 40 }); count8(c, u); }],
+    [AT(6, 1.35), (c, u, t) => { close(c, 'sum', 24, 'hold', 'smile', u, t, { bu: 1 + u, dark: 0.05, m: 'none', x: -300 }); eggs8(c, u); }],
+    [AT(6, 2.4), (c, u, t) => wide(c, 'win', u, t, { m: 'seal' })],
+    [AT(7), (c, u, t) => wide(c, 'tent8', u, t, { knight: 0, ap: 'point', ae: 'calm', ax: 0.7, az: -1 })],
+    [AT(7, 1.7), (c, u, t) => wide(c, 'sum', u, t, { m: 'look' })],
+    [AT(8), (c, u, t) => wide(c, 'sum', u, t, { m: 'boat' })],
+    [AT(8, 1.35), (c, u, t) => wide(c, 'sum', u, t, { m: 'storm' })],
+    [AT(8, 3.2), (c, u, t) => { wide(c, 'sum', u, t, { m: 'boat2' }); stampW(c, 'BOAT NUMBER 2', u - 0.3, 1010, 240, 96, '#ffd25a'); }],
+    [AT(9), (c, u, t) => wide(c, 'sum', u, t, { m: 'photo' })],
+    [AT(9, 3.2), (c, u, t) => { flash(c, 0); wide(c, 'sum', 1, t, { m: 'none' }, 0.3); soften(c, 0.3); photo8(c, u, t); flash(c, 0.9 * (1 - u / 0.3)); }],
+    [AT(10), (c, u, t) => { close(c, 'tent8', 24, 'hold', 'smile', u, t, { bu: 1 + u, dark: 0.12, knight: 0, ada: 0, x: -320 }); shoes8(c, u); }],
+    [AT(10, 2.7), (c, u, t) => { wide(c, 'tent8', 1, t, { ada: 0, knight: 0 }, 0.3); soften(c, 0.3); think8(c, u, t); }],
+    [AT(11), (c, u, t) => { close(c, 'sum', 24, 'ear', 'shock', u, t, { bu: 1 + u, dark: 0.04, m: 'none', x: -300 }); big(c, 'AUGUST 20, 1923', u - 0.3, 330, 104, null, 400); }],
+    [AT(11, 2.5), (c, u, t) => wide(c, 'sum', u, t, { m: 'ship' })],
+    [AT(12), (c, u, t) => wide(c, 'sum', u, t, { m: 'run' })],
+    [AT(13), (c, u, t) => wide(c, 'shipdeck8', u, t)],
+    [AT(13, 2.2), (c, u, t) => { duo(c, 'shipdeck8', [34, 'idle', 'smile'], [24, 'idle', 'smile'], u, t, { bu: 1 + u }); stampW(c, '+1 YEAR', u - 1.1, 960, 230, 120, '#ffd25a'); }],
+    [AT(14), (c, u, t) => { wide(c, 'shipdeck8', 2, t, {}, 0.3); soften(c, 0.4); drop(c, paper8(), u); }],
+    [AT(15), (c, u, t) => { close(c, 'hosp8', 25, 'hold', 'grief', u, t, { bu: 1 + u, dark: 0.1, x: -440 }); pay8(c, u); }],
+    [AT(16), (c, u, t) => { duo(c, 'hosp8', [25, 'reach', 'smile'], [26, 'cheer', 'smile'], u, t, { bu: 1 + u }); }],
+    [AT(16, 1.7), (c, u, t) => wide(c, 'hosp8', u, t)],
+    [AT(17), (c, u, t) => { close(c, 'sum', 24, 'idle', 'smile', u, t, { bu: 1 + u, dark: 0.04, m: 'none', x: -260 }); big(c, '1898 - 1983', u - 0.3, 330, 150, null, 500); }],
+    [AT(18), (c, u, t) => wide(c, 'sea8', u, t, { dusk: 1 })],
+    [AT(18, 1.9), (c, u, t) => { wide(c, 'sea8', u + 1.9, t, { dusk: 1, far: 1.5 }); big(c, '133 DAYS', u - 0.7, 230, 190); }],
 //@@TITLE
   function rifle8(p) { const g = new T3.Group(); bar(g, [0, 0, 0], [1.25, 0.04, 0], 0.06, '#3a3d44', 0.015); bar(g, [-0.5, -0.12, 0], [0.35, 0, 0], 0.13, '#6b4326', 0.02); p.add(g); return g; }
   function isle8(snow) { // the same camp, summer or winter
@@ -78,4 +79,5 @@
   function think8(c, u, t) { const e = ease.outBack(clamp(u / 0.3), 1.1); c.save(); c.translate(960, 410); c.scale(e, e); c.fillStyle = '#fff6e2'; c.strokeStyle = O; c.lineWidth = 12; for (const f of ['stroke', 'fill']) { for (let k = 0; k < 14; k++) { const a = (k / 14) * TAU; c.beginPath(); c.arc(Math.cos(a) * 440, Math.sin(a) * 235, 125, 0, TAU); c[f](); } } c.fillRect(-430, -230, 860, 460); c.restore(); if (e > 0.5) { c.save(); c.beginPath(); c.ellipse(960, 410, 545, 340, 0, 0, TAU); c.clip(); face(c, 25, 'hold', 'smile', t, -210, { z: 0.72, y: 90 }); face(c, 26, 'cheer', 'smile', t, 210, { z: 0.6, y: 170 }); c.restore(); } }
   function paper8() { return sheet('paper8', 860, 760, '#e6dcc2', (x, w, h) => { txt(x, 'THE DAILY NEWS', w / 2, 74, 66, '#2a221c', '900', 'Cinzel'); x.fillStyle = '#2a221c'; x.fillRect(50, 120, w - 100, 6); txt(x, 'THE FEMALE', w / 2, 190, 80, '#17110f', '900'); txt(x, 'ROBINSON CRUSOE', w / 2, 275, 80, '#17110f', '900', 'Inter', 780); x.fillStyle = '#b8ac8e'; x.fillRect(250, 335, 360, 330); x.save(); x.beginPath(); x.rect(250, 335, 360, 330); x.clip(); x.filter = 'grayscale(1)'; x.drawImage(ART.sprite(24, 'idle', 0, 'smile', [120, 20, 400, 440], 1), 250, 345, 360, 396); x.restore(); x.strokeStyle = '#2a221c'; x.lineWidth = 5; x.strokeRect(250, 335, 360, 330); x.fillStyle = 'rgba(50,42,34,.5)'; for (const X of [50, 640]) for (let k = 0; k < 12; k++) x.fillRect(X, 345 + k * 28, 165 - R(k) * 30, 9); }); }
   function pay8(c, u) { [['PROMISED', 6, 330], ['PAID', 4, 610]].forEach(([s, n, y], j) => { const f = u - 0.3 - j * 0.8; if (f < 0) return; txt(c, s, 846, y - 96, 58, '#000', '900', 'Inter', 0, 'left'); txt(c, s, 840, y - 102, 58, j ? '#ff8a70' : '#ffd25a', '900', 'Inter', 0, 'left'); for (let k = 0; k < n; k++) { const e = ease.outBack(clamp((f - k * 0.06) / 0.18), 1.4); if (e <= 0) continue; c.save(); c.translate(900 + k * 145, y); c.scale(e, e); c.fillStyle = '#d9a93c'; c.strokeStyle = O; c.lineWidth = 9; c.beginPath(); c.arc(0, 0, 60, 0, TAU); c.fill(); c.stroke(); txt(c, '$', 0, 5, 74, '#6b4a18', '900'); c.restore(); } }); }
+  function type8(c, u, t) { c.save(); c.translate(960, 470); c.strokeStyle = O; c.lineWidth = 11; c.lineJoin = 'round'; const e = ease.outBack(clamp(u / 0.3), 1.1), q = clamp((u - 0.5) / 3.6); c.scale(e, e); c.fillStyle = '#f7f0dc'; c.beginPath(); c.roundRect(-250, -390, 500, 420, 8); c.fill(); c.stroke(); const L = ['JUNE 23, 1923', 'LORNE KNIGHT', 'IS DEAD.'], all = L.join('').length; let n = Math.floor(q * all); L.forEach((s, k) => { txt(c, s.slice(0, Math.max(0, n)), -205, -310 + k * 80, 50, '#2a221c', '700', '"Courier New"', 0, 'left'); n -= s.length; }); c.fillStyle = '#33363e'; c.beginPath(); c.roundRect(-360, -70, 720, 90, 40); c.fill(); c.stroke(); for (const d of [-1, 1]) { c.fillStyle = '#17181c'; c.beginPath(); c.roundRect(d * 385 - 26, -76, 52, 102, 14); c.fill(); c.stroke(); } c.fillStyle = '#3f434d'; c.beginPath(); c.moveTo(-330, 20); c.lineTo(330, 20); c.lineTo(400, 270); c.lineTo(-400, 270); c.closePath(); c.fill(); c.stroke(); const hit = Math.floor(t * 9) % 26; for (let r = 0; r < 3; r++) for (let k = 0; k < 9 - (r % 2); k++) { const id = r * 9 + k, dn = q < 1 && id === hit ? 7 : 0; c.fillStyle = '#efe6d0'; c.lineWidth = 6; c.beginPath(); c.ellipse(-272 + k * 68 + (r % 2) * 34, 80 + r * 62 + dn, 25, 19, 0, 0, TAU); c.fill(); c.stroke(); } c.restore(); }
   function title(ctx, u) { }

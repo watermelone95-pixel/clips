@@ -9,11 +9,22 @@ Approved examples: parts/molasses.js, emu.js, dance.js, roy.js. **Read two of th
 - Captions: automatic, 2 to 5 words, white then gold, in the lower third. Keep important things out of y 1300-1500.
 - Voice: Kokoro voice 5 (voice.py). Music and effects: made in code by parts/song.js. Never use other people's music, footage, characters or logos.
 
+## Picking topics (changed Dec 26, 2026, 8:35 PM: this replaces "history only")
+The user's words: don't just make them about history, make them about things that are already trending.
+- Every video starts from something people are searching for, sharing or arguing about RIGHT NOW, in the last 7 days or so. History is welcome when it connects to a trend ("the real story behind ..."), but it is no longer the default.
+- Find trends the same day. Check at least three of these: https://trends.google.com/trending, "most searched on Google" news for today, https://virlo.ai/trends (TikTok, updated often), a search for "viral this week" plus the month, science/space/animal news from the last week, big releases, sports events and holidays happening this week. If a page does not open, search for the same thing.
+- Write down for each video: the trend, where you saw it, and the date. A topic with no proof that it is trending now does not count.
+- Then find the surprising TRUE story inside the trend that most people do not know. Tell that; do not just repeat the news. Good shapes: "why everyone is suddenly ...", "the real story behind ...", "what nobody tells you about ...", "this just happened and it sounds fake".
+- Mix it up: the 4 shorts of a day come from at least 3 different areas (science, space, animals, tech, games, sports, food, money, internet, places, history ...).
+- Skip trends that need things we cannot use: lip-syncs and dances to somebody's song, movie, game or anime characters, logos, clips. A popular game or movie can still be the subject if the story is about real facts (how it was made, a record, the real place behind it) and every picture is our own invention.
+- Skip: politics and elections, wars going on now, fresh tragedies, crimes and accusations, private people, gossip, health or money advice. For living famous people: only well-reported facts, never made-up quotes, and do not draw someone meant to look like them; show the event, the crowd or the object instead.
+
 ## The story
-- One strange, TRUE event or person. 125 to 145 spoken words in 10 to 12 short lines, 55 to 60 seconds. Plain words, short sentences.
-- Check every fact against at least two good sources. Leave out what they disagree on, or say "about". The caption and title must not claim more than the video.
-- Treat real deaths with respect: no gore, no jokes about victims, no suicide or self-harm topics, no living private people. No current politics.
+- True, surprising, easy to follow. 125 to 145 spoken words in 10 to 12 short lines, 55 to 60 seconds. Plain words, short sentences.
+- Check every fact against at least two good sources, and check that nothing changed since they were written. Leave out what they disagree on, or say "about" or "reportedly". The caption and title must not claim more than the video.
+- Treat real deaths with respect: no gore, no jokes about victims, no suicide or self-harm topics.
 - Never repeat a topic in PUBLISHED.md.
+- The art style, narrator, captions and music stay exactly the same whatever the topic is. New sets and props are drawn in the same painted look.
 
 ## Steps
 1. `bash setup.sh`
@@ -40,7 +51,7 @@ Look at final.png and at full-size frames of any shot you doubt. Post only if al
 | All Around Clips TikTok | tiktok_organic | _000gEeyPzGCZewmKdMxh1mIlrA5-Lz3i5h1 |
 | Respawn_clips TikTok | tiktok_organic | _000M21l8mobUazuHQxMvNETliY6JrbQ-ONM |
 | A.R.C YouTube | youtube | 272643 |
-| Respawn Clips YouTube (one real person per story) | youtube | 272920 |
+| Respawn Clips YouTube (a person at the centre of the story when there is a good one) | youtube | 272920 |
 
 YouTube: public, not made for kids, category 27, title under 70 characters ending in #shorts. TikTok: caption with 4 or 5 hashtags, is_ai_generated true.
 Windsor needs a public link. Shorts go on the `media` branch, long videos on the `long` branch. Every file must be under 100 MB.
@@ -58,6 +69,7 @@ Never longer than 14:55: YouTube refuses more than 15 minutes on channels that a
 - Built from 8 to 11 chapters of 75 to 110 seconds. Each chapter is its own film in the kit, named L<number>_<two digits>, for example L1_03, with `"format":"16:9"` as the first key in @@META. Same steps as a short, but finish with `bash chapter.sh NAME`, then `bash join.sh OUT NAME1 NAME2 ...`.
 - About 2000 to 2300 spoken words in all. The first 5 seconds are the wildest moment of the whole video, with no "welcome back". Each chapter: hook line, title card on line 1 (countdown number in the title, such as "NUMBER 7"), 18 to 28 shots, a surprise, an ending that makes you want the next one. Save the best for last. One short, natural call to action at the end.
 - Widescreen shows about three times more to the left and right than a short. Build sets out to x = -14..14 near the back and look for empty edges. Spread people across the picture; use the `x` option in close() (about -380 or 380) so faces are not always in the middle.
+- The topic follows "Picking topics" too: one trending subject told in depth, or a countdown around it. Pick one that will still interest people next week.
 - New stories only: nothing from PUBLISHED.md, and no scenes copied from earlier videos. Shared helpers and building pieces are fine.
 - Progress lives in `kit/LONG.json`, so work survives if a run stops: {"number": 1, "channel": "...", "title": "...", "chapters": [{"name": "L1_01", "topic": "...", "status": "todo|drawn|rendered"}], "heartbeat": "UTC time", "timings": "..."}. After every chapter: put its chapters/NAME.mp4 on the `long` branch (keep the earlier ones there), save its parts files on main, update LONG.json, push.
 - Before posting, watch it as frames: one every 5 seconds in contact sheets, plus every chapter join. Check the sound with silencedetect and volumedetect.

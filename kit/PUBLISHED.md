@@ -1,4 +1,6 @@
 # Published (newest last)
+**Topics changed on Dec 26, 2026 at 8:35 PM: before starting any new video, read "Picking topics" in STYLE.md. New videos are about things trending now, not only history.**
+
 | Date | Topic | Channel | Link |
 |---|---|---|---|
 | 2026-12-26 | How the Great Depression started | All Around Clips TikTok, A.R.C YouTube | https://youtube.com/shorts/ZCQffbSncbg |

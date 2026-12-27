@@ -21,12 +21,12 @@
   {
    "name": "L1_03",
    "topic": "Cadaver Synod 897",
-   "status": "drawn"
+   "status": "rendered"
   },
   {
    "name": "L1_04",
    "topic": "Jack the baboon signalman",
-   "status": "drawn"
+   "status": "rendered"
   },
   {
    "name": "L1_05",
@@ -59,7 +59,7 @@
    "status": "drawn"
   }
  ],
- "heartbeat": "2026-12-27T03:08:07Z",
+ "heartbeat": "2026-12-27T03:08:56Z",
  "timings": "",
  "notes": "Script = parts/L1_NN.lines.json (facts checked). All chapters share parts/L1.cast.js. L1_00 is the cold open and is drawn LAST, from sets of the other chapters.",
  "sources": [
@@ -105,7 +105,11 @@
    "history.com/articles/ada-blackjack-inuit-wrangel-island",
    "en.wikipedia.org/wiki/Poon_Lim",
    "todayifoundout.com (Poon Lim)",
-   "guinnessworldrecords.com (longest time adrift alone on a raft)"
-  ]
- }
+   "guinnessworldrecords.com (longest time adrift alone on a raft)",
+   "daily.jstor.org/ada-blackjacks-secret-weapon",
+   "oldsaltblog.com (Poon Lim)"
+  ],
+  "status": "All chapters L2_00 to L2_10 are written, voiced and drawn (14:01). Only rendering, joining and posting are left. Thumbnail film = parts/TH2.js."
+ },
+ "after_that": "Number 3 (A.R.C YouTube) and later must follow \"Picking topics\" in STYLE.md: a subject that is trending now."
 }

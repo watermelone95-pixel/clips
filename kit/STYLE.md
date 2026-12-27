@@ -60,6 +60,9 @@ Look at final.png and at full-size frames of any shot you doubt. Post only if al
 | Respawn_clips TikTok | tiktok_organic | _000M21l8mobUazuHQxMvNETliY6JrbQ-ONM |
 | A.R.C YouTube | youtube | 272643 |
 | Respawn Clips YouTube (a person at the centre of the story when there is a good one) | youtube | 272920 |
+| THE_WHAT_IFFER YouTube (added Dec 27, 2026) | youtube | 280054 |
+
+**THE_WHAT_IFFER posts only "What If" videos, nothing else (the user's rule, Dec 27, 2026).** See "If a video is a What If" below.
 
 YouTube: public, not made for kids, category 27, title under 70 characters ending in #shorts. TikTok: caption with 4 or 5 hashtags, is_ai_generated true.
 Windsor needs a public link. Shorts go on the `media` branch, long videos on the `long` branch. Every file must be under 100 MB.

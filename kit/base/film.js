@@ -1,7 +1,7 @@
 // Painted 2D people in a moody 3D world, cut like a documentary. Every frame is a pure function of t.
 (function () {
   const U = globalThis.U, G = globalThis.G, S = globalThis.SCORE, Studio = globalThis.Studio, T3 = globalThis.THREE, ART = globalThis.ART;
-  const W = G.W, H = G.H, O = ART.O, TAU = Math.PI * 2, R = (i) => U.hash(i), { clamp, lerp, ease } = U, E = S.ev, ST = S.starts;
+  const W = G.W, H = G.H, WIDE = W > H, O = ART.O, TAU = Math.PI * 2, R = (i) => U.hash(i), { clamp, lerp, ease } = U, E = S.ev, ST = S.starts;
   const smooth = (x) => { x = clamp(x); return x * x * (3 - 2 * x); };
   const pGeo = new T3.PlaneGeometry(1.25, 2.5); pGeo.translate(0, 1.2, 0);
   const tex = new Map();
@@ -110,11 +110,11 @@
     gl.setClearColor(0, 0); gl.render(sh.s, cam); ctx.drawImage(gl.domElement, 0, 0, W, H);
   }
   const small = [document.createElement('canvas'), document.createElement('canvas')];
-  function soften(ctx, dark = 0.28) { const cv = ctx.canvas, [a, b] = small; a.width = 216; a.height = 384; b.width = 72; b.height = 128; const x = a.getContext('2d'), y = b.getContext('2d'); x.imageSmoothingQuality = y.imageSmoothingQuality = ctx.imageSmoothingQuality = 'high'; x.drawImage(cv, 0, 0, 216, 384); y.drawImage(a, 0, 0, 72, 128); x.drawImage(b, 0, 0, 216, 384); ctx.drawImage(a, 0, 0, W, H); ctx.fillStyle = `rgba(8,6,12,${dark})`; ctx.fillRect(0, 0, W, H); }
+  function soften(ctx, dark = 0.28) { const cv = ctx.canvas, [a, b] = small; const [aw, ah, bw, bh] = WIDE ? [384, 216, 128, 72] : [216, 384, 72, 128]; a.width = aw; a.height = ah; b.width = bw; b.height = bh; const x = a.getContext('2d'), y = b.getContext('2d'); x.imageSmoothingQuality = y.imageSmoothingQuality = ctx.imageSmoothingQuality = 'high'; x.drawImage(cv, 0, 0, aw, ah); y.drawImage(a, 0, 0, bw, bh); x.drawImage(b, 0, 0, aw, ah); ctx.drawImage(a, 0, 0, W, H); ctx.fillStyle = `rgba(8,6,12,${dark})`; ctx.fillRect(0, 0, W, H); }
   // close-up: the set goes out of focus behind one face
   function close(ctx, name, who, pose, expr, u, t, o = {}) {
     wide(ctx, name, o.bu ?? u, t, { drop: 0.6, ...o }, 0.3); soften(ctx, o.dark);
-    const p = Math.floor(t * 5) % 12 === 11 && expr !== 'shock' ? 11 : 0, sp = ART.sprite(who, pose, p, expr, [60, 20, 520, 760], 2.2), z = (1 + 0.035 * u) * (o.z || 1), j = expr === 'shock' ? 3 : 0, w = 1210 * z, h = w * (760 / 520), cx = W / 2 + (o.x || 0) + Math.sin(t * 0.8) * 7 + U.noise1(t * 18, 1) * j, top = (o.y ?? 470) + Math.sin(t * 1.9) * 6 + U.noise1(t * 18, 2) * j - (z - 1) * 260;
+    const p = Math.floor(t * 5) % 12 === 11 && expr !== 'shock' ? 11 : 0, sp = ART.sprite(who, pose, p, expr, [60, 20, 520, 760], 2.2), z = (1 + 0.035 * u) * (o.z || 1), j = expr === 'shock' ? 3 : 0, w = (WIDE ? 900 : 1210) * z, h = w * (760 / 520), cx = W / 2 + (o.x || 0) + Math.sin(t * 0.8) * 7 + U.noise1(t * 18, 1) * j, top = (WIDE ? (o.y ?? 400) - 330 : o.y ?? 470) + Math.sin(t * 1.9) * 6 + U.noise1(t * 18, 2) * j - (z - 1) * 260;
     ctx.save(); if (o.flip) { ctx.translate(W, 0); ctx.scale(-1, 1); } ctx.drawImage(sp, cx - w / 2, top, w, h); ctx.restore();
   }
   function bokeh(ctx, t, n, col, vy, size, seed) { for (let k = 0; k < n; k++) { const s = size * (0.5 + R(seed + k)), x = R(seed + k + 50) * W + Math.sin(t + k) * 40, y = ((R(seed + k + 90) * 2300 + t * vy * (0.6 + R(k))) % 2300) - 190, g = ctx.createRadialGradient(x, y, 0, x, y, s); g.addColorStop(0, col); g.addColorStop(0.55, col); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = g; ctx.fillRect(x - s, y - s, s * 2, s * 2); } }
@@ -127,7 +127,7 @@
   function title(ctx, u) { const k = lerp(1.3, 1, ease.outBack(clamp(u / 0.32), 1.2)), a = clamp(u / 0.12); ctx.save(); ctx.globalAlpha = a; ctx.translate(W / 2, 600); ctx.scale(k * (1 + u * 0.012), k * (1 + u * 0.012)); ctx.translate(-W / 2, -600); metal(ctx, 'THE MAN WHO', 330, 96, u); metal(ctx, 'SURVIVED', 480, 170, u); metal(ctx, 'TWICE', 690, 250, u, 'red'); ctx.fillStyle = '#d9a24c'; ctx.fillRect(190, 752, 240, 4); ctx.fillRect(650, 752, 240, 4); metal(ctx, '1945', 776, 68, u); ctx.restore(); }
   function white(ctx, f) { // the flash: pure light, then it slowly lets go
     if (f < 0) return; const a = f < 0.75 ? 1 : Math.max(0, 1 - (f - 0.75) / 1.5); ctx.fillStyle = `rgba(255,252,240,${a})`; ctx.fillRect(0, 0, W, H); }
-  function grade(ctx, t, cold) { ctx.save(); ctx.globalCompositeOperation = 'soft-light'; ctx.fillStyle = cold ? 'rgba(70,95,150,.42)' : 'rgba(215,160,100,.30)'; ctx.fillRect(0, 0, W, H); ctx.globalCompositeOperation = 'screen'; for (let k = 0; k < 3; k++) { const x = -260 + k * 210 + Math.sin(t * 0.3 + k) * 30, g = ctx.createLinearGradient(x, 0, x + 700, 1500), c = cold ? '120,150,210' : '255,200,125'; g.addColorStop(0, `rgba(${c},.075)`); g.addColorStop(1, `rgba(${c},0)`); ctx.fillStyle = g; ctx.beginPath(); ctx.moveTo(x, -50); ctx.lineTo(x + 130, -50); ctx.lineTo(x + 980, 1600); ctx.lineTo(x + 620, 1600); ctx.fill(); } ctx.globalCompositeOperation = 'source-over'; const g = ctx.createLinearGradient(0, 1080, 0, H); g.addColorStop(0, 'rgba(6,4,8,0)'); g.addColorStop(1, 'rgba(6,4,8,.62)'); ctx.fillStyle = g; ctx.fillRect(0, 1080, W, 840); ctx.restore(); }
+  function grade(ctx, t, cold) { ctx.save(); ctx.globalCompositeOperation = 'soft-light'; ctx.fillStyle = cold ? 'rgba(70,95,150,.42)' : 'rgba(215,160,100,.30)'; ctx.fillRect(0, 0, W, H); ctx.globalCompositeOperation = 'screen'; for (let k = 0; k < 3; k++) { const x = -260 + k * 210 + Math.sin(t * 0.3 + k) * 30, g = ctx.createLinearGradient(x, 0, x + 700, 1500), c = cold ? '120,150,210' : '255,200,125'; g.addColorStop(0, `rgba(${c},.075)`); g.addColorStop(1, `rgba(${c},0)`); ctx.fillStyle = g; ctx.beginPath(); ctx.moveTo(x, -50); ctx.lineTo(x + 130, -50); ctx.lineTo(x + 980, 1600); ctx.lineTo(x + 620, 1600); ctx.fill(); } ctx.globalCompositeOperation = 'source-over'; const g = ctx.createLinearGradient(0, WIDE ? 620 : 1080, 0, H); g.addColorStop(0, 'rgba(6,4,8,0)'); g.addColorStop(1, 'rgba(6,4,8,.62)'); ctx.fillStyle = g; ctx.fillRect(0, WIDE ? 620 : 1080, W, 840); ctx.restore(); }
 
   const AT = (i, d = 0) => ST[i] + d;
   const CUTS = [
@@ -154,7 +154,7 @@
     words.forEach((w, n) => { const g = gr[gr.length - 1]; g.push(w); if (n < words.length - 1 && (/\.$/.test(w) || /,$/.test(w) && g.length > 1 || g.length >= 5 || g.join(' ').length > 21)) gr.push([]); }); if (gr.length > 1 && gr[gr.length - 1].length === 1) gr[gr.length - 2].push(gr.pop()[0]);
     const wt = (g) => g.join(' ').length + 1 + (/[.,]$/.test(g[g.length - 1]) ? 4 : 0) + (/\d{2}/.test(g.join('')) ? 9 : 0), tot = gr.reduce((a, g) => a + wt(g), 0); let acc = 0, cur = 0, st = 0; gr.forEach((g, k) => { const at = (acc / tot) * dur; if (u - S.LEAD >= at) { cur = k; st = at + S.LEAD; } acc += wt(g); });
     const g = gr[cur], n = g.join(' ').length > 12 ? Math.ceil(g.length / 2) : 0, rows = n ? [g.slice(0, n).join(' '), g.slice(n).join(' ')] : [g.join(' ')], pop = 0.9 + 0.1 * ease.outBack(clamp((u - st) / 0.14));
-    c.save(); c.translate(W / 2, 1400); c.scale(pop, pop); c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round'; rows.forEach((r, k) => { c.save(); c.translate(0, (k - (rows.length - 1)) * 100 + 40); c.font = '800 88px Inter'; const f = Math.min(1, 900 / c.measureText(r).width); c.scale(f, f); c.lineWidth = 22; c.strokeStyle = '#0b0708'; c.strokeText(r, 0, 0); c.fillStyle = k === rows.length - 1 ? '#f0b43c' : '#f7f1e4'; c.fillText(r, 0, 0); c.restore(); }); c.restore();
+    c.save(); c.translate(W / 2, WIDE ? 985 : 1400); c.scale(pop * (WIDE ? 0.72 : 1), pop * (WIDE ? 0.72 : 1)); c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round'; rows.forEach((r, k) => { c.save(); c.translate(0, (k - (rows.length - 1)) * 100 + 40); c.font = '800 88px Inter'; const f = Math.min(1, 900 / c.measureText(r).width); c.scale(f, f); c.lineWidth = 22; c.strokeStyle = '#0b0708'; c.strokeText(r, 0, 0); c.fillStyle = k === rows.length - 1 ? '#f0b43c' : '#f7f1e4'; c.fillText(r, 0, 0); c.restore(); }); c.restore();
   }
   let lastCut = -1;
   Studio.film({

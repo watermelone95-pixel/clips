@@ -43,15 +43,23 @@ Look at final.png and at full-size frames of any shot you doubt. Post only if al
 | Respawn Clips YouTube (one real person per story) | youtube | 272920 |
 
 YouTube: public, not made for kids, category 27, title under 70 characters ending in #shorts. TikTok: caption with 4 or 5 hashtags, is_ai_generated true.
-Windsor needs a public link. Finished videos go on the `media` branch, which holds only the videos waiting to be posted (the user wants everything posted together once a day). A file must be under 100 MB.
+Windsor needs a public link. Shorts go on the `media` branch, long videos on the `long` branch. Every file must be under 100 MB.
 
-## Making now, posting later
-- `kit/QUEUE.json` on `main` lists every finished video that is not posted yet: [{"file": "name.mp4", "topic": "...", "channel": "...", "connector": "...", "account": "...", "title": "...", "description": "...", "caption": "...", "made": "date"}].
-- **Add to the queue** (from the clone; keeps the videos already waiting):
-  `rm -rf /tmp/media && mkdir /tmp/media && cd /tmp/media && git init -q -b media && (git fetch -q --depth 1 https://github.com/watermelone95-pixel/clips media && git checkout -q FETCH_HEAD -- . || true)`
-  Then delete any file there that is not in QUEUE.json, copy in the new ones from kit/done, and
-  `git add -A && git commit -qm media && git push -f https://github.com/watermelone95-pixel/clips media`
-  Update QUEUE.json, commit it and push `main`.
+## Posting a short (as soon as it passes the checks)
+- Copy it into a folder that holds only today's shorts, then in that folder:
+  `git init -q -b media && git add -A && git commit -qm media && git push -f https://github.com/watermelone95-pixel/clips media`
 - Link: https://raw.githubusercontent.com/watermelone95-pixel/clips/media/FILE.mp4 (check it answers 200 with the full size before posting).
-- **After a video is posted**, take it out of QUEUE.json and add it to PUBLISHED.md straight away, commit and push, so it can never be posted twice.
-- Force-push only `media`, never `main`.
+- Post it, then add it to PUBLISHED.md straight away, commit, `git pull --rebase origin main`, push. That way it can never be posted twice.
+- `kit/QUEUE.json` lists finished videos that could not be posted (limit, sign-in). Try those first next time, and take them out once posted. Keep their files on the branch.
+- Force-push only `media` and `long`, never `main`. The shorts run and the long-video run can overlap, so always pull with rebase before pushing main.
+
+## Long videos (16:9, about 14 to 14:50 minutes)
+Never longer than 14:55: YouTube refuses more than 15 minutes on channels that are not phone-verified.
+- Built from 8 to 11 chapters of 75 to 110 seconds. Each chapter is its own film in the kit, named L<number>_<two digits>, for example L1_03, with `"format":"16:9"` as the first key in @@META. Same steps as a short, but finish with `bash chapter.sh NAME`, then `bash join.sh OUT NAME1 NAME2 ...`.
+- About 2000 to 2300 spoken words in all. The first 5 seconds are the wildest moment of the whole video, with no "welcome back". Each chapter: hook line, title card on line 1 (countdown number in the title, such as "NUMBER 7"), 18 to 28 shots, a surprise, an ending that makes you want the next one. Save the best for last. One short, natural call to action at the end.
+- Widescreen shows about three times more to the left and right than a short. Build sets out to x = -14..14 near the back and look for empty edges. Spread people across the picture; use the `x` option in close() (about -380 or 380) so faces are not always in the middle.
+- New stories only: nothing from PUBLISHED.md, and no scenes copied from earlier videos. Shared helpers and building pieces are fine.
+- Progress lives in `kit/LONG.json`, so work survives if a run stops: {"number": 1, "channel": "...", "title": "...", "chapters": [{"name": "L1_01", "topic": "...", "status": "todo|drawn|rendered"}], "heartbeat": "UTC time", "timings": "..."}. After every chapter: put its chapters/NAME.mp4 on the `long` branch (keep the earlier ones there), save its parts files on main, update LONG.json, push.
+- Before posting, watch it as frames: one every 5 seconds in contact sheets, plus every chapter join. Check the sound with silencedetect and volumedetect.
+- Thumbnail: 1280x720 JPG under 2 MB, one huge face or strange object, 2 to 4 giant words, readable at phone size.
+- Description: 2 sentences, chapter times starting at 0:00, sources, 3 hashtags. Title under 70 characters, true, no #shorts.

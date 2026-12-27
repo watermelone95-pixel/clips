@@ -24,6 +24,6 @@ L=json.load(open(d+'lines.json')); M=json.loads(re.search(r'//@@META(.*)',film)[
 st=[];t=0
 for (_,x),p in zip(L,P+[0]*99): st.append(round(t*30)/30); t+=x+p
 D=round((st[-1]+L[-1][1]+2)*30)/30
-s=open('base/score.js').read(); i=s.index('  const lines ='); j=s.index('  const markers ='); ev={k:st[v[0]]+v[1] for k,v in M['ev'].items()}
+s=open('base/score.js').read().replace("pickFormat('9:16')",f"pickFormat('{M.get('format','9:16')}')"); i=s.index('  const lines ='); j=s.index('  const markers ='); ev={k:st[v[0]]+v[1] for k,v in M['ev'].items()}
 s=s[:i]+f"  const lines = {json.dumps(L)}, LEAD = 0.15, starts = {json.dumps(st)}, DURATION = {D}, ev = {json.dumps(ev)}, mood = {json.dumps(M['mood'])};\n"+s[j:]
 s=s.replace('starts, lines, ev,','starts, lines, ev, mood,'); open(d+'score.js','w').write(s); open(d+'song.js','w').write(open('parts/song.js').read()); print(n,D,ev)

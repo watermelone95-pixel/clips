@@ -11,5 +11,6 @@ s=ort.InferenceSession(m+'model.onnx'); k=[x.name for x in s.get_inputs()]; v=np
 for i,(cap,say) in enumerate(L):
     ids=[tok[c] for p in ph.phonemize('en-us',say or cap) for c in p+[' '] if c in tok]
     a=s.run(None,{k[0]:np.array([[0,*ids,0]],np.int64),k[1]:v[5][len(ids)][None],k[2]:np.array([1.0],np.float32)})[0].squeeze()
+    if n[0]=='L': k0=np.flatnonzero(np.abs(a)>0.012); a=a[max(0,k0[0]-1200):k0[-1]+2400]  # long videos: no dead air at the ends of a line
     sf.write(f'{d}/n{i}.wav',a,24000,subtype='PCM_16'); out.append([cap,round(len(a)/24000,2)])
 json.dump(out,open(d+'/lines.json','w')); print(n,'speech seconds:',round(sum(x[1] for x in out),1),[x[1] for x in out])

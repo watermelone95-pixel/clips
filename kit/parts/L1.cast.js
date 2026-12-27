@@ -68,3 +68,4 @@
     { coat: '#4f7a94', lapel: '#416880', legs: '#6b5a43', skin: '#e4b48c', hair: '#6a3d22', tunic: 1, kid: 1, trim: '#f0e4c8' }, // 67 boy
     { coat: '#d9b45a', trim: '#f4ead2', skin: '#edbf9f', hair: '#c98f4a', bob: 1, dress: 1, kid: 1 }, // 68 girl
     { coat: '#8a5a7a', trim: '#f4ead2', skin: '#8a5a3e', hair: '#1a1210', bob: 1, dress: 1, kid: 1 }, // 69 girl
+    { coat: '#2f3f63', lapel: '#d0a13e', legs: '#26304a', long: 1, skin: '#dfb091', hair: '#e2ddd2', beard: 1, old: 1, tunic: 1, badge: 1, trim: '#d0a13e' }, // 70 the emperor

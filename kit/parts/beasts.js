@@ -1,0 +1,22 @@
+  function emu(c, o, pose, p, { ell, shape, line, taper }) {
+    const a = (p / 12) * TAU, run = pose === 'run', B = '#6a5544', F = (x, y, rx, ry, n, seed, l = 60) => { for (let k = 0; k < n; k++) { const q = R(seed + k) * TAU, r = Math.sqrt(R(seed + k + 300)), X = x + Math.cos(q) * rx * r, Y = y + Math.sin(q) * ry * r; line(`M${X} ${Y}q${-l * 0.3} ${l * 0.35} ${-l * 0.25} ${l}`, 5 + R(k) * 5, ['rgba(35,24,18,.55)', 'rgba(150,125,98,.5)', 'rgba(90,70,54,.7)'][k % 3]); } };
+    if (pose !== 'run' && pose !== 'side') { // looking straight at you
+      ell(0, -330, 235, 330, B, 8); F(0, -360, 200, 280, 150, 11, 90); taper([0, -520], [0, -985], 88, 46, '#6d8794'); F(0, -600, 70, 110, 46, 90, 70); for (let k = 0; k < 26; k++) line(`M${(R(k) - 0.5) * 80} ${-700 - R(k + 9) * 260}l${(R(k + 4) - 0.5) * 20} 34`, 4, 'rgba(25,20,22,.55)');
+      const y = -1052, mad = expr0 === 'worry'; shape(`M-70 ${y + 10}Q-78 ${y - 88} 0 ${y - 96}Q78 ${y - 88} 70 ${y + 10}Q58 ${y + 66} 0 ${y + 70}Q-58 ${y + 66} -70 ${y + 10}Z`, '#4f6470', 7);
+      for (let k = 0; k < 22; k++) line(`M${-50 + k * 4.8} ${y - 78 + Math.abs(k - 11) * 2}q${(k - 11) * 3} -30 ${(k - 11) * 5} ${-44 - R(k) * 34}`, 5, '#1d1614');
+      const blink = p === 11; for (const s of [-1, 1]) { if (blink) line(`M${s * 44 - 20} ${y - 8}q20 10 40 0`, 7); else { ell(s * 44, y - 8, 25, 25, '#e8902c', 6); ell(s * 42, y - 7, 12, 12, '#0c0806'); ell(s * 42 - 5, y - 13, 4.5, 4.5, '#fff'); } line(`M${s * 14} ${y - (mad ? 26 : 38)}L${s * 74} ${y - (mad ? 50 : 40)}`, 11); }
+      shape(`M-42 ${y + 14}Q0 ${y - 18} 42 ${y + 14}L20 ${y + 92}Q0 ${y + 112} -20 ${y + 92}Z`, '#3a3230', 6); line(`M-32 ${y + 44}Q0 ${y + 66} 32 ${y + 44}`, 4, '#120c0a'); for (const s of [-1, 1]) ell(s * 11, y + 18, 4, 6, '#0c0806'); return;
+    }
+    const by = run ? -Math.abs(Math.sin(a)) * 26 : Math.sin(a) * 4;
+    for (const s of [-1, 1]) { const f = run ? Math.sin(a + (s > 0 ? Math.PI : 0)) : 0, up = run ? Math.max(0, Math.cos(a + (s > 0 ? Math.PI : 0))) : 0, hip = [-40 + s * 26, -500 + by], kn = [-70 + s * 26 + f * 90, -265 - up * 50], ft = [-30 + s * 30 + f * 170, -40 - up * 120]; taper(hip, kn, 50, 17, '#54443a'); taper(kn, ft, 15, 12, '#4d4a46'); line(`M${ft[0] - 24} ${ft[1] + 34}L${ft[0]} ${ft[1] + 8}L${ft[0] + 58} ${ft[1] + 36}M${ft[0]} ${ft[1] + 8}L${ft[0] + 30} ${ft[1] + 40}`, 13, '#2b2724'); }
+    const nk = run ? [208, -930 + by + Math.sin(a * 2) * 14] : [128, -1010 + by]; ell(-60, -610 + by, 205, 150, B, 8, -0.12); F(-70, -640 + by, 180, 110, 150, 40, 80); taper([90, -650 + by], nk, 66, 27, '#5f7682'); F(100, -680 + by, 44, 70, 34, 77, 60);
+    const [x, y] = nk; ell(x + 6, y - 14, 46, 38, '#3e4d56', 6); for (let k = 0; k < 9; k++) line(`M${x - 22 + k * 5} ${y - 44}q-8 -16 ${-16 - R(k) * 12} -28`, 4, '#1d1614'); shape(`M${x + 38} ${y - 28}Q${x + 80} ${y - 24} ${x + 104} ${y + 2}Q${x + 70} ${y + 8} ${x + 36} ${y + 6}Z`, '#2f2927', 5); ell(x + 18, y - 20, 11, 11, '#e8902c', 4); ell(x + 20, y - 20, 5, 5, '#0c0806');
+  }
+  let expr0 = 'calm';
+  function bear(c, o, pose, p, { ell, shape, line, taper }) {
+    const a = (p / 12) * TAU, B = '#3b2a22', w = Math.sin(a) * 10; for (const s of [-1, 1]) { taper([s * 80, -330], [s * 88, -70], 80, 66, B); ell(s * 96, -30, 78, 34, '#2c1f19', 7); }
+    ell(0, -500, 205, 290, B, 8); ell(0, -450, 125, 190, '#5a4335'); for (let k = 0; k < 120; k++) line(`M${(R(k) - 0.5) * 340} ${-760 + R(k + 50) * 500}q-4 18 2 40`, 4, k % 2 ? 'rgba(15,8,6,.45)' : 'rgba(140,105,80,.3)');
+    for (const s of [-1, 1]) taper([s * 165, -680], [s * 205 + w * s, -500 + w], 62, 48, B); for (const s of [-1, 1]) { ell(s * 205 + w * s, -470 + w, 54, 50, '#2c1f19', 7); for (const k of [-1, 0, 1]) line(`M${s * 205 + w * s + k * 24} ${-436 + w}l${k * 4} 26`, 8, '#d8ccb4'); }
+    const y = -960; for (const s of [-1, 1]) { ell(s * 98, y - 92, 44, 42, B, 7); ell(s * 98, y - 88, 22, 20, '#6b4c3c'); } ell(0, y, 142, 126, B, 8); ell(0, y + 46, 74, 60, '#8a6a52', 5); ell(0, y + 14, 27, 19, '#120c0a'); for (const s of [-1, 1]) { ell(s * 54, y - 26, 14, 15, '#0c0806'); ell(s * 54 - 4, y - 31, 4.5, 4.5, '#fff'); line(`M${s * 28} ${y - 62}L${s * 80} ${y - 56}`, 9, '#1a110d'); } line(`M0 ${y + 32}V${y + 58}M-34 ${y + 66}Q0 ${y + 88} 34 ${y + 66}`, 6);
+    c.save(); c.translate(0, y + 82); c.rotate(0.12 + w * 0.01); shape('M-110 0Q-40 -44 60 -12L112 -40L104 0L112 40L60 12Q-40 44 -110 0Z', '#a9b9bd', 6); ell(-78, -6, 7, 7, '#120c0a'); line('M-54 -18Q-44 0 -54 18M-20 -10Q0 0 -20 12M10 -8Q28 0 10 8', 3, 'rgba(20,20,30,.6)'); c.restore();
+  }

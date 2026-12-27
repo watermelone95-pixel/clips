@@ -6,60 +6,60 @@
   {
    "name": "L1_00",
    "topic": "Opening: quick look at the wildest scenes + title",
-   "status": "todo"
+   "status": "drawn"
   },
   {
    "name": "L1_01",
    "topic": "Kentucky Meat Shower 1876",
-   "status": "todo"
+   "status": "rendered"
   },
   {
    "name": "L1_02",
    "topic": "Victor Lustig sells the Eiffel Tower 1925",
-   "status": "todo"
+   "status": "rendered"
   },
   {
    "name": "L1_03",
    "topic": "Cadaver Synod 897",
-   "status": "todo"
+   "status": "drawn"
   },
   {
    "name": "L1_04",
    "topic": "Jack the baboon signalman",
-   "status": "todo"
+   "status": "drawn"
   },
   {
    "name": "L1_05",
    "topic": "Children sent by mail 1913",
-   "status": "todo"
+   "status": "drawn"
   },
   {
    "name": "L1_06",
    "topic": "Pig War 1859",
-   "status": "todo"
+   "status": "drawn"
   },
   {
    "name": "L1_07",
    "topic": "Oregon exploding whale 1970",
-   "status": "todo"
+   "status": "drawn"
   },
   {
    "name": "L1_08",
    "topic": "Wojtek the soldier bear",
-   "status": "todo"
+   "status": "drawn"
   },
   {
    "name": "L1_09",
    "topic": "Lake Peigneur 1980",
-   "status": "todo"
+   "status": "drawn"
   },
   {
    "name": "L1_10",
    "topic": "1904 Olympic marathon",
-   "status": "todo"
+   "status": "drawn"
   }
  ],
- "heartbeat": "2026-12-27T02:17:26Z",
+ "heartbeat": "2026-12-27T02:22:35Z",
  "timings": "",
  "notes": "Script = parts/L1_NN.lines.json (facts checked). All chapters share parts/L1.cast.js. L1_00 is the cold open and is drawn LAST, from sets of the other chapters.",
  "sources": [
@@ -84,5 +84,28 @@
   "64parishes.org/entry/lake-peigneur-drilling-accident",
   "smithsonianmag.com/history/how-the-1904-marathon-became-one-of-the-weirdest-olympic-events-of-all-time-14910747",
   "olympics.com/ioc/news/the-strange-case-of-the-st-louis-1904-marathon"
- ]
+ ],
+ "next_plan": {
+  "number": 2,
+  "channel": "Respawn Clips YouTube",
+  "title": "5 People Who Survived the Impossible",
+  "chapters": "L2_00 cold open, then two chapters each: 01-02 Nicholas Alkemade, 03-04 Violet Jessop, 05-06 Hugh Glass, 07-08 Ada Blackjack, 09-10 Poon Lim. Scripts in parts/L2_NN.lines.json, facts checked.",
+  "sources": [
+   "rafmuseum.org.uk/blog/the-indestructible-alkemade",
+   "en.wikipedia.org/wiki/Nicholas_Alkemade",
+   "en.wikipedia.org/wiki/Violet_Jessop",
+   "mentalfloss.com (Violet Jessop)",
+   "nationalgeographic.com (Violet Jessop)",
+   "history.co.uk/articles/unsinkable-violet-jessop",
+   "historynet.com (Hugh Glass)",
+   "history.com (Hugh Glass)",
+   "en.wikipedia.org/wiki/Hugh_Glass",
+   "nps.gov (Ada Blackjack)",
+   "atlasobscura.com/articles/ada-blackjack-arctic-survivor",
+   "history.com/articles/ada-blackjack-inuit-wrangel-island",
+   "en.wikipedia.org/wiki/Poon_Lim",
+   "todayifoundout.com (Poon Lim)",
+   "guinnessworldrecords.com (longest time adrift alone on a raft)"
+  ]
+ }
 }

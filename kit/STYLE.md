@@ -3,6 +3,7 @@
 Newer examples: deer.js, rabbit.js, ball.js, almanac.js. Approved examples: parts/molasses.js, emu.js, dance.js, roy.js. **Read two of them fully before writing a new one, and copy their structure.** Never change the look: base/, engine/, parts/extra.js, beasts.js and song.js are shared. Only add to them, and only when an old film still previews the same.
 
 ## The look
+- **Confirmed by the user on Dec 27, 2026, after the deer, rabbit, ball and almanac shorts: keep this animation for all 4 channels (All Around Clips TikTok, Respawn_clips TikTok, A.R.C YouTube, Respawn Clips YouTube).** Do not switch styles unless he asks.
 - 1080x1920, 30 fps. Painted 2D people with thick dark outlines standing in a 3D world. Warm light, soft film grain, big sky.
 - Rhythm: wide shots and big face close-ups alternate, about 14 to 17 shots. Something moves in every shot.
 - Line 0 is the hook over the wildest picture. Line 1 is the gold and red carved title card. The last line is the payoff.

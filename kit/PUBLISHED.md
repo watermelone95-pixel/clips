@@ -10,3 +10,4 @@
 | 2026-12-26 | Great Emu War 1932 | A.R.C YouTube | https://www.youtube.com/shorts/tkrORO1wIFY |
 | 2026-12-26 | Dancing Plague 1518 | Respawn_clips TikTok, All Around Clips TikTok | |
 | 2026-12-26 | Roy Sullivan, lightning 7 times | Respawn Clips YouTube | https://www.youtube.com/shorts/mxSjjIYSwew |
+| 2026-12-27 | Deer glow under ultraviolet light (trend: Univ. of Georgia deer study, in the news Dec 10-25, e.g. SciTechDaily Dec 25, WBAL Dec 22) | All Around Clips TikTok | sent |

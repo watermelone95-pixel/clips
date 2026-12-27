@@ -1,5 +1,6 @@
 # Published (newest last)
 **Topics changed on Dec 26, 2026 at 8:35 PM: before starting any new video, read "Picking topics" in STYLE.md. New videos are about things trending now, not only history.**
+**Being made right now, do not pick these topics: number 3 "What If the Sun Disappeared Right Now?" (A.R.C YouTube) and number 4 "What If You Were the Last Person on Earth?" (Respawn Clips YouTube). The next free number is 5.**
 
 | Date | Topic | Channel | Link |
 |---|---|---|---|

@@ -81,6 +81,8 @@ The user's words: don't just make them about history, make them about things tha
 - Never wait with `pgrep -f "go.sh NAME"` inside `bash -c`: it finds itself and waits forever. Put the renders in one script, one after the other.
 - `"long":1` in @@META lets a short use the helpers in parts/long.js. `python3 look.py NAME` works for shorts too and is the fastest check.
 
+- `Gm('name', () => 0)` reuses a shape another set made. If the render starts later in the film, that set was never built and the render stops there again and again ("addEventListener is not a function"). Always give Gm the full recipe. When a render stops, read out/r.log first, then continue with `bash go_resume.sh NAME file-name` (keeps the finished part files).
+
 ## Must pass before posting
 Look at final.png and at full-size frames of any shot you doubt. Post only if all of these are true: every fact was checked; no cut-off heads, odd props or empty shots; captions spelled right and matching the voice; length 50 to 60 seconds; go.sh reported no black, frozen or silent stretch and max volume below 0 dB. If one fails, fix it and render again. If it still fails, do not post it, and say so.
 

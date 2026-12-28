@@ -5,6 +5,18 @@ Newer examples: deer.js, rabbit.js, ball.js, almanac.js. Approved examples: part
 ## The look
 - **NEW LOOK FOR SHORTS (v2), Dec 28, 2026. The user asked for animation "1000 times better", so every new short is made with v2: real 3D characters. The old paper look (build.py) stays only for long videos until he says otherwise.**
 
+## THE WHAT IFFER STANDARD (the user's master prompt, Dec 28, 2026: "apply these standards to every future short")
+- Exactly 60 seconds, 9:16. Target 4K and 60 frames a second where the machine can do it. No intros, logos or filler.
+- Story clock: 0-3 s hook (an unbelievable "what if" question over the wildest event), 3-10 setup, 10-20 escalation, 20-35 chaos, 35-45 twist, 45-55 climax, 55-60 payoff that links back to the first frame. At least three WOW moments. Something new to look at every 1 to 3 seconds, and never the same camera angle twice in a row.
+- Characters: no stiff or looping movement. Fingers, eyes, brows, mouth, shoulders, breathing, blinking. Hair and clothes react. Weight, momentum, gravity. Real lip sync. Each character has their own look, way of moving and voice, and the same look in every shot. They touch and react to the world.
+- World: foreground, middle and background in every shot, moving clouds, trees, water, smoke, debris and people. Things break. The light changes with the story. No empty or flat backgrounds.
+- Camera: mix orbits, close-ups, first person, over the shoulder, low hero angles, aerials, tracking, slow motion, fly-throughs, shake on impacts, focus pulls.
+- Voice: 125 to 150 words, energetic and natural, louder and softer with the story, pauses before big moments, different voices for characters.
+- Sound: real effects for steps, wind, impacts, cloth, breaking, whooshes, deep bass and background, placed left/right and near/far. Original music that builds, peaks at the climax and goes quiet just before big impacts.
+- Captions: 2 to 5 words, key word in colour, gentle pop, away from faces.
+- Before delivering: watch the rendered film and fix stiff movement, weak faces, glitches, flat places, repeated angles, sound or caption errors. Render again if needed. Never claim a check that was not done.
+- The user's words: prioritise quality, originality and emotion. Do the improvements, do not just describe them.
+
 ## v2: how to make a short with 3D characters
 - Models to copy: parts/mosq.js, worm.js, bomb.js, grape.js. Engine: v2/stage.js (light, focus, glow, shapes, sea, clouds), v2/people.js (characters), v2/things.js (shared props), v2/end.js (captions, titles, cuts). Only add to them.
 - Steps: lines.json, `python3 voice.py NAME`, write parts/NAME.js, `python3 build3.py NAME`, `python3 look.py NAME [shots]`, fix, `bash go.sh NAME file-name` (25 to 35 minutes a film). Never run build3.py on a film that is rendering.

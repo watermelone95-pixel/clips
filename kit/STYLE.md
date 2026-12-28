@@ -131,3 +131,13 @@ The user's Claude plan has a 5-hour limit that all runs and his own chats share.
 - Animals drawn facing right get a dark face (the light comes from the left): draw them facing left and flip.
 - Thin gold or green stamps are hard to read on bright pictures: use `tag5` (dark text on cream paper).
 - Windsor's daily YouTube quota can run out in the evening (it resets at midnight Pacific, 3 AM Eastern). A finished video then waits in QUEUE.json.
+
+## v3: how to make a What Iffer short (toon look, 60 fps, many voices, real sound effects)
+
+Model film: `parts/spin.js`, `parts/spin.lines.json`, `parts/spin.sound.py` ("What if Earth stopped spinning for one second?"). STEPS: `python3 voice3.py NAME` (voices narr, you, pal, man, gran, crowd), `python3 build3.py NAME`, `python3 look.py NAME [shots]`, `python3 parts/NAME.sound.py` (all effects and music, `v3/snd.py`), then `go60.sh NAME out-name` alone on the machine (about an hour).
+- First line of the film: `//@@META{"look":"toon","fps":60,"dur":60,"lead":0,"at":[start of every line],"ev":{name: seconds}}`. Time the events first, then the sounds use the same numbers.
+- `you()` + `actY()` draw the hero. `aim: camera position` turns the head to the camera: use it in every flying shot, or you see a black ball without a face. `clr: 1` in the square keeps things from flying into the lens.
+- `act()` now resets the body's tilt on every call: set `root.rotation` after it, never before.
+- Keep heads above the middle of the frame: captions sit at 60 to 66 percent of the height.
+- `dots(... {normal: 1})` become hard cartoon bubbles in the toon look (foam, smoke) when op > 0.4. In shaders write pow(max(0., x), n): a negative number makes white dots.
+- Look at the film every half second (`render.js stills`, 120 frames) before the long render.

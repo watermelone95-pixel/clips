@@ -2,10 +2,11 @@ import sys,json,re,os,shutil
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 n=sys.argv[1]; d=f'f_{n}/'
 a=open('base/art.js').read()
+vx=lambda k:open(f'parts/{V}.{k}.js').read() if (V:=n.split('_')[0]) and os.path.exists(f'parts/{V}.{k}.js') else ''  # optional animals and sets shared by one long video: parts/L5.beasts.js, parts/L5.sets.js
 def q(x,y):
     global a
     assert a.count(x)==1,(a.count(x),x[:60]); a=a.replace(x,y)
-q("  function person(c, o, pose, p, expr) {",open('parts/beasts.js').read()+open('parts/beasts_long.js').read()+"  function person(c, o, pose, p, expr) {")
+q("  function person(c, o, pose, p, expr) {",open('parts/beasts.js').read()+open('parts/beasts_long.js').read()+vx('beasts')+"  function person(c, o, pose, p, expr) {")
 q("    const a = (p / 12) * TAU, run = pose === 'run', walk = pose === 'walk'","    if (o.beast) { expr0 = expr; ({ emu, bear, ...BEASTS })[o.beast](c, o, pose, p, { ell, shape, line, taper }, expr); c.restore(); paint(c, PW, PH, o.id); return; }\n    const a = (p / 12) * TAU, run = pose === 'run', walk = pose === 'dance' || pose === 'walk'")
 q("[60 - swing * 90, -830]] : POSE[pose];","[60 - swing * 90, -830]] : pose === 'dance' ? [[-172, -900 - swing * 90], [-190 + swing * 40, -960 - swing * 210], [172, -900 + swing * 90], [190 + swing * 40, -960 + swing * 210]] : POSE[pose];")
 q("    else {\n      shape(`M-36 ${sh - 20}L36","    else if (o.tunic) { shape(`M-32 ${sh - 20}L32 ${sh - 20}L0 ${sh + 78}Z`, o.trim || '#d9cfb8', 5); for (const s of [-1, 1]) shape(`M${s * 34} ${sh - 28}L${s * 70} ${sh + 8}L${s * 26} ${sh + 58}L0 ${sh + 74}Z`, o.lapel || o.coat, 5); line(`M0 ${sh + 78}L2 ${hem + 14 + by}`, 4); for (const s of [-1, 1]) if (o.pocket) shape(`M${s * 30} ${sh + 110}h${s * 44}v50h${-s * 44}Z`, o.lapel || o.coat, 4); shape(`M-94 ${sh + 252}Q0 ${sh + 272} 94 ${sh + 252}L95 ${sh + 282}Q0 ${sh + 302} -95 ${sh + 282}Z`, '#33231c', 5); shape(`M-16 ${sh + 260}h32v32h-32Z`, '#c9a25a', 4); if (o.badge) shape(`M46 ${sh + 78}l8 16 18 2 -13 12 4 18 -17 -9 -17 9 4 -18 -13 -12 18 -2Z`, '#e0b64c', 4); line(`M-60 ${sh + 310}Q-56 ${hem - 60} -66 ${hem}M58 ${sh + 310}Q66 ${hem - 60} 60 ${hem}`, 3, 'rgba(20,10,8,.55)'); }\n    else {\n      shape(`M-36 ${sh - 20}L36")
@@ -32,7 +33,7 @@ i=a.index('  const CAST = ['); j=a.index('  ].map((o, id)'); a=a[:i]+'  const CA
 open(d+'art.js','w').write(a)
 f=open('base/film.js').read()
 i=f.index('  // ---------- sets ----------'); j=f.index('  const built = {}; let gl;')
-f=f[:i]+open('parts/extra.js').read()+(open('parts/long.js').read() if '16:9' in film[:200] or '"long":1' in film[:200] else '')+'  const SETS = {\n'+sets+'  };\n'+f[j:]
+f=f[:i]+open('parts/extra.js').read()+(open('parts/long.js').read() if '16:9' in film[:200] or '"long":1' in film[:200] else '')+vx('sets')+'  const SETS = {\n'+sets+'  };\n'+f[j:]
 i=f.index('  function title(ctx, u)'); j=f.index('  function white('); f=f[:i]+titl+f[j:]
 i=f.index('  const CUTS = ['); j=f.index('  function caption('); f=f[:i]+'  const CUTS = [\n'+cuts+'  ];\n'+f[j:]
 f=f.replace('&& ![5, 13].includes(k)','').replace('(/\\.$/.test(w)','(/[.?]$/.test(w)'); assert '[.?]$' in f

@@ -1,10 +1,71 @@
 {
  "number": 5,
  "channel": "A.R.C YouTube",
- "title": "",
- "trend": "",
- "chapters": [],
- "heartbeat": "2026-12-27T23:50Z",
+ "title": "7 New Animals of 2026 That Were Hiding in Plain Sight",
+ "trend": "Year-end 'new species of 2026' lists going around now: Science News 'We loved meeting these 6 species this year' (Dec 23, 2026), ZME Science '15 incredible animals scientists discovered in 2026' (Dec 22), Mongabay Kids (Dec 15), plus the Colorado Miipuvuchi shrew news (Dec 14-17: CU Boulder, National Geographic, Axios, CP24).",
+ "chapters": [
+  {
+   "name": "L5_00",
+   "topic": "Cold open",
+   "status": "todo"
+  },
+  {
+   "name": "L5_01",
+   "topic": "7 Epigonus masamunei, fish inside a fish",
+   "status": "todo"
+  },
+  {
+   "name": "L5_02",
+   "topic": "6 Taczanowskia waska, zombie spider",
+   "status": "todo"
+  },
+  {
+   "name": "L5_03",
+   "topic": "5 Microeledone galapagensis, blue octopus",
+   "status": "todo"
+  },
+  {
+   "name": "L5_04",
+   "topic": "4 Solenostomus snuffleupagus, hairy ghost pipefish",
+   "status": "todo"
+  },
+  {
+   "name": "L5_05",
+   "topic": "3 Miipuvuchi shrew",
+   "status": "todo"
+  },
+  {
+   "name": "L5_06",
+   "topic": "2 Likweli monkey",
+   "status": "todo"
+  },
+  {
+   "name": "L5_07",
+   "topic": "1 Tilcayo cat + ending",
+   "status": "todo"
+  }
+ ],
+ "heartbeat": "2026-12-28T00:14Z",
  "posted": null,
- "timings": ""
+ "timings": "",
+ "notes": "Script = parts/L5_NN.lines.json, all facts checked. Shared cast L5.cast.js, animals L5.beasts.js, sets L5.sets.js (build.py adds them by itself).",
+ "sources": [
+  "sciencenews.org/article/new-species-discovered-2026-best-2026",
+  "news.mongabay.com (Epigonus masamunei, Nov 2026)",
+  "a-z-animals.com (Epigonus masamunei)",
+  "leibniz-lib.de (Taczanowskia waska, Apr 7 2026)",
+  "discovermagazine.com (fungus spider)",
+  "fieldmuseum.org (blue octopus)",
+  "nationalgeographic.com/animals/article/microeledone-galapagensis-little-blue-octopus",
+  "smithsonianmag.com (Snuffleupagus fish)",
+  "nationalgeographic.com/animals/article/snuffleupagus-fish",
+  "colorado.edu/today/node/57278",
+  "nationalgeographic.com/animals/article/new-mammal-shrew",
+  "fau.edu/newsdesk/articles/new-monkey-species-congo",
+  "news.yale.edu/2026/07/15/meet-likweli-new-monkey-species-discovered-congo-basin",
+  "npr.org/transcripts/nx-s1-5894964-e1",
+  "nationalgeographic.com/animals/article/meet-the-first-new-cat-species-discovered-in-100-years",
+  "sciencenews.org/article/new-living-tiger-cat-species-100-years",
+  "aljazeera.com/news/2026/9/18"
+ ]
 }

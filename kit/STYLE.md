@@ -3,7 +3,17 @@
 Newer examples: deer.js, rabbit.js, ball.js, almanac.js. Approved examples: parts/molasses.js, emu.js, dance.js, roy.js. **Read two of them fully before writing a new one, and copy their structure.** Never change the look: base/, engine/, parts/extra.js, beasts.js and song.js are shared. Only add to them, and only when an old film still previews the same.
 
 ## The look
-- **Confirmed by the user on Dec 27, 2026, after the deer, rabbit, ball and almanac shorts: keep this animation for all 4 channels (All Around Clips TikTok, Respawn_clips TikTok, A.R.C YouTube, Respawn Clips YouTube).** Do not switch styles unless he asks.
+- **NEW LOOK FOR SHORTS (v2), Dec 28, 2026. The user asked for animation "1000 times better", so every new short is made with v2: real 3D characters. The old paper look (build.py) stays only for long videos until he says otherwise.**
+
+## v2: how to make a short with 3D characters
+- Models to copy: parts/mosq.js, worm.js, bomb.js, grape.js. Engine: v2/stage.js (light, focus, glow, shapes, sea, clouds), v2/people.js (characters), v2/things.js (shared props), v2/end.js (captions, titles, cuts). Only add to them.
+- Steps: lines.json, `python3 voice.py NAME`, write parts/NAME.js, `python3 build3.py NAME`, `python3 look.py NAME [shots]`, fix, `bash go.sh NAME file-name` (25 to 35 minutes a film). Never run build3.py on a film that is rendering.
+- People: `g = guy(scene, {skin, hair, hairc, top, legs, dress, hat, glasses, beard, coat, k: size})`, then every frame `act(g, x, z, turn, t, {pose, mood, look, gaze, talk: talk(t), set: {...}})`. Moods: calm smile joy shock worry sad angry smug think asleep. Poses: idle walk run cheer dance shock cover point up wave think hold armout eat sit crouch pull lean. A change of pose glides with `from` and `k`.
+- Framing: the picture is about 0.39 x distance wide, so two people side by side need the camera 5.5 to 6.5 away, three need 6 to 7. Aim the camera (l) below the faces so they sit above the captions (captions are at 72 percent of the height).
+- Every shot: the camera moves (`cg`), somebody or something acts, and something small moves in the air (rain, dust, bubbles, confetti, hearts). Change the picture every 2 to 6 seconds. Cut type 2 is a whip pan.
+- `ap` is the focus blur (0.2 for wide, 1 for close), `fz` how deep the sharp zone is.
+- Mistakes already made: a long shape with a round head standing upright looks rude, so give creatures a clearly different shape; hands hold things only if the prop follows `g.hand[1].position` (times the size `k`); heads poke through tables, so check heights; flat round discs look like lily pads, use many small blobs; a file made with `cat > file` and no text waits forever.
+
 - 1080x1920, 30 fps. Painted 2D people with thick dark outlines standing in a 3D world. Warm light, soft film grain, big sky.
 - Rhythm: wide shots and big face close-ups alternate, about 14 to 17 shots. Something moves in every shot.
 - Line 0 is the hook over the wildest picture. Line 1 is the gold and red carved title card. The last line is the payoff.

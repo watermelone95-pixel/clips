@@ -22,3 +22,4 @@
 | 2026-12-28 | Mosquito magnet festival study, first short with the v2 3D look (trend: SciTechDaily Dec 27, Gizmodo Dec 14, study Dec 10) | All Around Clips TikTok | sent |
 | 2026-12-28 | Why it is called a bomb cyclone, QE2 storm 1978 (trend: East Coast nor'easter Dec 28, Weather.com) | Respawn Clips YouTube | https://www.youtube.com/shorts/0NRWnBu7TGU |
 | 2026-12-28 | 12 grapes under the table on New Year's Eve (trend: New Year's grape tradition, TrendFork, Heraldo USA) | Respawn_clips TikTok | sent |
+| 2026-12-28 | Real life sandworm, priapulid DNA (trend: Dune movie; SciTechDaily Dec 27) | A.R.C YouTube | https://www.youtube.com/shorts/oQibml3_Ces |

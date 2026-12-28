@@ -1,0 +1,84 @@
+[
+ {
+  "cap": "What if, at midnight, Earth stopped spinning?",
+  "sp": 1.12
+ },
+ {
+  "cap": "Just for one second?",
+  "sp": 0.98
+ },
+ {
+  "cap": "Right now, you're in New York, moving almost 800 miles an hour.",
+  "say": "Right now, you're in New York, moving almost eight hundred miles an hour.",
+  "sp": 1.12
+ },
+ {
+  "cap": "You can't feel it, because everything moves with you.",
+  "sp": 1.1
+ },
+ {
+  "cap": "Then Earth hits the brakes. And you don't.",
+  "sp": 1.02
+ },
+ {
+  "cap": "Uh oh.",
+  "say": "Uh, oh!",
+  "v": "you",
+  "sp": 0.95
+ },
+ {
+  "cap": "Everything loose keeps going. People. Pizza. Taxis.",
+  "sp": 1.14
+ },
+ {
+  "cap": "The air keeps going too. A wind, more than twice as fast as any tornado ever measured.",
+  "sp": 1.16
+ },
+ {
+  "cap": "And so does the ocean.",
+  "sp": 0.95
+ },
+ {
+  "cap": "Are you surfing on a taxi?!",
+  "v": "pal",
+  "sp": 1.12
+ },
+ {
+  "cap": "I guess so!",
+  "v": "you",
+  "sp": 1.05
+ },
+ {
+  "cap": "But at the North Pole, something strange happens.",
+  "sp": 0.98
+ },
+ {
+  "cap": "Almost nothing.",
+  "sp": 0.85
+ },
+ {
+  "cap": "There, you only turn in place. Once a day.",
+  "sp": 1.02
+ },
+ {
+  "cap": "One second is up. Earth starts again.",
+  "sp": 0.98
+ },
+ {
+  "cap": "Now the twist. You never slowed down. So in theory, you match it perfectly.",
+  "sp": 1.12
+ },
+ {
+  "cap": "You just drop. More than a thousand feet from where you started.",
+  "sp": 1.06
+ },
+ {
+  "cap": "The good news? It would take something like a crashing planet to stop Earth like that.",
+  "sp": 1.14
+ },
+ {
+  "cap": "So, what if it spun faster?",
+  "v": "you",
+  "sp": 1.0
+ }
+]

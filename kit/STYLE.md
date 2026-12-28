@@ -86,7 +86,7 @@ Look at final.png and at full-size frames of any shot you doubt. Post only if al
 
 **THE_WHAT_IFFER posts only "What If" videos, nothing else (the user's rule, Dec 27, 2026).** See "If a video is a What If" below.
 
-YouTube: public, not made for kids, category 27, title under 70 characters ending in #shorts. TikTok: caption with 4 or 5 hashtags, is_ai_generated true.
+YouTube: public, not made for kids, category 27, title under 70 characters ending in #shorts. TikTok: caption with 4 or 5 hashtags, is_ai_generated false. Carlos's rule (Dec 28, 2026): no AI label, AI hashtag or "made with AI" line on his videos, YouTube or TikTok. This is fine for our cartoons; both platforms still require the label on realistic AI images, video or voices of real people, so if a film ever has those, hold it and ask him.
 Windsor needs a public link. Shorts go on the `media` branch, long videos on the `long` branch. Every file must be under 100 MB.
 
 ## Posting a short (as soon as it passes the checks)

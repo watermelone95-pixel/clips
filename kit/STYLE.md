@@ -103,6 +103,7 @@ Windsor needs a public link. Shorts go on the `media` branch, long videos on the
   `git init -q -b media && git add -A && git commit -qm media && git push -f https://github.com/watermelone95-pixel/clips media`
 - Link: https://raw.githubusercontent.com/watermelone95-pixel/clips/media/FILE.mp4 (check it answers 200 with the full size before posting).
 - Post it, then add it to PUBLISHED.md straight away, commit, `git pull --rebase origin main`, push. That way it can never be posted twice.
+- **Right before every post, run Windsor's get_action_history and look for the same file name, and read PUBLISHED.md again.** A run can restart in the middle and forget that it already posted (Dec 28, 2026: the cat short went out twice).
 - `kit/QUEUE.json` lists finished videos that could not be posted (limit, sign-in). Try those first next time, and take them out once posted. Keep their files on the branch.
 - Force-push only `media` and `long`, never `main`. The shorts run and the long-video run can overlap, so always pull with rebase before pushing main.
 

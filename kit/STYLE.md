@@ -3,6 +3,7 @@
 Newer examples: deer.js, rabbit.js, ball.js, almanac.js. Approved examples: parts/molasses.js, emu.js, dance.js, roy.js. **Read two of them fully before writing a new one, and copy their structure.** Never change the look: base/, engine/, parts/extra.js, beasts.js and song.js are shared. Only add to them, and only when an old film still previews the same.
 
 ## The look
+- **Respawn Clips long videos (the user, Dec 28, 2026, after The Lost Battalion was posted: "just keep that same animation for Respawn Clips"): keep the painted look of video 8 (build.py, parts/L8.*, go8.sh). Model: parts/L8_06.js.**
 - **NEW LOOK FOR SHORTS (v2), Dec 28, 2026. The user asked for animation "1000 times better", so every new short is made with v2: real 3D characters. The old paper look (build.py) stays only for long videos until he says otherwise.**
 
 ## THE WHAT IFFER STANDARD (the user's master prompt, Dec 28, 2026: "apply these standards to every future short")

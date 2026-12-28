@@ -1,0 +1,7 @@
+# usage: go8.sh NAME  - faster go.sh for big 3D long videos: the frames are encoded once. Result: chapters/NAME.mkv (high quality video + finished sound); encode the whole film at the end
+set -e; cd "$(dirname "$(readlink -f "$0")")"; mkdir -p chapters; cd f_$1; rm -f part*.mp4; node song.js; N=$(node -p "const s=require('./score');Math.round(s.DURATION*30)"); : > out/list.txt
+for ((a=0;a<N;a+=600)); do b=$((a+600)); ((b>N)) && b=$N; ok=; for try in 1 2 3; do F0=$a F1=$b timeout -k 5 1500 node engine/render.js video >>out/r.log 2>&1 && ok=1 && break; done; [ $ok ]; cp out/video.mp4 part$a.mp4; echo "file '../part$a.mp4'" >> out/list.txt; done
+in=(); fc=""; mx=""; i=0; for s in $(node -e "const s=require('./score');console.log(s.starts.map(x=>Math.round((x+s.LEAD)*1000)).join(' '))"); do in+=(-i n$i.wav); fc+="[$((i+1))]adelay=$s:all=1[a$i];"; mx+="[a$i]"; i=$((i+1)); done
+ffmpeg -v error -y -i out/music.wav "${in[@]}" -filter_complex "$fc${mx}amix=inputs=$i:normalize=0,aresample=48000,apad,asplit[v][key];[0:a]aresample=48000,volume=0.55[m];[m][key]sidechaincompress=threshold=0.04:ratio=5:release=300[d];[d][v]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5[a]" -map "[a]" -ar 48000 -t $(node -p "require('./score').DURATION") out/mix.wav
+ffmpeg -v error -y -f concat -safe 0 -i out/list.txt -i out/mix.wav -map 0:v -map 1:a -c:v copy -c:a pcm_s16le ../chapters/tmp_$1.mkv; mv ../chapters/tmp_$1.mkv ../chapters/$1.mkv; rm -f part*.mp4 out/video.mp4
+ffprobe -v error -show_entries format=duration,size -of csv=p=0 ../chapters/$1.mkv

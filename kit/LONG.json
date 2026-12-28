@@ -32,7 +32,7 @@
   {
    "name": "L5_05",
    "topic": "3 Miipuvuchi shrew",
-   "status": "drawn"
+   "status": "rendered"
   },
   {
    "name": "L5_06",
@@ -45,7 +45,7 @@
    "status": "drawn"
   }
  ],
- "heartbeat": "2026-12-28T01:55Z",
+ "heartbeat": "2026-12-28T02:22Z",
  "posted": null,
  "timings": "",
  "notes": "Script = parts/L5_NN.lines.json, all facts checked. Shared cast L5.cast.js, animals L5.beasts.js, sets L5.sets.js (build.py adds them by itself).",

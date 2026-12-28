@@ -24,3 +24,4 @@
 | 2026-12-28 | 12 grapes under the table on New Year's Eve (trend: New Year's grape tradition, TrendFork, Heraldo USA) | Respawn_clips TikTok | sent |
 | 2026-12-28 | Real life sandworm, priapulid DNA (trend: Dune movie; SciTechDaily Dec 27) | A.R.C YouTube | https://www.youtube.com/shorts/oQibml3_Ces |
 | 2026-12-28 | What If Earth Stopped Spinning for One Second? (first v3 What Iffer short, toon look, 60 fps; hook: New Year's Eve midnight) | THE_WHAT_IFFER YouTube | https://www.youtube.com/shorts/1Ck-8pZvs3A |
+| 2026-12-28 | LONG 8: The Lost Battalion, 1918 (550 Americans surrounded in the Argonne; Whittlesey, McMurtry, Krotoshinsky, Cher Ami; 14:49, old painted look, asked for by the user in chat; file on the `lost-battalion` branch) | Respawn Clips YouTube | https://www.youtube.com/watch?v=ex-2g-sahWg |

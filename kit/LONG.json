@@ -12,17 +12,17 @@
   {
    "name": "L5_01",
    "topic": "7 Epigonus masamunei, fish inside a fish",
-   "status": "drawn"
+   "status": "rendered"
   },
   {
    "name": "L5_02",
    "topic": "6 Taczanowskia waska, zombie spider",
-   "status": "drawn"
+   "status": "rendered"
   },
   {
    "name": "L5_03",
    "topic": "5 Microeledone galapagensis, blue octopus",
-   "status": "drawn"
+   "status": "rendered"
   },
   {
    "name": "L5_04",
@@ -45,7 +45,7 @@
    "status": "drawn"
   }
  ],
- "heartbeat": "2026-12-28T00:46Z",
+ "heartbeat": "2026-12-28T01:29Z",
  "posted": null,
  "timings": "",
  "notes": "Script = parts/L5_NN.lines.json, all facts checked. Shared cast L5.cast.js, animals L5.beasts.js, sets L5.sets.js (build.py adds them by itself).",
@@ -67,5 +67,46 @@
   "nationalgeographic.com/animals/article/meet-the-first-new-cat-species-discovered-in-100-years",
   "sciencenews.org/article/new-living-tiger-cat-species-100-years",
   "aljazeera.com/news/2026/9/18"
- ]
+ ],
+ "next": {
+  "number": 6,
+  "channel": "Respawn Clips YouTube",
+  "title": "Voyager 1 Went Silent. A Paper From 1981 Saved It.",
+  "trend": "Voyager 1 reached one light-day (Nov 18, 2026), went silent 24 days, science data back Dec 19: NASA blog Dec 22, CNN/AccuWeather Dec 23, Boing Boing Dec 24, NASA top 10 of 2026 lists Dec 26.",
+  "chapters": [
+   {
+    "name": "L6_00",
+    "status": "drawn"
+   },
+   {
+    "name": "L6_01",
+    "status": "drawn"
+   },
+   {
+    "name": "L6_02",
+    "status": "drawn"
+   },
+   {
+    "name": "L6_03",
+    "status": "drawn"
+   },
+   {
+    "name": "L6_04",
+    "status": "drawn"
+   },
+   {
+    "name": "L6_05",
+    "status": "drawn"
+   },
+   {
+    "name": "L6_06",
+    "status": "drawn"
+   },
+   {
+    "name": "L6_07",
+    "status": "drawn"
+   }
+  ],
+  "notes": "Script parts/L6_NN.lines.json (facts checked), cast L6.cast.js, sets L6.sets.js, thumbnail TH6.js (copy L6.sets.js to TH6.sets.js before building it). Length 9:54."
+ }
 }

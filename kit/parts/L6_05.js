@@ -8,12 +8,12 @@
     [AT(0, 3.4), (c, u, t) => { close(c, 'office', 8, 'panic', 'worry', u, t, { bu: 1 + u, dark: 0.06, x: 0, scr: 'code' }); }],
     [AT(1), (c, u, t) => tt5(c, u, 'office', { scr: 'code' }, 'CHAPTER 5', [['THE REPAIR', 480, 210], ['CREW', 690, 250, 'red']])],
     [AT(2), (c, u, t) => wide(c, 'office', u, t, { scr: 'live', who: [[8, -4.2, -0.2, 'wave', 'smile'], [12, -3, -0.8, 'idle', 'smile'], [11, -1.8, -0.2, 'idle', 'smile'], [10, -0.6, -0.8, 'idle', 'smile'], [9, 0.6, -0.2, 'wave', 'smile'], [2, 1.8, -0.8, 'idle', 'smile'], [1, 3, -0.2, 'idle', 'smile'], [3, 4.2, -0.8, 'wave', 'smile']], cam: [[-1, 2, 6.8], [0.8, 2.1, 6.2], 4, [0, 3.2, -4]] })],
-    [AT(2, 3.4), (c, u, t) => { duo(c, 'office', [8, 'idle', 'smile'], [9, 'idle', 'smile'], u, t, { bu: 1 + u, scr: 'live' }); big(c, '25', u - 0.3, 230, 170, undefined, -80); big(c, '90', u - 1.7, 230, 170, undefined, 760 - 1520 + 830); }],
+    [AT(2, 3.4), (c, u, t) => { duo(c, 'office', [8, 'idle', 'smile', 0.85, 230], [9, 'idle', 'smile', 0.85, 230], u, t, { bu: 1 + u, scr: 'live' }); big(c, '25', u - 0.3, 130, 180, undefined, -400); big(c, '90', u - 1.7, 130, 180, undefined, 400); }],
     [AT(3), (c, u, t) => { close(c, 'office', 12, 'idle', 'worry', u, t, { bu: 1 + u, dark: 0.06, x: -280, scr: 'code' }); code5(c, u); }],
     [AT(3, 3.9), (c, u, t) => { wide(c, 'space', u, t, { pan: 3, v: [lerp(0, 5, u / 2.8), lerp(0.4, 2.4, u / 2.8), lerp(0, -9, u / 2.8), 1] }); stampW(c, 'LOST?', u - 0.8, 560, 420, 160); }, 1],
     [AT(4), (c, u, t) => { wide(c, 'space', u, t, { v: [0, 0.6, 1.2, 1.5], puff: [0.4, 0.3, 1.8, 0.2], cam: [[-0.6, 0.5, 7.6], [0.3, 0.6, 6.4], 4, [0, 1.7, 0]] }); tag5(c, '2017', u - 0.2, 260, 150, 80); }, 1],
     [AT(4, 3.0), (c, u, t) => { wide(c, 'space', 1, t, {}, 0.3); soften(c, 0.2); sleep5(c, u, t); }, 1],
-    [AT(4, 6.2), (c, u, t) => { wide(c, 'space', u, t, { v: [0, 0.6, 1.2, 1.5], puff: [-0.5, 0.3, 1.8, 0.1] }); stampW(c, 'IT WORKED', u - 0.4, 960, 210, 120, '#3f9a5a', -0.04); }, 1],
+    [AT(4, 6.2), (c, u, t) => { wide(c, 'space', u, t, { v: [0, 0.6, 1.2, 1.5], puff: [-0.5, 0.3, 1.8, 0.1] }); tag5(c, 'IT WORKED', u - 0.4, 960, 210, 90, -0.04); }, 1],
     [AT(5), (c, u, t) => { wide(c, 'office', u, t, { scr: 'bits', who: [[11, 2.4, -0.8, 'ear', 'shock'], [8, -3, -0.6, 'panic', 'shock']], cam: [[-0.8, 2.4, 4], [0.2, 2.6, 3], 5, [0, 3.9, -4.6]] }); tag5(c, 'NOVEMBER 2023', u - 0.3, 400, 130, 60); }],
     [AT(5, 4.0), (c, u, t) => { rain5(c, t); face(c, 11, 'panic', 'shock', t, 0, { z: 0.85, y: 170 }); }],
     [AT(6), (c, u, t) => { wide(c, 'office', 1, t, {}, 0.3); soften(c, 0.4); push(c, u, () => ['NOV', 'DEC', 'JAN', 'FEB', 'MAR'].forEach((m, k) => { const q = u - k * 0.32; if (q < 0) return; const e = ease.outBack(clamp(q / 0.2), 1.3); c.save(); c.translate(300 + k * 330, 440); c.scale(e, e); c.fillStyle = '#f4f1e6'; c.strokeStyle = O; c.lineWidth = 10; c.beginPath(); c.roundRect(-140, -160, 280, 320, 18); c.fill(); c.stroke(); c.fillStyle = '#c2432e'; c.beginPath(); c.roundRect(-140, -160, 280, 90, 18); c.fill(); c.stroke(); txt(c, m, 0, -112, 62, '#fff', '900'); txt(c, '?', 0, 50, 170, '#2a1c14', '900'); c.restore(); })); }],
@@ -26,7 +26,7 @@
     [AT(11), (c, u, t) => { wide(c, 'space', 1, t, {}, 0.3); soften(c, 0.2); sleep5(c, u, t, 1); }, 1],
     [AT(11, 3.8), (c, u, t) => { duo(c, 'office', [12, 'ear', 'worry'], [11, 'idle', 'worry'], u, t, { bu: 1 + u, scr: 'code' }); }],
     [AT(11, 5.5), (c, u, t) => { wide(c, 'space', u, t, { v: [0, 0.4, 0, 1.2] }); boom5(c, u, t); }, 1],
-    [AT(12), (c, u, t) => { wide(c, 'space', u, t, { pan: 5, dust: 1, v: [lerp(-0.8, 0.8, u / 4.6), 0.4, 0.4, 1.35] }); stampW(c, 'STILL ALIVE', u - 0.8, 960, 190, 110, '#3f9a5a', -0.03); }, 1],
+    [AT(12), (c, u, t) => { wide(c, 'space', u, t, { pan: 5, dust: 1, v: [lerp(-0.8, 0.8, u / 4.6), 0.4, 0.4, 1.35] }); tag5(c, 'STILL ALIVE', u - 0.8, 960, 190, 82, -0.03); }, 1],
     [AT(13), (c, u, t) => { wide(c, 'office', 1, t, { scr: 'tone' }, 0.3); soften(c, 0.5); push(c, u, () => { metal(c, 'NOVEMBER 14', 440, 170, u); metal(c, '2026', 660, 210, u, 'red'); }); }],
 //@@TITLE
   function q5(c, u) { big(c, '15 BILLION MILES', u - 0.6, 180, 130); }

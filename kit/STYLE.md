@@ -104,3 +104,8 @@ The user's Claude plan has a 5-hour limit that all runs and his own chats share.
 - Read files once. Look at each chapter one time with look.py, fix everything you saw in one edit, and look again only at the shots you changed.
 - While something renders, wait with one long sleep per check (about 9 minutes), not many short ones. Do not print long logs.
 - Finish and post one video before starting the script of the next one.
+- Newer lessons (video 5 and 6, Dec 27, 2026): one set can serve many shots when people and camera come from the cut: copy `troupe`, `camO`, `screenW`, `tag5` and `tt5` from parts/L5.sets.js. Put a video's own animals in parts/L<number>.beasts.js and its places in parts/L<number>.sets.js, build.py adds them by itself.
+- A circle radius that comes from ease.outBack can be a hair below zero and stops the render halfway: use Math.max(0, ...). look.py does not catch it.
+- Animals drawn facing right get a dark face (the light comes from the left): draw them facing left and flip.
+- Thin gold or green stamps are hard to read on bright pictures: use `tag5` (dark text on cream paper).
+- Windsor's daily YouTube quota can run out in the evening (it resets at midnight Pacific, 3 AM Eastern). A finished video then waits in QUEUE.json.

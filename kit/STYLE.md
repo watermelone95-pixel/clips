@@ -6,6 +6,14 @@ Newer examples: deer.js, rabbit.js, ball.js, almanac.js. Approved examples: part
 - **Respawn Clips (the user, Dec 28, 2026): use the 3D "Torchlight epic" look (the knight film: firelight, metal, embers, red cloth, burning sky), not the painted look. The Lost Battalion (video 8) was posted in the old painted look before this was settled.**
 - **NEW LOOK FOR SHORTS (v2), Dec 28, 2026. The user asked for animation "1000 times better", so every new short is made with v2: real 3D characters. The old paper look (build.py) stays only for long videos until he says otherwise.**
 
+- **CHANNEL LOOKS (the user chose them on Dec 28, 2026; this beats every older line about the look of shorts). He rejected the big round toy heads. Every new short sets the look of its channel as the first key in @@META:**
+  - All Around Clips TikTok and A.R.C YouTube: `"look":"dusk"`: normal body proportions, a glowing city or world at dusk, warm street and window light, clean bold captions, no comic effects.
+  - Respawn_clips TikTok and Respawn Clips YouTube: `"look":"torch"` ("torchlight epic"): firelight, embers, burning red and orange sky, metal, carved cream and orange captions.
+  - THE_WHAT_IFFER keeps `"look":"toon"`.
+  - The approved clips are kid.mp4 and knight.mp4 in his private page "Channel art styles" (claude.ai/artifact/5q8MD3MC1j4ugLjHzByjiu). Their code was never saved here; dusk and torch in v2/stage.js and v2/people.js were rebuilt to match them. Models: parts/donut.js, quad.js (dusk), bands.js, samoa.js (torch).
+  - `movie()` in stage.js turns any bright sky into dusk or firelight by itself; dark skies stay dark. Read his memory notes on the channels before a run: he picks looks in chat.
+  - Shared helpers added: `kitty` (fluffy cat), `soundRings`, `roomA` (living room) in things.js; "meow" events in song.js. Never name a helper `face`, `act` or `guy` in a film: it replaces the engine's own.
+
 ## THE WHAT IFFER STANDARD (the user's master prompt, Dec 28, 2026: "apply these standards to every future short")
 - Exactly 60 seconds, 9:16. Target 4K and 60 frames a second where the machine can do it. No intros, logos or filler.
 - Story clock: 0-3 s hook (an unbelievable "what if" question over the wildest event), 3-10 setup, 10-20 escalation, 20-35 chaos, 35-45 twist, 45-55 climax, 55-60 payoff that links back to the first frame. At least three WOW moments. Something new to look at every 1 to 3 seconds, and never the same camera angle twice in a row.

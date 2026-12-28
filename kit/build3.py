@@ -9,7 +9,7 @@ FPS=M.get('fps',30)
 for (_,x,*_),p in zip(L,M.get('pad',[])+[0]*99): st.append(round(t*30)/30); t+=x+p
 if 'at' in M: st=M['at']; assert len(st)==len(L) and all(st[i]+L[i][1]<=st[i+1]+.02 for i in range(len(L)-1)),[(i,round(st[i]+L[i][1]-st[i+1],2)) for i in range(len(L)-1) if st[i]+L[i][1]>st[i+1]]
 D=M.get('dur') or round((st[-1]+L[-1][1]+1.3)*30)/30; ev={k:(v if isinstance(v,(int,float)) else st[v[0]]+v[1]) for k,v in M['ev'].items()}
-open(d+'film.js','w').write(rd('v2/stage.js')+rd('v2/people.js')+rd('v2/things.js')+(rd('v3/you.js') if M.get('look') else '')+sec('CAST')+'  const SETS = {\n'+sec('SETS')+'  };\n'+rd('v2/end.js').replace('  const buf =','  const CUTS = [\n'+sec('CUTS')+'  ];\n'+sec('TITLE')+'  const buf =',1))
+open(d+'film.js','w').write(rd('v2/stage.js')+rd('v2/people.js')+rd('v2/things.js')+(rd('v3/you.js') if M.get('look')=='toon' else '')+sec('CAST')+'  const SETS = {\n'+sec('SETS')+'  };\n'+rd('v2/end.js').replace('  const buf =','  const CUTS = [\n'+sec('CUTS')+'  ];\n'+sec('TITLE')+'  const buf =',1))
 env=[]
 for i in range(len(L)):
     a,sr=sf.read(f'{d}n{i}.wav'); h=sr//30; r=np.array([np.sqrt((a[k:k+h]**2).mean()) for k in range(0,len(a)-h,h)]); r=np.clip(r/max(1e-6,np.percentile(r,95))*1.05-.08,0,1); r=np.convolve(r,[.25,.5,.25],'same') if len(r)>3 else r; env.append([round(float(x),2) for x in r])

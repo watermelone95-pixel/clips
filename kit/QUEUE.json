@@ -16,5 +16,23 @@
    "science"
   ],
   "why": "Windsor's daily YouTube quota was used up on Dec 27 at 8:55 PM Eastern. It resets at 3 AM Eastern. Check get_data first: the run that made it will try to post it after the reset."
+ },
+ {
+  "video": "LONG 6",
+  "channel": "Respawn Clips YouTube",
+  "account": "272920",
+  "file": "https://raw.githubusercontent.com/watermelone95-pixel/clips/long/L6.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/watermelone95-pixel/clips/long/L6-thumb.jpg",
+  "title": "Voyager 1 Went Silent. Old Papers From 1981 Helped Save It",
+  "description": "In November 2026, Voyager 1 stopped sending data, 16 billion miles from home, just four days before it became the first spacecraft one light-day away. This is the true story of the little machine from 1977, the love letter it carries, and the 45-year-old papers that helped to bring it back.\n\n0:00 The machine that went silent\n0:26 The lucky shot\n1:48 The moon on fire\n3:17 The love letter\n4:40 The tiny dot\n5:59 The repair crew\n7:19 The silence\n8:39 Forever\n\nAll pictures are drawings.\n\nSources:\nNASA, Voyager 1 reaches one light-day (Nov 2026)\nNASA Voyager blog, Dec 10 and Dec 22, 2026\nCNN (the 1981 documents, Dec 2026)\nSky & Telescope, interview with Linda Spilker\nNASA/JPL: Voyager 1 thrusters 2017 and 2025, memory repair April 2024, interstellar space 2013\nLinda Morabito, Discovery of Volcanic Activity on Io (arXiv 1211.2554)\nNASA, 10 Things About the Pale Blue Dot\nSmithsonian Magazine, What Is on Voyager's Golden Record?\nNPR, Carl Sagan and Ann Druyan's Ultimate Mix Tape\n\n#voyager1 #space #nasa\n",
+  "tags": [
+   "voyager 1",
+   "space",
+   "nasa",
+   "golden record",
+   "carl sagan",
+   "pale blue dot"
+  ],
+  "why": "Windsor's daily YouTube quota was used up on Dec 27 at 8:55 PM Eastern. It resets at 3 AM Eastern. Check get_data first: the run that made it will try to post it after the reset."
  }
 ]

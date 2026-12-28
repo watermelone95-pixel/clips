@@ -45,7 +45,7 @@
    "status": "rendered"
   }
  ],
- "heartbeat": "2026-12-28T03:25Z",
+ "heartbeat": "2026-12-28T03:44Z",
  "posted": null,
  "timings": "",
  "notes": "Script = parts/L5_NN.lines.json, all facts checked. Shared cast L5.cast.js, animals L5.beasts.js, sets L5.sets.js (build.py adds them by itself).",
@@ -84,7 +84,7 @@
    },
    {
     "name": "L6_02",
-    "status": "drawn"
+    "status": "rendered"
    },
    {
     "name": "L6_03",

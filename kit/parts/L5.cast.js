@@ -46,6 +46,6 @@
     { beast: 'chicken', skin: '#a5522f' }, // 45 brown chicken
     { beast: 'minnow' }, // 46 reef fish
     { beast: 'minnow', col: '#4f8ad0', fin: '#e8c04a' }, // 47 reef fish
-    { beast: 'cat', col: '#8a8078' }, // 48 an ordinary house cat
+    { beast: 'cat5', col: '#8a8078' }, // 48 an ordinary house cat
     { coat: '#c25a4a', trim: '#f4ead2', skin: '#edbf9f', hair: '#7a4a24', bob: 1, dress: 1, glasses: 1 }, // 49 spider fan
     { coat: '#4a6b8a', lapel: '#3d5a75', legs: '#3b3a40', skin: '#8a5a3e', hair: '#17110f', glasses: 1, tunic: 1, trim: '#e6dcc4', beard: 1 }, // 50 spider fan

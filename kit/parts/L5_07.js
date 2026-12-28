@@ -40,8 +40,8 @@
     [AT(13, 5.0), (c, u, t) => wide(c, 'refuge', u, t, { who: [[43, lerp(-2, 1.4, u / 2.4), 1.2, 'run', 'smile', { k: 1.35 }]] })],
     [AT(14), (c, u, t) => { wide(c, 'museum', 1, t, {}, 0.3); soften(c, 0.3); four7(c, u, t); }],
     [AT(15), (c, u, t) => { const k = Math.min(3, Math.floor(u / 1.05)); wide(c, ['cloud', 'deep', 'yard', 'refuge'][k], u, t, { who: [], cam: [[-1, 2.6, 7.6], [1, 3, 7], 4, [0, 4.4, -6]] }); big(c, '?', u, 470, 420); }],
-    [AT(16), (c, u, t) => { close(c, 'house', 48, 'idle', 'calm', u, t, { bu: 1 + u, dark: 0.05, y: -400, z: 1.15 }); }],
-    [AT(16, 1.7), (c, u, t) => { duo(c, 'house', [48, 'idle', 'calm', 0.95, -570], [43, 'idle', 'smile'], u, t, { bu: 2 + u }); }],
+    [AT(16), (c, u, t) => { close(c, 'house', 48, 'idle', 'calm', u, t, { bu: 1 + u, dark: 0.05, z: 1.15 }); }],
+    [AT(16, 1.7), (c, u, t) => { duo(c, 'house', [48, 'idle', 'calm', 0.95, 170], [43, 'idle', 'smile'], u, t, { bu: 2 + u }); }],
     [AT(16, 3.4), (c, u, t) => { close(c, 'refuge', 43, 'paw', 'smile', u, t, { bu: 1 + u, dark: 0.02, x: -240 }); sub7(c, u); }],
 //@@TITLE
   function view7(c) { c.save(); c.strokeStyle = 'rgba(255,255,255,.9)'; c.lineWidth = 9; for (const [x, y, a, b] of [[240, 80, 1, 1], [1680, 80, -1, 1], [240, 860, 1, -1], [1680, 860, -1, -1]]) { c.beginPath(); c.moveTo(x + a * 130, y); c.lineTo(x, y); c.lineTo(x, y + b * 130); c.stroke(); } c.restore(); }

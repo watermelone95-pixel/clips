@@ -16,3 +16,4 @@
 | 2026-12-27 | The Old Farmer's Almanac and the German spy (trend: 'old farmer's almanac january forecast', Google Trends US Dec 27, 100K+ searches) | Respawn_clips TikTok | sent |
 | 2026-12-27 | LONG 1: 10 Weirdest Things That Really Happened in History (Kentucky meat shower, Victor Lustig, Cadaver Synod, Jack the baboon, children by mail, Pig War, exploding whale, Wojtek the bear, Lake Peigneur, 1904 marathon) | A.R.C YouTube | https://www.youtube.com/watch?v=yWSn9SOloCA |
 | 2026-12-27 | LONG 2: 5 People Who Survived the Impossible (Nicholas Alkemade, Violet Jessop, Hugh Glass, Ada Blackjack, Poon Lim) | Respawn Clips YouTube | https://www.youtube.com/watch?v=o7XQBwE5CDk |
+| 2026-12-28 | LONG: What If You Were Jesus? (life of Jesus told to "you", 11:54, made outside the kit; files on the `whatiffer` branch) | THE_WHAT_IFFER YouTube | https://www.youtube.com/watch?v=KBl4p-Csano |

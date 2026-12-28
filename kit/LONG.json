@@ -42,10 +42,10 @@
   {
    "name": "L5_07",
    "topic": "1 Tilcayo cat + ending",
-   "status": "drawn"
+   "status": "rendered"
   }
  ],
- "heartbeat": "2026-12-28T02:42Z",
+ "heartbeat": "2026-12-28T03:02Z",
  "posted": null,
  "timings": "",
  "notes": "Script = parts/L5_NN.lines.json, all facts checked. Shared cast L5.cast.js, animals L5.beasts.js, sets L5.sets.js (build.py adds them by itself).",

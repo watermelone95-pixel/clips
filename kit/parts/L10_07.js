@@ -1,0 +1,24 @@
+//@@META{"format":"16:9","look":"torch","pad":[0.7,1.6,0.6,0.6,0.6,0.6,1.0,0.6,0.8,0.7,1.6],"ev":{"boom0":[0,1.6],"roll0":[0,0.1],"zap0":[2,3.6],"zap1":[3,3.2],"roll1":[5,0.1],"clunk0":[6,1.0],"roll2":[7,0.1],"boom1":[8,2.6],"boom2":[9,2.4],"boom3":[10,3.6]},"mood":[[0,"dark",1.8,0.13,1],[3,"hope",1.6,0.13,1],[5,"jig",1.5,0.13,2],[6,"sad",2.0,0.12,0],[7,"jig",1.4,0.15,2],[9,"sad",2.1,0.12,0]]}
+//@@CAST
+@use L9.kit.js
+@use L10.kit.js
+//@@SETS
+@use L10.sets.js
+//@@CUTS
+    [0, X('news7', [[0.9, 4.6, 3.6], [0.0, 3.8, 2.3], [0, 0, 0.3], [0, 0, -0.1], 5.4, { ap: 0.2, fz: 2 }], () => 0), 0],
+    [AT(1), X('usa', [[-3.2, 4.4, 4.4], [-2.4, 3.8, 3.4], [-2.0, 0, 0.3], null, 3.8, { fz: 4 }], (P) => { P.x = 0; }, TT([['THE GAME', 420, 180], ['THAT MOVED', 620, 190, 'red']], 'NEW YEAR\'S 1942')), 2],
+    [AT(2), X('usa', [[-4.4, 3.0, 2.8], [-3.0, 2.6, 2.4], [-2.4, 0, 0.5], null, 3.2, { fz: 4 }], (P, u) => { P.x = u - 1.6; }, (c, u) => big(c, 'CANCELLED', u - 2.4, 260, 190, 'red')), 1],
+    [AT(2, 3.4), X('pitch', [[-6, 2.2, 9], [-9, 3.4, 12], [0, 1.6, -4], null, 5], (P, u, t) => { P.wild = 0; act(P.C[4], 0, 0, 0.2, t, { pose: 'idle', mood: 'sad', set: { hd: [0.3, 0, 0] } }); P.b.visible = true; P.b.position.set(0.8, 0.16, 0.6); }), 1],
+    [AT(3), X('usa', [[0.4, 3.6, 3.8], [1.4, 2.6, 2.8], [1.7, 0.1, 0.2], null, 5, { fz: 4 }], (P, u) => { P.x = 2; P.ask = u > 1.8; }, (c, u) => { tag(c, 'DUKE UNIVERSITY', u - 1.0, 520, 200, 60, '#2a4fa0', '#ffffff'); tag(c, '"COME PLAY IT HERE."', u - 3.0, 1330, 220, 60); }), 2],
+    [AT(4), X('mud', [[-13, 3.8, 4], [-3, 3.0, 2.6], [-6, 2.0, -12], [4, 2.0, -12], 5.4], (P) => { P.wild = 0.8; }, (c, u) => { tag(c, 'BORROWED SEATS', u - 1.2, 430, 180, 58); tag(c, 'SOLD OUT IN 3 DAYS', u - 3.2, 1400, 190, 58, '#ffd34a', '#3a1c08'); }), 1],
+    [AT(5), X('usa', [[-2.6, 3.0, 3.6], [1.6, 3.0, 3.4], [-2.0, 0, -0.2], [1.4, 0, 0], 3.8, { fz: 4 }], (P, u) => { P.x = 2; P.go = clamp(0.02 + u / 3.6 * 0.95); }), 2],
+    [AT(5, 1.9), X('train', [[11, 1.5, 4.8], [9.6, 1.3, 5.6], [2.5, 1.8, -2.4], null, 3, { fz: 8, sh: 0.015 }], (P) => { P.v = 1; P.scroll = 1; }), 1],
+    [AT(6), X('train', [[-3.6, 1.9, 5.0], [-2.4, 1.8, 4.4], [0, 1.65, 1.2], [0, 1.6, 1.2], 4.4, { fz: 2.4 }], (P, u, t) => { P.pf.visible = P.JK.root.visible = P.bag.visible = true; P.x = 6 + u * u * 0.35; P.v = 0.1 + u * 0.1; P.lx = 1.2; act(P.JK, 0.4, 1.7, 0.1, t, { y: 0.45, pose: 'idle', mood: 'sad', look: [0.25, 0] }); P.bag.position.set(0.95, 0.45, 1.75); }, lbl('JACK YOSHIHARA', 0.8, 1470, 190, 58)), 2],
+    [AT(6, 4.2), X('train', [[1.6, 2.0, 6.6], [2.2, 2.4, 7.6], [2.2, 1.7, -1.0], null, 5, { fz: 5 }], (P, u, t) => { P.pf.visible = P.JK.root.visible = P.bag.visible = true; P.x = 16 + u * 5; P.v = 0.6; P.lx = 1.2; act(P.JK, 0.4, 1.7, PI - 0.5, t, { y: 0.45, pose: 'wave', mood: 'sad' }); P.bag.position.set(0.95, 0.45, 1.75); }), 0],
+    [AT(7), X('mud', [[-8, 1.3, 7.4], [-4, 1.2, 6.8], [0, 1.4, -1], null, 4.6], (P, u, t) => { P.cx = 0; P.D.forEach((g, i) => act(g, -1.0 - (i % 2) * 0.9, -2.4 + i * 1.5, PI / 2, t, { pose: 'crouch', mood: 'angry', off: i })); P.O.forEach((g, i) => act(g, 1.0 + (i % 2) * 0.9, -2.4 + i * 1.5, -PI / 2, t, { pose: 'crouch', mood: 'angry', off: i + 2 })); }, lbl('JANUARY 1, 1942', 0.5, 420, 170, 56)), 2],
+    [AT(7, 4.4), X('mud', [[4.2, 0.6, 5.0], [3.2, 0.8, 4.4], [0, 1.1, 0], null, 3, { sh: 0.03 }], (P, u, t) => { P.cx = -8 + u * 6; const x = P.cx; act(P.D[0], x, 0, PI / 2, t, { pose: 'run', mood: 'angry', set: CARRY(t) }); hug(P.b, P.D[0]); P.b.visible = true; P.s.userData.md = [x, 0, 1]; P.O.slice(0, 3).forEach((g, i) => act(g, x - 1.3 - i * 0.8, -0.8 + i * 0.8, PI / 2, t, { pose: 'run', mood: 'angry', off: i * 0.3 })); }), 1],
+    [AT(8), X('mud', [[-4.6, 1.0, 5.6], [-3.8, 1.2, 5.0], [0.4, 1.3, 0], null, 3, { sh: 0.02 }], (P, u, t) => { P.cx = -4 + u * 7; P.wild = 1.6; const x = P.cx; act(P.O[1], x, 0, PI / 2, t, { pose: 'run', mood: 'joy', set: CARRY(t) }); hug(P.b, P.O[1]); P.b.visible = true; P.s.userData.md = [x, 0, 1]; P.D.slice(0, 3).forEach((g, i) => act(g, x - 1.8 - i * 0.9 - u * 0.3, -0.8 + i * 0.8, PI / 2, t, { pose: 'run', mood: 'worry', off: i * 0.3 })); }), 1],
+    [AT(8, 2.4), X('mud', [[2.2, 1.0, 5.4], [1.2, 1.2, 4.6], [0, 1.4, 0], null, 3.4], (P, u, t) => { P.cx = 18; P.wild = 1.8; P.O.forEach((g, i) => act(g, 16.2 + i * 1.2, 0.2 - (i % 2) * 0.9, 0, t, { pose: 'cheer', mood: 'joy', off: i * 0.4 })); }, (c, u) => { tag(c, 'OREGON STATE 20', u - 0.2, 440, 190, 60, '#d8622a', '#1c1210'); tag(c, 'DUKE 16', u - 0.7, 440, 315, 60, '#2a4fa0', '#ffffff'); }), 0],
+    [AT(9), X('swap', [[-2.6, 1.4, 6.4], [0.2, 1.4, 5.4], [0, 1.35, 0], null, 5], (P, u, t) => P.go(u, t)), 2],
+    [AT(10), X('swap', [[0, 1.7, 7.2], [0, 1.6, 6.0], [0, 1.3, 0], null, 9], (P, u, t) => P.line(u, t), (c, u) => { tag(c, '29 OF 31 WENT TO WAR', u - 2.2, 960, 160, 62); }), 1],
+//@@TITLE

@@ -2,6 +2,11 @@
 
 Newer examples: deer.js, rabbit.js, ball.js, almanac.js. Approved examples: parts/molasses.js, emu.js, dance.js, roy.js. **Read two of them fully before writing a new one, and copy their structure.** Never change the look: base/, engine/, parts/extra.js, beasts.js and song.js are shared. Only add to them, and only when an old film still previews the same.
 
+## LENGTH OF SHORTS: 1 minute 30 seconds (the user, Dec 28, 2026, 9 PM: "from now on, every short, a minute and 30 seconds")
+- Every new short on every channel, What Iffer shorts too, is 85 to 95 seconds, never under 61. He wants this because TikTok pays only on videos longer than one minute. This beats every older line below that says 60 seconds, "exactly 60", "50 to 60" or "55 to 60".
+- Scale the rest to fit: about 190 to 220 spoken words in 15 to 18 short lines, speech of about 80 to 85 seconds, and about half again as many shots. Use the extra time for one more turn in the story, not filler or a slower pace. The hook still lands in the first 3 seconds.
+- Check before a short goes out: length 85 to 95 seconds. Work out the total with the build script before rendering, as for long-video chapters, which already run 70 to 95 seconds.
+
 ## The look
 - **Respawn Clips (the user, Dec 28, 2026): use the 3D "Torchlight epic" look (the knight film: firelight, metal, embers, red cloth, burning sky), not the painted look. The Lost Battalion (video 8) was posted in the old painted look before this was settled.**
 - **NEW LOOK FOR SHORTS (v2), Dec 28, 2026. The user asked for animation "1000 times better", so every new short is made with v2: real 3D characters. The old paper look (build.py) stays only for long videos until he says otherwise.**

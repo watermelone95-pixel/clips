@@ -89,6 +89,15 @@ The user's words: don't just make them about history, make them about things tha
 
 - `Gm('name', () => 0)` reuses a shape another set made. If the render starts later in the film, that set was never built and the render stops there again and again ("addEventListener is not a function"). Always give Gm the full recipe. When a render stops, read out/r.log first, then continue with `bash go_resume.sh NAME file-name` (keeps the finished part files).
 
+- Added Dec 29, 2026: `parts/short.kit.js` (write `@use short.kit.js` under @@CAST) holds the approved hero (`hero()`: teen, swept-up hair, blue zip jacket), city blocks with lit windows (`bld`), street lamps, palms, flames, bushes. New sounds in song.js: events starting honk, trump (elephant), bell, splash, whoosh. Newer model films: taxis.js and tusk.js (dusk), prince.js and fireball.js (torch).
+- For the approved colours use `keep: 1` in world() with your own dusk or torch sky, plus a blue or purple `back` light. Torch films drawn with only orange sand and orange walls turn into one flat orange: keep walls grey-brown, fog dark purple.
+- Glow adds up. Headlights, candles, halos and point lights that look fine alone wash out faces and signs when several overlap: start with halo opacity 0.3 to 0.5 and point lights of 3 to 8.
+- An elephant trunk (or any long round shape) sticking up without the face in the picture looks rude. Always show eyes and ears with it.
+- Check the very first frame, and the last second of every long camera move: people get cut off or the picture burns out there, and look.py (middle of the shot) does not show it.
+- To redo one shot in a finished film: fix it, run build3.py, delete only the f_NAME/partN.mp4 files that hold it (300 frames each) and run go_resume.sh. Start renders with `setsid nohup bash script.sh`, or the 10-minute command limit kills them.
+- Adding files to the `media` branch without downloading the others: fetch it with `--depth 1 --filter=blob:none`, then read-tree, hash-object, update-index, `write-tree --missing-ok`, commit-tree and a normal push.
+- Real speed: about 47 minutes to render a 90-second film alone on the machine.
+
 ## Must pass before posting
 Look at final.png and at full-size frames of any shot you doubt. Post only if all of these are true: every fact was checked; no cut-off heads, odd props or empty shots; captions spelled right and matching the voice; length 50 to 60 seconds; go.sh reported no black, frozen or silent stretch and max volume below 0 dB. If one fails, fix it and render again. If it still fails, do not post it, and say so.
 

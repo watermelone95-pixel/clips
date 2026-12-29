@@ -34,3 +34,5 @@
 | 2026-12-29 | LONG: What If Your Brother Was Secretly Training You for 13 Years? (15:00, made outside the kit; file on the `whatiffer` branch; scheduled public 2026-12-29 23:20 ET) | THE_WHAT_IFFER YouTube | https://www.youtube.com/watch?v=vXmijT9KoSk |
 | 2026-12-29 | The real Nicolas Flamel: the Harry Potter wizard was a real Paris public writer, house of 1407 still stands; torch look, 1:29, made in chat (trend: HBO Harry Potter series premiere Dec 25; Virlo trending Dec 28, YouTube US trending trailer, Cluny exhibition to Jan 24, 2027) | Respawn Clips YouTube | https://www.youtube.com/shorts/4Vgse58BrhI |
 | 2026-12-29 | The real Nicolas Flamel (same film, torch look) | Respawn_clips TikTok | sent |
+| 2026-12-29 | The real Nicolas Flamel (same film, dusk look, 1:29, made in chat; trend: HBO Harry Potter series) | A.R.C YouTube | https://www.youtube.com/shorts/dRFJSWcBj_U |
+| 2026-12-29 | The real Nicolas Flamel (same film, dusk look) | All Around Clips TikTok | sent |

@@ -88,5 +88,11 @@
    "https://goduke.com/sports/2012/1/1/205354382",
    "https://collegefootballplayoff.com/sports/2026/12/20/QF-rose-preview"
   ]
+ },
+ "rework": {
+  "asked": "Carlos, Dec 28, 2026, about 9 PM Eastern, in chat: do not cancel videos 9 and 10, rework them so they look like they are supposed to.",
+  "do_not_post": "Videos 9 (spacewalks, A.R.C YouTube, dusk) and 10 (Rose Bowl, Respawn Clips YouTube, torch) must NOT be posted in their first form. When reworked and checked they go on the waiting list in kit/QUEUE.json with a 10-hour wait, like every video now.",
+  "what_is_wrong": "Checked frames of L9_00 and L9_01 against kit/ref/dusk-approved.jpg: the station crew scene is a flat, evenly lit white room with plain smooth people. It reads as a toy cartoon, not his dusk movie look. The outside-the-station shots with Earth are closer.",
+  "what_to_do": "Keep the scripts, facts, voices and captions. Redo the pictures of every chapter of 9 and 10 that does not match its reference picture: coloured movie lighting with deep shadows and glow (9: dusk colours, warm lamp light against cold space, Earth glow through windows; 10: torchlight, embers, burning sky), a detailed world behind the people, styled hair and clothes, normal proportions. Compare a frame of every shot with the reference picture before rendering, and render again only what changed. Chapters L9_00 and L9_01 are rendered but must be checked and mostly redone."
  }
 }

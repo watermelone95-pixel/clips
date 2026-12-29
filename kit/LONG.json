@@ -1,11 +1,60 @@
 {
  "number": 9,
- "channel": "A.R.C YouTube",
- "title": "",
- "trend": "",
- "chapters": [],
- "heartbeat": "2026-12-28T23:49:26Z",
+ "channel": "A.R.C YouTube (272643)",
+ "title": "5 Spacewalks That Went Wrong (and the Rules They Left Behind)",
+ "trend": "Emergency ISS pump repair spacewalks on Dec 24 and Dec 27, 2026 (Al Jazeera Dec 24, Interesting Engineering Dec 24, GSM Global Dec 27, Open Magazine Dec 28, NASA station blog Dec 27; next spacewalk no earlier than Dec 29)",
+ "chapters": [
+  {
+   "name": "L9_00",
+   "status": "todo"
+  },
+  {
+   "name": "L9_01",
+   "status": "todo"
+  },
+  {
+   "name": "L9_02",
+   "status": "todo"
+  },
+  {
+   "name": "L9_03",
+   "status": "todo"
+  },
+  {
+   "name": "L9_04",
+   "status": "todo"
+  },
+  {
+   "name": "L9_05",
+   "status": "todo"
+  },
+  {
+   "name": "L9_06",
+   "status": "todo"
+  },
+  {
+   "name": "L9_07",
+   "status": "todo"
+  }
+ ],
+ "heartbeat": "2026-12-29T00:01:45Z",
  "posted": null,
  "timings": "Videos 5 and 6 (Dec 27-28, 2026): facts and script about 15 min each, drawing about 25 to 40 min each, rendering 15 to 23 min a chapter (2 h 38 min for video 5, 2 h 8 min for video 6). Both were finished at 12:10 AM, 5 h 20 min after the start, then waited until 3 AM for Windsor's daily YouTube quota.",
- "note": "Number 8 (The Lost Battalion) was posted on Dec 28, 2026: https://www.youtube.com/watch?v=ex-2g-sahWg. Next free number is 9. go8.sh renders big 3D long videos about twice as fast."
+ "note": "Number 8 (The Lost Battalion) was posted on Dec 28, 2026: https://www.youtube.com/watch?v=ex-2g-sahWg. Next free number is 9. go8.sh renders big 3D long videos about twice as fast.",
+ "look": "v2 3D, dusk look, 16:9",
+ "next": "Number 10 (Respawn, torch look): the craziest true stories of the Rose Bowl (on Google Trends US Dec 28; game Jan 1): 1902 blowout then chariot races, Wrong Way Riegels 1929, 1942 moved to Durham, 1961 card stunt hoax",
+ "sources": [
+  "https://interestingengineering.com/space/nasa-astronauts-iss-pump-replacement-spacewalk",
+  "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment",
+  "https://gsmglobalnews.com/article/d20261227-eva103done1.html",
+  "https://www.smithsonianmag.com/air-space-magazine/turns-out-alexei-leonovs-first-spacewalk-wasnt-quite-dramatic-we-thought-180974522/",
+  "https://www.space.com/28858-first-spacewalk-alexei-leonov-50th-anniversary.html",
+  "https://www.nasa.gov/image-article/first-steps-americas-grueling-second-spacewalk/",
+  "https://www.smithsonianmag.com/air-space-magazine/where-nasa-learned-spacewalk-180952396/",
+  "https://www.nasa.gov/history/50-years-ago-skylab-2-astronauts-deploy-jammed-solar-array-during-spacewalk/",
+  "https://airandspace.si.edu/stories/editorial/saving-skylab",
+  "https://www.americaspace.com/2017/05/07/baptism-of-fire-25-years-since-the-dramatic-rescue-mission-of-sts-49-part-2/",
+  "https://www.nasa.gov/history/10-years-ago-eva-23-how-a-high-visibility-close-call-cut-short-a-spacewalk/",
+  "https://www.space.com/24835-spacesuit-water-leak-nasa-investigation.html"
+ ]
 }

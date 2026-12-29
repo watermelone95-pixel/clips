@@ -17,6 +17,12 @@ for (const [n, t] of Object.entries(sc.ev)) {
   if (n.startsWith('meow')) fx.addMono(meow(), t, 0.55);
   if (n.startsWith('roll')) { fx.addMono(I.noiseSweep(4.6, 130, 700, { q: 0.6, pink: true }), t, 0.6); fx.addMono(I.subBoom(4), t, 0.7); }
 }
+// honk: a two-note car horn. trump: an elephant call. bell: a big church bell. splash: water. whoosh: fire swinging past
+const tone = (d, f) => { const L = Math.round(d * SR), o = new Float32Array(L); for (let i = 0; i < L; i++) o[i] = f(i / SR, i / L); return o; }, TP = 2 * Math.PI;
+const honk = () => tone(0.42, (s, u) => { let v = 0; for (const f of [392, 494]) for (let h = 1; h < 7; h++) v += Math.sin(TP * f * h * s) / (h + 0.6); return v * 0.2 * Math.min(1, u / 0.04) * Math.min(1, (1 - u) / 0.15); });
+const trump = () => { let ph = 0; return tone(1.3, (s, u) => { const f = 330 + 260 * Math.sin(Math.PI * Math.pow(u, 0.6)) + 22 * Math.sin(TP * 31 * s); ph += (TP * f) / SR; let v = 0; for (let h = 1; h < 12; h++) v += Math.sin(ph * h) * Math.exp(-(((h * f - 1300) / 1100) ** 2)); return Math.tanh(v * 0.8) * 0.4 * Math.min(1, u / 0.08) * Math.min(1, (1 - u) / 0.25); }); };
+const bell = () => tone(3.2, (s) => [[1, 1], [2, 0.7], [2.4, 0.5], [3, 0.35], [4.2, 0.25], [5.4, 0.15]].reduce((a, [r, g]) => a + Math.sin(TP * 196 * r * s) * g * Math.exp(-s * (0.8 + r * 0.5)), 0) * 0.3 * Math.min(1, s / 0.004));
+for (const [n, t] of Object.entries(sc.ev)) { if (n.startsWith('honk')) fx.addMono(honk(), t, 0.5); if (n.startsWith('trump')) fx.addMono(trump(), t, 0.5); if (n.startsWith('bell')) fx.addMono(bell(), t, 0.7); if (n.startsWith('splash')) { fx.addMono(I.noiseSweep(1.1, 3200, 500, { q: 0.5, pink: true }), t, 0.6); fx.addMono(I.thud(90, 0.12), t, 0.5); } if (n.startsWith('whoosh')) fx.addMono(I.noiseSweep(0.8, 220, 1100, { q: 0.8, pink: true }), t, 0.5); }
 fx.addMono(I.subBoom(2.4), st[1], 0.7); fx.addMono(I.thud(70, 0.12), st[1], 0.6);
 for (const t of st.slice(2)) fx.addMono(I.noiseSweep(0.35, 300, 2500, { q: 1, pink: true }), t - 0.32, 0.12);
 const mix = MIX.mixdown({ drums, bass, keys, pad, fx, verb: reverb(verb, { room: 0.85, damp: 0.35 }) }, { drums: 0.5, bass: 0.6, keys: 0.95, pad: 2.2, fx: 0.85, verb: 0.9 });

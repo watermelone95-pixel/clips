@@ -37,12 +37,11 @@
    "status": "drawn"
   }
  ],
- "heartbeat": "2026-12-29T00:36:12Z",
+ "heartbeat": "2026-12-29T00:40:58Z",
  "posted": null,
  "timings": "Videos 5 and 6 (Dec 27-28, 2026): facts and script about 15 min each, drawing about 25 to 40 min each, rendering 15 to 23 min a chapter (2 h 38 min for video 5, 2 h 8 min for video 6). Both were finished at 12:10 AM, 5 h 20 min after the start, then waited until 3 AM for Windsor's daily YouTube quota.",
  "note": "Number 8 (The Lost Battalion) was posted on Dec 28, 2026: https://www.youtube.com/watch?v=ex-2g-sahWg. Next free number is 9. go8.sh renders big 3D long videos about twice as fast.",
  "look": "v2 3D, dusk look, 16:9",
- "next": "Number 10 (Respawn, torch look): the craziest true stories of the Rose Bowl (on Google Trends US Dec 28; game Jan 1): 1902 blowout then chariot races, Wrong Way Riegels 1929, 1942 moved to Durham, 1961 card stunt hoax",
  "sources": [
   "https://interestingengineering.com/space/nasa-astronauts-iss-pump-replacement-spacewalk",
   "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment",
@@ -57,5 +56,37 @@
   "https://www.nasa.gov/history/10-years-ago-eva-23-how-a-high-visibility-close-call-cut-short-a-spacewalk/",
   "https://www.space.com/24835-spacesuit-water-leak-nasa-investigation.html"
  ],
- "note2": "Video 9: python3 voice.py + build3.py each chapter, then q8.sh; finished chapters are on the long branch as NAME.mp4. After all 8: final encode (see STYLE v2 long)."
+ "note2": "Video 9: python3 voice.py + build3.py each chapter, then q8.sh; finished chapters are on the long branch as NAME.mp4. After all 8: final encode (see STYLE v2 long).",
+ "plan10": {
+  "title": "The Rose Bowl's Wildest True Stories",
+  "channel": "Respawn Clips YouTube (272920)",
+  "look": "torch",
+  "trend": "Rose Bowl on Google Trends US, Dec 28, 2026 (trendoday.com); CFP preview Dec 20; Visit Pasadena; game Jan 1, 2027 Texas v Wake Forest",
+  "chapters": [
+   "L10_00",
+   "L10_01",
+   "L10_02",
+   "L10_03",
+   "L10_04",
+   "L10_05",
+   "L10_06",
+   "L10_07",
+   "L10_08"
+  ],
+  "status": "script and voice lines written, facts checked",
+  "sources": [
+   "https://vault.si.com/vault/1968/12/23/benhur-played-the-rose-bowl",
+   "https://tournamentofroses.com/about/rose-bowl-game-history/",
+   "https://en.wikipedia.org/wiki/1902_Rose_Bowl",
+   "https://www.wbur.org/onlyagame/2014/01/04/rose-bowl-turns-one-hundred",
+   "https://en.wikipedia.org/wiki/Roy_Riegels",
+   "https://en.wikipedia.org/wiki/1929_Rose_Bowl",
+   "https://www.damninteresting.com/the-great-rose-bowl-prank-of-1961/",
+   "https://en.wikipedia.org/wiki/Great_Rose_Bowl_Hoax",
+   "https://www.ourstate.com/1942-rose-bowl-duke-university/",
+   "https://en.wikipedia.org/wiki/1942_Rose_Bowl",
+   "https://goduke.com/sports/2012/1/1/205354382",
+   "https://collegefootballplayoff.com/sports/2026/12/20/QF-rose-preview"
+  ]
+ }
 }

@@ -131,6 +131,12 @@ Length changed on Dec 27, 2026: the user wants 10-minute videos now, not 15.
 - Mistakes already made once in long videos: never run build.py on a chapter that is rendering; count the total length with build.py before rendering anything (pads and extra lines are cheap then, not later); a period inside a caption ("Mrs.") splits it; the sea must sit higher than twice its wave height or the ground pokes through; animals and sitting people need a smaller `y` in close(); children need `kid`, or they look like tiny adults; things hanging in front of a face hide it.
 - After join.sh, rebuild the sound as one track (decode every chapter, concat, one AAC encode at about 124k): copied AAC clicks at the chapter joins. Keep the file under 97 MB.
 
+- Finishing a 3D long video (learned Dec 29, 2026): `q8.sh` renders and pushes, then `bash enc.sh NUMBER LASTINDEX 1100` compresses every chapter to AV1, then `bash fin.sh NUMBER LASTINDEX out-name` joins them with one sound track, prints the chapter times and checks black, frozen and silent parts. Aim for under 97 MB.
+- Never compress while a chapter renders: the render starves, times out and starts over (one chapter took 63 minutes instead of 16).
+- Have the finished script fact-checked a second time, by a helper that has not seen it written, BEFORE rendering. On Dec 28 that found 8 wrong or shaky lines after the first check. On-screen labels count too.
+- Fixing one line in a rendered chapter: record the line, pad or squeeze it to the old length, render only those frames (`F0=600 F1=720 node engine/render.js video`), and splice them in with ffmpeg trim and concat.
+- The backup copy of a busy chapter can pass GitHub's 100 MB limit and block the push. Lower the quality (crf 22) for those.
+
 ## If a video is a "What If" (one possible shape, only when the trend fits it)
 - One big question, told to "you". The same hero is in the whole video (one face, one outfit that wears down as things get worse), so people care what happens to them.
 - It is a story on a clock: "the first second", "8 minutes later", "day 3", "one year later". Put the time on screen as the chapter title card. Every chapter ends on a question or a new problem, and things keep getting bigger. The best twist comes last.

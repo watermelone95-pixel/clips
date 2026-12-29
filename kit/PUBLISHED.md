@@ -36,3 +36,6 @@
 | 2026-12-29 | The real Nicolas Flamel (same film, torch look) | Respawn_clips TikTok | sent |
 | 2026-12-29 | The real Nicolas Flamel (same film, dusk look, 1:29, made in chat; trend: HBO Harry Potter series) | A.R.C YouTube | https://www.youtube.com/shorts/dRFJSWcBj_U |
 | 2026-12-29 | The real Nicolas Flamel (same film, dusk look) | All Around Clips TikTok | sent |
+| 2026-12-29 | 30 empty robot taxis at one Miami house, Dec 7, 2026 (trend: Waymo cars lined up Florida); dusk look; posted early from chat at Carlos's request | A.R.C YouTube | https://www.youtube.com/shorts/z145O6D_Fz8 |
+| 2026-12-29 | Elephant rescued from the sea off Sri Lanka, Dec 26, 2026; dusk look; posted early from chat | All Around Clips TikTok | sent |
+| 2026-12-29 | Prince Khaemwaset, the first Egyptologist, Saqqara coffins unveiled Dec 21, 2026; torch look; posted early from chat | Respawn Clips YouTube | https://www.youtube.com/shorts/Kle0HSV0fec |

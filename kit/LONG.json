@@ -14,30 +14,30 @@
   },
   {
    "name": "L9_02",
-   "status": "drawn"
+   "status": "rendered"
   },
   {
    "name": "L9_03",
-   "status": "drawn"
+   "status": "rendered"
   },
   {
    "name": "L9_04",
-   "status": "drawn"
+   "status": "rendered"
   },
   {
    "name": "L9_05",
-   "status": "drawn"
+   "status": "rendered"
   },
   {
    "name": "L9_06",
-   "status": "drawn"
+   "status": "rendered"
   },
   {
    "name": "L9_07",
-   "status": "drawn"
+   "status": "rendered"
   }
  ],
- "heartbeat": "2026-12-29T03:51:22Z",
+ "heartbeat": "2026-12-29T04:02:49Z",
  "posted": null,
  "timings": "Videos 5 and 6 (Dec 27-28, 2026): facts and script about 15 min each, drawing about 25 to 40 min each, rendering 15 to 23 min a chapter (2 h 38 min for video 5, 2 h 8 min for video 6). Both were finished at 12:10 AM, 5 h 20 min after the start, then waited until 3 AM for Windsor's daily YouTube quota.",
  "note": "Number 8 (The Lost Battalion) was posted on Dec 28, 2026: https://www.youtube.com/watch?v=ex-2g-sahWg. Next free number is 9. go8.sh renders big 3D long videos about twice as fast.",
@@ -56,7 +56,7 @@
   "https://www.nasa.gov/history/10-years-ago-eva-23-how-a-high-visibility-close-call-cut-short-a-spacewalk/",
   "https://www.space.com/24835-spacesuit-water-leak-nasa-investigation.html"
  ],
- "note2": "Video 9: python3 voice.py + build3.py each chapter, then q8.sh; finished chapters are on the long branch as NAME.mp4. After all 8: final encode (see STYLE v2 long).",
+ "note2": "Video 9 is finished and waits in QUEUE.json (files on the long branch). Now rendering video 10 with q8.sh; then compress (AV1, after rendering, never at the same time) and join.",
  "plan10": {
   "title": "The Rose Bowl's Wildest True Stories",
   "channel": "Respawn Clips YouTube (272920)",

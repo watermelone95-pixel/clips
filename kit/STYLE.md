@@ -98,6 +98,13 @@ The user's words: don't just make them about history, make them about things tha
 - Adding files to the `media` branch without downloading the others: fetch it with `--depth 1 --filter=blob:none`, then read-tree, hash-object, update-index, `write-tree --missing-ok`, commit-tree and a normal push.
 - Real speed: about 47 minutes to render a 90-second film alone on the machine.
 
+- Added Dec 30, 2026: more shared helpers. `flora.kit.js` (anything covered in flowers: `flowers`, `fegg`, a dragon and a snail float, `handAt` = where a hand is in the world), `manatee.kit.js` (`fuse` glues shapes into one for big herds, `herd`, `manatee`), `elephant.kit.js` (`tusker`), `night.kit.js` (torch worlds `NT` and `IN`, `stoneWall`, `archWin`, `brazier`, `wolfman`, `sack`, `deadTree`). Newer model films: rose.js and mana.js (dusk), wolf.js and drac.js (torch).
+- White or grey hair on pale skin disappears in torch light (people look bald): give them dark hair, and only a white moustache and brows (`old: 1`).
+- A see-through light beam washes out the whole picture when the camera is inside it: opacity 0.02 to 0.04.
+- Tied-up horses seen from behind look rude: turn them sideways, faces toward each other.
+- A film with thousands of small bright shapes comes out over 100 MB: encode it again at about 6400k before it goes on the `media` branch.
+- Real speed on Dec 30: all four films drawn in about 90 minutes while the first one rendered; a 94-second film renders in about 35 minutes alone and about 50 while other films are being previewed.
+
 ## Must pass before posting
 Look at final.png and at full-size frames of any shot you doubt. Post only if all of these are true: every fact was checked; no cut-off heads, odd props or empty shots; captions spelled right and matching the voice; length 50 to 60 seconds; go.sh reported no black, frozen or silent stretch and max volume below 0 dB. If one fails, fix it and render again. If it still fails, do not post it, and say so.
 

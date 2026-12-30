@@ -32,7 +32,7 @@ For POV_101 on YouTube (account 296595) and pov_101__ on TikTok. This is the onl
 - Text: big slanted comic titles (Bangers) with a thick black outline and shadow; small bold white captions, 1 to 3 words, lower third.
 - Voice `am_michael`. Music adds a layer per level and drops out before punchlines.
 - Shorts are 9:16, 1:30, with no thumbnail. Long videos get a thumbnail.
-- What changes each video: story, places, supporting people, and the head or outfit of "you". Nothing else changes unless the user says so.
+- What changes each video (the user, Dec 30, 2026: that video is "perfect", and every POV 101 video or Short must come out using everything that is in it): the story for the topic he gives, with the places and side characters it needs, plus only what he asks to change. Keep everything else the same. Main character: keep the paper bag man; until the user decides otherwise, only his outfit follows the story.
 - Engine: the `pov-101-video` skill holds the working code. If it is not available, say so before building; do not quietly make a lookalike in another style.
 
 ## THE WHAT IFFER STANDARD (the user's master prompt, Dec 28, 2026: "apply these standards to every future short")

@@ -33,7 +33,7 @@ For POV_101 on YouTube (account 296595) and pov_101__ on TikTok. This is the onl
 - Voice `am_michael`. Music adds a layer per level and drops out before punchlines.
 - Shorts are 9:16, 1:30, with no thumbnail. Long videos get a thumbnail.
 - What changes each video (the user, Dec 30, 2026: that video is "perfect", and every POV 101 video or Short must come out using everything that is in it): the story for the topic he gives, with the places and side characters it needs, plus only what he asks to change. Keep everything else the same. Main character: always the paper bag man; only his outfit changes to fit the story (the user confirmed this).
-- Engine: the `pov-101-video` skill holds the working code. If it is not available, say so before building; do not quietly make a lookalike in another style.
+- **Engine: the real working code is in `kit/pov101/`** (read its SKILL.md first). Always start from a copy of it. Never redraw the look from scratch.
 
 ## THE WHAT IFFER STANDARD (the user's master prompt, Dec 28, 2026: "apply these standards to every future short")
 - Exactly 60 seconds, 9:16. Target 4K and 60 frames a second where the machine can do it. No intros, logos or filler.

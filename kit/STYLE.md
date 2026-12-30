@@ -20,6 +20,21 @@ Newer examples: deer.js, rabbit.js, ball.js, almanac.js. Approved examples: part
   - `movie()` in stage.js turns any bright sky into dusk or firelight by itself; dark skies stay dark. Read his memory notes on the channels before a run: he picks looks in chat.
   - Shared helpers added: `kitty` (fluffy cat), `soundRings`, `roomA` (living room) in things.js; "meow" events in song.js. Never name a helper `face`, `act` or `guy` in a film: it replaces the engine's own.
 
+## POV 101 (LOCKED by the user, Dec 30, 2026: "that will forever be the animation", then "lock in the style")
+For POV_101 on YouTube (account 296595) and pov_101__ on TikTok. This is the only POV 101 look. Never use the older ones: the gladiator test, the flat white-face cartoon, or the anime "Every Rank" / Jujutsu look.
+- **Hold every video next to these before it goes out:** `kit/ref/pov101-approved.jpg`, and the approved film `pov101-faceless-creator.mp4` on the `pov101` branch ("Your Life as a Faceless AI Creator"). If a frame would look out of place there, fix it.
+- People: flat 2D cartoons, thick dark ink outline with a thin white edge, big head, small bean body, thin stick arms and legs, simple expressive faces. Never 3D, anime or realistic people. Original characters only.
+- World: real 3D with textured stone, wood, grass and water, soft haze, light beams, glossy reflections, and rain, snow, dust or confetti in the air.
+- Map: one giant stepped pyramid, numbered pins 1 to 6 joined by a dotted line, red YOU marker.
+- Story: "Your Life as a ...", told to "you", six named levels climbing the pyramid, each explained with a joke, twist at the end. Hook in the first 5 seconds.
+- Camera: no cuts. Between levels it pulls far out to the map, then flies down into the next level.
+- Light: each level has its own time of day, weather and color.
+- Text: big slanted comic titles (Bangers) with a thick black outline and shadow; small bold white captions, 1 to 3 words, lower third.
+- Voice `am_michael`. Music adds a layer per level and drops out before punchlines.
+- Shorts are 9:16, 1:30, with no thumbnail. Long videos get a thumbnail.
+- What changes each video: story, places, supporting people, and the head or outfit of "you". Nothing else changes unless the user says so.
+- Engine: the `pov-101-video` skill holds the working code. If it is not available, say so before building; do not quietly make a lookalike in another style.
+
 ## THE WHAT IFFER STANDARD (the user's master prompt, Dec 28, 2026: "apply these standards to every future short")
 - Exactly 60 seconds, 9:16. Target 4K and 60 frames a second where the machine can do it. No intros, logos or filler.
 - Story clock: 0-3 s hook (an unbelievable "what if" question over the wildest event), 3-10 setup, 10-20 escalation, 20-35 chaos, 35-45 twist, 45-55 climax, 55-60 payoff that links back to the first frame. At least three WOW moments. Something new to look at every 1 to 3 seconds, and never the same camera angle twice in a row.

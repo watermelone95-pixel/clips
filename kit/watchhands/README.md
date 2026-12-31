@@ -17,4 +17,4 @@ Reference frames: look-1.jpg, look-2.jpg.
 2. `pip install skia-python mido scipy numpy`, then `export SONG=/path/to/unzipped/folder`.
 3. `python3 plan.py` (check: tip error p95 0, off screen 0), edit scenes.py and the title/SEQ/CUTS/timings in render.py, set DUR in plan.py and the fixed times in audio.py to the song's length.
 4. `python3 render.py still 3 5 20` -> still.jpg, look; `python3 audio.py` -> mix.wav; `bash go.sh 0 2 4 & bash go.sh 1 3 5` (325 frames each); concat, mux, crf 22.
-5. Posting: not connected in Windsor; signed in to TikTok inside the Claude desktop app's browser. No AI label (his standing rule).
+5. Posting: Windsor tiktok_organic account _000ZdFMoAjyBMnHOthz5nwl4_QzxYwNlGlJ (watch_the_hands); host the mp4 on the watchhands branch. No AI label (his standing rule).

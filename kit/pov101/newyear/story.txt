@@ -1,0 +1,185 @@
+h0|.25|.25|December thirty-first. Eleven fifty-nine P.M.
+h1|.05|.3|You have done ninety-nine push-ups. You need one hundred.
+h2|.05|.75|Your arms are shaking. The whole city is watching. And a goose is standing on your back.
+h3|.1|.5|Three hundred and sixty-five days ago, you made a promise.
+h4|1.2|.4|This is your life... trying to keep one New Year's resolution.
+h5|.05|.3|Twelve months. Twelve levels. And almost everybody quits at level two.
+L1|2.5|.25|Level one. January. The Promise.
+1a|.1|.2|It's midnight. You're holding a cupcake. And you say it out loud. This year, I will do one hundred push-ups. In a row.
+1b|.05|.55|Everybody claps. Your grandma laughs. Not with you.
+1c|.1|.4|So the next morning, you join a gym. You sign up for twelve months. The guy at the desk writes down... twelve days.
+1d|.1|.3|The place is packed. There's a line for the water fountain. There's a line for the line.
+1e|.05|.4|You get down on the floor. You look in the mirror. You look amazing.
+1f|.1|.7|One... Two... And then the floor comes up and kisses you.
+1g|.05|.4|Two push-ups. You only need ninety-eight more.
+1h|.1|.3|A huge guy walks over. His name is Brock. His arms have arms.
+1i|.05|.7|He looks down at you and says, nice warm-up.
+1j|.1|.8|That was not the warm-up.
+1k|.1|.25|But you come back the next day. Three. And the day after that. Four.
+1l|.05|.3|You buy the shoes. You buy the bottle. You buy a headband that says, beast.
+1m|.05|.6|By the end of January, you can do nine. And you tell absolutely everyone.
+L2|2.5|.25|Level two. February. The Couch.
+2a|.1|.3|It's dark. It's cold. And the couch has missed you.
+2b|.05|.4|You say, just one day off. But one day has friends. Now it's been two weeks.
+2c|.05|.4|Remember that packed gym? It's empty now. The treadmills are just holding coats.
+2d|.1|.4|On Valentine's Day, you buy a giant box of chocolates. For yourself. You sign the card, from your secret admirer.
+2e|.05|.6|You eat the chocolates. Then you eat the card.
+2f|.1|.5|Your phone buzzes. It's the gym. We miss you! Also... here's your bill.
+2g|.05|.5|You do the math. So far, you've paid forty dollars per push-up.
+2h|.2|.6|And this is it. Level two. This is where most promises go to sleep.
+2i|.1|.35|But then you drop the remote. It rolls under the couch. So you get down on the floor to grab it.
+2j|.05|.5|And well... you're already down there. So, fine. One.
+2k|.05|.4|You do twelve. With a pizza box on your back.
+2l|.05|.6|Twelve is more than nine. Your resolution is alive.
+L3|2.5|.25|Level three. March. The Goose.
+3a|.1|.3|No more excuses. You train outside now, like in the movies.
+3b|.05|.5|In the movies, it isn't raining this hard.
+3c|.05|.4|You run one lap around the pond. And that's when you see him.
+3d|.15|.6|A goose. He's standing on your towel. He is not moving.
+3e|.05|.6|You say, shoo. The goose says nothing. This goose has never lost a fight.
+3f|.1|.3|So you run. And he runs. And you find out you're a lot faster than you thought.
+3g|.05|.35|One lap. Three laps. Nine laps! It's the best cardio of your life, and it's because of a bird.
+3h|.1|.2|You hide behind a tree, and you do your push-ups very, very quietly.
+3i|.1|.1|Fifteen. Sixteen. Seventeen.
+3H|.1|.6|HONK!
+3j|.1|.5|You name him Gary. You don't know why. It just feels safer if he has a name.
+3k|.05|.3|And every morning, Gary is waiting. So every morning, you show up.
+3l|.05|.6|That's the secret nobody tells you. You don't need motivation. You need a goose.
+L4|2.5|.25|Level four. April. The Shortcut.
+4a|.1|.4|You can do twenty now. Twenty is good. But what if there was a faster way?
+4b|.1|.4|At two in the morning, you meet a man on the internet. His teeth are very, very white.
+4c|.05|.4|He says, one hundred push-ups, in seven days! No work! Just powder!
+4d|.05|.4|It costs two hundred dollars. It comes in a bucket. There's a lightning bolt on the bucket, so you know it's science.
+4e|.1|.4|The label says, one scoop. But you're not a one scoop kind of guy.
+4f|.05|.3|Six scoops. You put the lid on. You shake it as hard as you can.
+4g|.1|.9|You did not put the lid on.
+4h|.2|.6|It's on the ceiling. It's on the lamp. It's on the cat. You don't have a cat.
+4i|.1|.4|You drink what's left. And for eleven minutes, you can hear colors.
+4j|.05|.5|You clean the whole house. You call your mom. You apologize to a chair.
+4k|.1|.6|Then you crash. You sleep for two days.
+4l|.1|.5|When you wake up, you try your push-ups. Eighteen. You went backwards.
+4m|.05|.7|So you read the label one more time. The first ingredient is... sand.
+4n|.15|.6|There is no shortcut. There's only the floor.
+L5|2.5|.25|Level five. May. The Cheat Day.
+5a|.1|.3|New plan. From now on, you eat clean. Salad. Every single day.
+5b|.05|.5|Day one. The salad is great. Day two. The salad is fine. Day three. You dream about a burger, and it's singing to you.
+5c|.1|.4|So you invent something beautiful. You call it... the cheat meal.
+5d|.05|.3|The cheat meal goes so well, you give it the whole day.
+5e|.05|.6|The waitress asks, for how many people? You say, six. You are alone.
+5f|.05|.4|Burgers. Fries. Pancakes. A milkshake with a cake on top.
+5g|.05|.5|The cheat day turns into a cheat week. The cheat week meets a long weekend. They start a family.
+5h|.1|.5|Then you get down to do one push-up. And your belly touches the floor first.
+5i|.05|.6|Technically, that's halfway down. So you count it.
+5j|.1|.5|The waitress looks over the counter. She says, honey, I did fifty before my shift.
+5k|.05|.7|Fifty. In an apron.
+5l|.1|.4|So you put down the fork. You pick up the salad. And you put a burger on it. That's called balance.
+5m|.05|.6|Twenty-six push-ups. Somehow, the burger helped.
+L6|2.5|.25|Level six. June. The Rival.
+6a|.1|.3|You're halfway up. It's summer. You go to the beach, and you take off your hoodie.
+6b|.05|.6|Under your hoodie, there's another hoodie. You're not ready.
+6c|.1|.4|And look who's here. It's Brock. He's doing push-ups with one arm. With the other arm, he's eating a mango.
+6d|.05|.6|He sees you, and he yells, hey! It's warm-up guy!
+6e|.1|.5|The whole beach turns around. And you hear your own mouth say, I can beat you.
+6f|.05|.6|You cannot beat him.
+6g|.1|.2|Three. Two. One. Go!
+6h|.05|.3|Ten. Twenty. You're keeping up! Thirty. Your bag is getting sweaty.
+6i|.05|.5|Thirty-eight! It's your best ever! And then your arms send you a letter. The letter says, goodbye.
+6j|.05|.5|You go face first into the sand. Brock does one hundred and four. He isn't even breathing.
+6k|.2|.4|But then he sits down next to you. And he says something you don't expect.
+6l|.1|.8|He says, my first day... I did one.
+6m|.1|.5|One push-up. Brock. The guy whose arms have arms.
+6n|.05|.7|He gives you half of the mango. And for the first time, you think... maybe I can really do this.
+L7|2.5|.25|Level seven. July. The Sneeze.
+7a|.1|.3|Fourth of July. You're at forty-five push-ups, and you feel unstoppable.
+7b|.05|.4|You carry the cooler with one hand. You open every jar at the party. Nobody asked you to.
+7c|.05|.4|You are not a guest anymore. You are a tool.
+7d|.1|.4|Then Grandma walks by. She's carrying the pepper.
+7e|.1|.5|Ah... Ah...
+7f|.05|.4|You sneeze. And your back says... no.
+7g|.1|.8|Crack! That was not a firework.
+7h|.1|.4|You're stuck. You're shaped like a question mark.
+7i|.05|.5|The doctor says, four weeks. No push-ups. You ask, what about little ones? He takes away your headband.
+7j|.1|.5|So you watch the fireworks. Sideways.
+7k|.2|.8|Forty-five push-ups. And just like that, you're back to zero.
+L8|2.5|.25|Level eight. August. The Quitter.
+8a|.1|.5|Your back is fine now. Your back has been fine for two weeks. You haven't told anybody.
+8b|.05|.4|You're at a hotel pool. You have a drink with a tiny umbrella in it. Life is good.
+8c|.05|.6|Your phone says, day two hundred and thirty. You put your phone in the pool.
+8d|.1|.6|And that's it. You quit.
+8e|.1|.5|It feels amazing. For about nine seconds.
+8f|.1|.4|Because there's a little kid on the diving board. He's scared. He climbs down. Then he climbs back up.
+8g|.05|.4|Eleven times. You counted. And on number twelve... he jumps.
+8h|.1|.5|It's a terrible jump. It's a belly flop. The whole pool goes, ooh.
+8i|.05|.7|He comes up smiling. And he yells, again!
+8j|.2|.5|You look at your tiny umbrella. You look at the floor.
+8k|.1|.6|And you put down the drink. One.
+8l|.05|.7|You do eight push-ups. You cry on number six. But you're back.
+L9|2.5|.25|Level nine. September. The Coach.
+9a|.1|.4|You need a real coach. Somebody with no mercy. So you call Grandma.
+9b|.05|.3|Her farm has no mirrors, and no music. It has pumpkins.
+9c|.05|.7|She says, carry this one up the hill. You ask, how does this help my push-ups? She says, it doesn't. I need the pumpkin up the hill.
+9d|.1|.5|Five A.M. You chase the chicken. Six A.M. You catch the chicken. Seven A.M. The chicken chases you.
+9e|.1|.5|You ask, Grandma, how many push-ups can you do? She says, don't worry about it.
+9f|.2|.4|But that night, you look out at the yard. And there she is. Doing push-ups. In the dark.
+9g|.1|.7|You stop counting at eighty.
+9h|.1|.4|In the morning, she gives you one rule. Don't count to a hundred. Count to one. Again.
+9i|.2|.4|One. One. One. One. One.
+9j|.1|.5|You look up. That was fifty-five.
+9k|.1|.7|And on the fence, watching the whole thing... is Gary. Nobody told him where the farm was.
+L10|2.5|.25|Level ten. October. The Haunting.
+10a|.1|.4|It's October. You're at sixty-two. And there's candy in every room on Earth.
+10b|.05|.7|You need a costume. So you go as a guy with a paper bag on his head. Nobody gets it.
+10c|.05|.4|You cut through the old graveyard, because it's faster. It is never faster.
+10d|.1|.5|Something moves behind a grave. Something with a very... long... neck.
+10e|.1|.6|It's a ghost! It's the ghost of... no. It's Gary. Gary is wearing a sheet.
+10f|.05|.5|You scream so loud, you drop all your candy. And Gary eats it. All of it. He just saved your diet.
+10g|.1|.6|Then the gate slams shut. You're locked in. With a goose. Until morning.
+10h|.05|.4|It's freezing. So you do push-ups to stay warm. And Gary counts for you. He only knows one number.
+10H|.05|.3|HONK!
+10i|.1|.4|Seventy. Seventy-five. The sun comes up, and you're still going.
+10j|.05|.6|Eighty-one! A new record, made in a graveyard, with a bird in a bedsheet.
+10k|.1|.8|An old man opens the gate. He looks at you. He looks at the goose. He closes the gate again.
+L11|2.5|.25|Level eleven. November. The Feast.
+11a|.1|.4|Ninety-one push-ups. You're so close. And then comes Thanksgiving.
+11b|.05|.5|There's turkey. There's gravy. There are six kinds of pie. One of the pies is inside another pie.
+11c|.1|.6|And then your uncle says the thing that uncles say. So... how's the little push-up thing going?
+11d|.1|.6|The room goes quiet. A fork drops. Somewhere, a baby stops crying.
+11e|.1|.5|You stand up. You say, I'll do one hundred. Right now. On this table.
+11f|.05|.5|Grandma moves the gravy.
+11g|.1|.3|Ten! Thirty! Fifty! Your aunt is filming. Seventy! Your uncle stops chewing.
+11h|.05|.2|Ninety! Ninety-five! Ninety-eight! Ninety-nine!
+11i|.3|1.0|And then... the table breaks.
+11j|.1|.5|There's turkey on the lamp. There's pie on the wall. And you're lying in the mashed potatoes.
+11k|.1|.6|Ninety-nine push-ups. One. Short.
+11l|.1|.7|Your uncle looks down at you, and he says, oh well. There's always next year.
+11m|.3|.9|No... There's still one month.
+L12|2.5|.25|Level twelve. December. The Last Night.
+12a|.1|.4|But December is mean. You catch a cold. Your cousin gets married. You lose a whole week to wrapping paper.
+12b|.05|.5|Every day, you try. Eighty. Seventy-four. Eighty-eight. You are running out of days.
+12c|.2|.4|And now... it's tonight. The top of the world. A giant golden ball. And everybody you met this year.
+12d|.05|.4|Brock, with a mango. The waitress. The kid from the pool. Grandma, in sunglasses.
+12e|.1|.4|Eleven fifty. You start. And you slip on the confetti. Thirty-one.
+12f|.05|.5|Eleven fifty-four. You start again. Somebody blows a trumpet in your ear. Sixty.
+12g|.2|.6|Your arms are empty. And there are four minutes left in the entire year.
+12h|.2|.6|So you close your eyes. And you remember what she said. Don't count to a hundred. Count to one. Again.
+12i|.2|.4|One. One. One. One.
+12j|.1|.3|The crowd gets louder. You can't even hear them. One. One. One.
+12k|.05|.3|Brock is counting. Ninety-five! Ninety-six! Ninety-seven!
+12l|.05|.4|Eleven fifty-nine. Ninety-eight. Everything is shaking. Ninety-nine.
+12m|.1|.9|And you stop.
+12n|.2|.3|You're at the bottom. You can't move. Ten! Nine! Eight! The ball starts to drop.
+12o|.1|.4|Seven! Six! And that's when you feel two cold feet... on your back.
+12p|.1|.4|Gary.
+12q|.1|.4|Five! Four! He leans down, right next to your ear. And he says the only word he knows.
+12H|.3|.25|HONK!
+12r|.05|.3|You have never moved so fast in your life.
+12s|.05|.35|Three! Two!
+12t|.15|1.6|One hundred!
+12u|.1|.9|Happy New Year.
+12v|.2|.5|You barely made it. By one second. And by one goose.
+12w|.2|.7|You didn't turn into a machine. You didn't get big. You just didn't stop. And that was the whole trick.
+12x|.1|1.0|Then Grandma leans over, and she says... nice warm-up.
+12y|.3|.5|So, if you made a promise this year, don't count to a hundred. Count to one. Again.
+Z1|2.3|.3|Level one. January.
+Z2|.1|.6|This year... pull-ups.
+ZH|.2|2.2|HONK!

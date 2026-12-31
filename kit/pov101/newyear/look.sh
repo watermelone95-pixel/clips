@@ -1,0 +1,1 @@
+cd /home/claude/nb; cat build_head.js build_sets.js build_tail.js > build.js; rm -rf st; node render.mjs stills $1 > look.log 2>&1; cut -c1-700 look.log | grep -v "^ *$" | sort -u | head -${5:-30}; cd st && N=$(ls *.jpg|wc -l) && C=${4:-4} && ffmpeg -v error -y -pattern_type glob -i '*.jpg' -vf "scale=${3:-460}:-1,tile=${C}x$(((N+C-1)/C))" -frames:v 1 ../$2

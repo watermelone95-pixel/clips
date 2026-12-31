@@ -33,6 +33,7 @@ For POV_101 on YouTube (account 296595) and pov_101__ on TikTok. This is the onl
 - Narrator voice Knox, always (Higgsfield preset voice `195e386a-cb61-5c1b-a53b-0e2f0669c408`, model auto, use_case voiceover; the user chose him on 2026-12-31 and disliked the old Kokoro voice). Music adds a layer per level and drops out before punchlines.
 - Shorts are 9:16, 1:30, with no thumbnail. Long videos get a thumbnail.
 - What changes each video (the user, Dec 30, 2026: that video is "perfect", and every POV 101 video or Short must come out using everything that is in it): the story for the topic he gives, with the places and side characters it needs, plus only what he asks to change. Keep everything else the same. Main character: always the paper bag man; only his outfit changes to fit the story (the user confirmed this).
+- **Newest engine: `kit/pov101/newyear/`** (read its README first and start new videos from it; look: `kit/ref/pov101-newyear-look.jpg`).
 - **Engine: the real working code is in `kit/pov101/`** (read its SKILL.md first). Always start from a copy of it. Never redraw the look from scratch.
 
 ## THE WHAT IFFER STANDARD (the user's master prompt, Dec 28, 2026: "apply these standards to every future short")

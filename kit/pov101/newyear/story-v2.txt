@@ -1,4 +1,4 @@
-h2|Your arms are gone. The whole city is holding its breath. And there is a goose on your back.
+h2|Your arms are gone. The whole city is holding its breath. And a goose is staring right at you.
 h3|One year ago, you were nobody. You made one promise.
 h5|Twelve months. Twelve levels. And almost nobody makes it past level two.
 1a|You are twenty-seven years old. You have never finished anything. It is midnight. You hold up a cupcake, and you promise one hundred push-ups.
@@ -114,7 +114,7 @@ h5|Twelve months. Twelve levels. And almost nobody makes it past level two.
 12g|You have nothing left. And there are four minutes left in the year.
 12h|So you close your eyes. And you hear her voice. Never count to a hundred. Count to one. Again.
 12j|The crowd is screaming. You don't hear them. One. One. One.
-12o|Seven! @1.0 Six! And then you feel two cold feet... on your back.
-12q|Five! @0.9 Four! He leans down to your ear. And he says the only word he knows.
+12o|Seven! @1.0 Six! And then you hear two feet... walking toward you.
+12q|Five! @0.9 Four! He leans in, right next to your ear. And he says the only word he knows.
 12w|Everyone thinks you got strong. You didn't get strong. You came back, every time you quit. That was the whole secret.
 12y|So if you made a promise tonight, don't count to a hundred. Count to one. Again.

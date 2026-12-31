@@ -15,7 +15,7 @@ The channel's permanent animation, set by the user on 2026-12-30 with "Your Life
 - Mirror passes for water, mirrors, ice and wet or polished floors. Ray-traced paint, chrome and gold. Ray-marched light beams.
 - Textured, displaced surfaces. Rain, snow or dust in the air, chosen for each level, and a dust or splash burst when something stops.
 - Every level has its own time of day, weather and color grade.
-- Big Bangers titles, short bold captions, narrator voice `am_michael`, music that adds a layer per level and goes silent before the punchlines.
+- Big Bangers titles, short bold captions, narrator voice Knox, always (Higgsfield preset voice `195e386a-cb61-5c1b-a53b-0e2f0669c408`, model auto, use_case voiceover; the user chose him on 2026-12-31 and disliked the old Kokoro voice), music that adds a layer per level and goes silent before the punchlines.
 - Shorts are vertical and 1:30. No thumbnail for Shorts. Hook in the first 5 seconds. Compare against `kit/ref-approved.jpg` before sending.
 
 "You" is always the paper bag man; only his outfit changes to fit the story (confirmed by the user). New story, sets and supporting people each time. Change anything else only when the user asks. Original characters only. Keep violence cartoonish.

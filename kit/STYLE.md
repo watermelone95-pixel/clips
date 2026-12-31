@@ -197,3 +197,8 @@ Model film: `parts/spin.js`, `parts/spin.lines.json`, `parts/spin.sound.py` ("Wh
 - Keep heads above the middle of the frame: captions sit at 60 to 66 percent of the height.
 - `dots(... {normal: 1})` become hard cartoon bubbles in the toon look (foam, smoke) when op > 0.4. In shaders write pow(max(0., x), n): a negative number makes white dots.
 - Look at the film every half second (`render.js stills`, 120 frames) before the long render.
+
+## POV 101 storytelling (asked for on 2026-12-31, reference: "Your Life as Every Bloods Rank" by Iceberg)
+Learn the way it is told, never copy its words. Second person, present tense, short serious sentences, exact numbers and details.
+Each level: say who and where you are now, what you gained, what it cost, then end on one hard line. The arc carries over from level to level, and the last level pays off the first.
+Deadpan: funny pictures, serious voice. Example: `kit/pov101/newyear/story-v2.txt`.

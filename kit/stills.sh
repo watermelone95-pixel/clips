@@ -1,0 +1,2 @@
+# usage: bash stills.sh NAME t1 t2 ...   exact moments of a film, side by side, into f_NAME/out/st.png
+cd "$(dirname "$(readlink -f "$0")")/f_$1"; n=$1; shift; rm -rf out/stills; node engine/render.js stills "$@" 2>&1 | grep -iE "error|undefined" | head -5; c=$(( $# < 7 ? $# : 7 )); ffmpeg -v error -y -pattern_type glob -i 'out/stills/*.png' -vf "scale=300:-1,tile=${c}x$(( ($#+c-1)/c ))" -frames:v 1 -update 1 out/st.png

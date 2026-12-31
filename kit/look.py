@@ -10,5 +10,5 @@ print('shots',len(T),'shortest %.1f longest %.1f'%(min(b-a for a,b in zip(T,E)),
 pr={'%.2f'%(T[k]+(E[k]-T[k])*0.6):k for k in want}
 subprocess.run(['node','song.js'],cwd=d,capture_output=True); shutil.rmtree(d+'out/stills',ignore_errors=True)
 r=subprocess.run(['node','engine/render.js','stills',*pr],cwd=d,capture_output=True,text=True); print('\n'.join(l for l in (r.stdout+r.stderr).split('\n') if re.search('rror|undefined',l))[:1500])
-w=480 if len(pr)>6 else 760
-subprocess.run(['ffmpeg','-v','error','-y','-pattern_type','glob','-i','out/stills/*.png','-vf',f'scale={w}:-1,tile={4 if w==480 else 2}x{-(-len(pr)//(4 if w==480 else 2))}','-frames:v','1','-update','1','out/look.png'],cwd=d)
+w=360 if len(pr)>6 else 760
+subprocess.run(['ffmpeg','-v','error','-y','-pattern_type','glob','-i','out/stills/*.png','-vf',f'scale={w}:-1,tile={6 if w==360 else 3}x{-(-len(pr)//(6 if w==360 else 3))}','-frames:v','1','-update','1','out/look.png'],cwd=d)

@@ -59,6 +59,7 @@ const PEOPLE={};for(const lv in ACTORS){const n=lv==='Z'?1:+lv;PEOPLE[lv]={};for
   // small living gestures wherever the script leaves a gap
   const F=[];M.forEach((m,i)=>{F.push(m);const e=M[i+1]?.[0]??m[0]+9;let g=m[0]+1.5;while(g<e-.8){const r=h(g*7+x);F.push([g,base.goose?{tilt:(r-.5)*.22,squash:r>.6?.25:0}:{squash:(r-.5)*.3,tilt:(m[1].tilt||0)+(h(g*3)-.5)*.11}]);g+=1.3+r}});
   a.acts=F;a.ev=[...a.set.map(q=>[q[0],q[1],q]),...a.mv.map(q=>[q[0],'go',q])].sort((p,q)=>p[0]-q[0]);a.ev.sort((p,q)=>p[0]-q[0]||(p[1]==='at'?-1:0)-(q[1]==='at'?-1:0));a.t0=lv==='Z'?ZA-3:AR[n]-3;a.t1=lv==='Z'?DUR+1:DP[n]+2;a.hook=lv==='12';PEOPLE[lv][name]=a}}
+for(const a of ACT){for(const e of a.ev)if(e[1]==='at')for(const f of a.ev)if(f!==e&&f[1]!=='go'&&f[1]!=='at'&&Math.abs(f[0]-e[0])<.002)f[3]=1;for(const e of a.ev)if(e[3]||e[1]==='at')e[0]-=.121;a.ev.sort((p,q)=>p[0]-q[0])}   // he arrives with the cut, not 3 frames after it
 function place(a,t){let x=a.x0,z=a.z0,y=null,vx=0,at=a.k;for(const[t0,k,q]of a.ev){if(t<t0)break;if(k==='go'){const[,X,Z,d]=q,u=cl((t-t0)/d),e=u*u*(3-2*u)*.4+u*.6;if(u<1){vx=X-x;const zz=Z-z;vx=Math.abs(vx)<.15?Math.sign(zz)*.01:vx}else vx=0;x=lerp(x,X,e);z=lerp(z,Z,e)}else if(k==='x')x=q[2],vx=0;else if(k==='at'){at=q[2]||a.k;y=null}else if(k==='z')z=q[2],vx=0;else y=q[2]}return{x,y:y??FY[at],z,vx,at}}
 // crowds
 const ring=(n,x0,x1,z0,z1,s=.95)=>[...Array(n)].map((_,i)=>[lerp(x0,x1,(i+.5)/n)+(h(i)-.5)*.7,lerp(z0,z1,h(i+7)),s*(.92+h(i+2)*.16)]);

@@ -41,9 +41,9 @@ h2:{cam:"0 1.1,.8,4.2 18 3 4.0 44|4 .8,1.9,3 24 5 9.5 50 .04|9 1.0,1.35,4.2 2 5 
 "2f":{cam:"0 .2,1.7,-2.8 -16 5 5.0 46|6 .1,1.7,-2.9 -6 4 3.6 44|10 .1,1.7,-2.9 4 4 3.0 43 .03",you:"0 prop=phone hold calm look=.3,.6|3 bored|7 sad blush=1|10 shock blush=0|12 scared"},
 "2g":{cam:"0 0,1.8,-2.9 10 5 4.6 46|8 0,1.7,-2.9 0 5 3.6 44",you:"0 prop=0 armR=400,330 calm look=.5,-.8|4 look=-.5,-.8|8 shock head|11 sad"},
 "2h":{cam:"0 0,1.9,-3.4 -14 10 7.0 48|4 0,2.2,-4 -4 14 11 50|9 0,2.0,-4 6 16 13 52 .03",you:"0 sit sad rest tilt=.1|4 bored lean=.1|8 sleep lean=.22 tilt=.3"},
-"2i":{cam:"0 .8,1.4,-2.8 12 6 5.6 46|6 1.4,.8,-2.6 6 5 4.2 45|13 1.0,.9,-2.0 -6 6 4.8 46",you:"0 sit bored lean=0 tilt=0|3 shock squash=.3 look=.7,.8|9 rest go=.2,-1.0,.7|13 push rate=0 dip=1 calm look=.6,.6|19 dip=1.3"},
-"2j":{cam:"0 1.2,.8,-1.0 -8 4 3.8 44|7 1.3,.8,-1.0 2 4 3.3 43",you:"0 dip=1.2 calm look=.4,0|3 smug look=0,0|6 bored|8-.2 dip=0 stern|8+.4 dip=.9"},
-"2k":{cam:"0 1.1,.9,-1.0 10 5 5.0 46|5 1.0,1.0,-1.0 -8 6 4.2 45",you:"0 push rate=1.6 stern box=1 sweat=1"},
+"2i":{cam:"0 .8,1.4,-2.8 12 6 5.6 46|6 1.0,1.35,-2.4 6 5 5.6 45|13 1.0,.9,-1.2 -6 6 4.8 46",you:"0 sit bored lean=0 tilt=0|3 shock squash=.3 look=.7,.8|9 rest go=.3,-.3,.7|13 push rate=0 dip=1 calm look=.6,.6|19 dip=1.3"},
+"2j":{cam:"0 1.2,.8,-.3 -8 4 3.8 44|7 1.3,.8,-.3 2 4 3.3 43",you:"0 dip=1.2 calm look=.4,0|3 smug look=0,0|6 bored|8-.2 dip=0 stern|8+.4 dip=.9"},
+"2k":{cam:"0 1.1,.9,-.3 10 5 5.0 46|5 1.0,1.0,-.3 -8 6 4.2 45",you:"0 push rate=1.6 stern box=1 sweat=1"},
 "2l":{cam:"0 .6,1.5,-1.6 -14 7 6.4 48|5 0,1.7,-1.4 0 4 4.0 45",you:"0 rest rate=0 box=0 happy sweat=0|3 hips smug|5 cheer happy|8 up squash=-.3"},
 // ---------------------------------------------------------------- March
 "3a":{cam:"0 -2,2,-1 -36 7 14 50 -.04|4 -1.2,1.7,.6 -14 4 8 48|10 -.6,1.7,.8 4 4 5.4 46",you:"0 band=1 x=-7 z=1.0 stern go=-1.4,1,2.6|4 stern jab|6 jab2|7 jab|8 jab2|9 hips smug"},

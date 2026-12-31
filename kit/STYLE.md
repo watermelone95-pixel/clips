@@ -121,6 +121,13 @@ The user's words: don't just make them about history, make them about things tha
 - A film with thousands of small bright shapes comes out over 100 MB: encode it again at about 6400k before it goes on the `media` branch.
 - Real speed on Dec 30: all four films drawn in about 90 minutes while the first one rendered; a 94-second film renders in about 35 minutes alone and about 50 while other films are being previewed.
 
+- Added Dec 31, 2026: newer model films: ghost.js and dent.js (dusk), hanno.js and lava.js (torch). Reusable pieces inside them: `home` (house whose lights go out), `lines` (power pole and wires), `truck`, `spook`, `beav`, `bee`, `eagle` in ghost.js; `globe` (Earth with real continents and a glowing shield), `satel`, `hubble` in dent.js; `river`, `jet`, `blast` (the approved orange explosion), `bomber` in lava.js; `chow`, `basilica`, `arcade`, `pope` in hanno.js. `tusker` now takes colours (c, d, pk, lid) and can `kneel` and `rear`.
+- White fur turns orange in torch light: paint it pale blue (#c6d2ff) and it looks white. Fur needs thousands of thin tufts, a few hundred thick ones look like a sunflower.
+- Lava, fire and glowing liquid come out flat yellow very easily: glow() of 1.0 or less, dots op 0.3 to 0.5, and paint the picture dark orange and red, not yellow.
+- Words on signs inside a scene must fit at the START and the END of the camera move, not only in the middle (the HILO sign was cut and three parts had to be rendered again).
+- New tools: `bash stills.sh NAME t1 t2 ...` (exact moments side by side), `bash q1.sh FILE.mp4 entry.json` (film to the media branch without force, link check, waiting list, commit, push).
+- Real speed on Dec 31: a 92-second film took about 45 to 50 minutes, two while drawing. All four were drawn in about 50 minutes.
+
 ## Must pass before posting
 Look at final.png and at full-size frames of any shot you doubt. Post only if all of these are true: every fact was checked; no cut-off heads, odd props or empty shots; captions spelled right and matching the voice; length 50 to 60 seconds; go.sh reported no black, frozen or silent stretch and max volume below 0 dB. If one fails, fix it and render again. If it still fails, do not post it, and say so.
 

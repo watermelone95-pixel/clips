@@ -25,9 +25,9 @@ For POV_101 on YouTube (account 296595) and pov_101__ on TikTok. This is the onl
 - **Hold every video next to these before it goes out:** `kit/ref/pov101-approved.jpg`, and the approved film `pov101-faceless-creator.mp4` on the `pov101` branch ("Your Life as a Faceless AI Creator"). If a frame would look out of place there, fix it.
 - People: flat 2D cartoons, thick dark ink outline with a thin white edge, big head, small bean body, thin stick arms and legs, simple expressive faces. Never 3D, anime or realistic people. Original characters only.
 - World: real 3D with textured stone, wood, grass and water, soft haze, light beams, glossy reflections, and rain, snow, dust or confetti in the air.
-- Map: one giant stepped pyramid, numbered pins 1 to 6 joined by a dotted line, red YOU marker.
-- Story: "Your Life as a ...", told to "you", six named levels climbing the pyramid, each explained with a joke, twist at the end. Hook in the first 5 seconds.
-- Camera: no cuts. Between levels it pulls far out to the map, then flies down into the next level.
+- Map: a giant themed landmark that fits the topic, new each video and never the pyramid again (user, Dec 31, 2026; example: a giant clock tower for New Year's). Keep the numbered pins joined by a dotted line and the red YOU marker. The scenery around it also fits the topic. Mountains and city buildings need sharp, detailed texture up close and far away.
+- Story: "Your Life as a ...", told to "you", six named levels climbing the pyramid, each explained with a joke, twist at the end. Strong 10-second hook.
+- Camera (user, Dec 31, 2026): between levels it still pulls far out to the map and flies down into the next one. Inside a level, use varied, deliberate angles (low hero, overhead, close-up, over the shoulder, wide) and never the same angle twice in a row. The star keeps moving, with sudden jumps to new places when the story allows.
 - Light: each level has its own time of day, weather and color.
 - Text: big slanted comic titles (Bangers) with a thick black outline and shadow; small bold white captions, 1 to 3 words, lower third.
 - Narrator voice Knox, always (Higgsfield preset voice `195e386a-cb61-5c1b-a53b-0e2f0669c408`, model auto, use_case voiceover; the user chose him on 2026-12-31 and disliked the old Kokoro voice). Music adds a layer per level and drops out before punchlines.

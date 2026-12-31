@@ -1,0 +1,5 @@
+# usage: bash add_media.sh done/FILE.mp4   adds one finished film to the `media` branch (keeps the files already there, no force), then checks its public link
+set -e; cd "$(dirname "$(readlink -f "$0")")/.."; F=kit/$1; N=$(basename "$F"); SZ=$(stat -c %s "$F"); [ "$SZ" -lt 95000000 ] || { echo "TOO BIG $SZ"; exit 1; }
+git fetch -q --depth 1 --filter=blob:none origin media; P=$(git rev-parse FETCH_HEAD); export GIT_INDEX_FILE=$(mktemp -u)
+git read-tree "$P"; B=$(git hash-object -w "$F"); git update-index --add --cacheinfo 100644,$B,"$N"; T=$(git write-tree --missing-ok); C=$(git commit-tree "$T" -p "$P" -m "Add $N"); unset GIT_INDEX_FILE; git push -q origin "$C:refs/heads/media"
+U=https://raw.githubusercontent.com/watermelone95-pixel/clips/media/$N; for k in 1 2 3 4 5 6; do R=$(curl -sIL "$U" | tr -d '\r' | awk '/^HTTP/{c=$2} tolower($1)=="content-length:"{l=$2} END{print c, l}'); [ "$R" = "200 $SZ" ] && { echo "OK $U $R"; exit 0; }; sleep 20; done; echo "LINK NOT READY $U got [$R] want [200 $SZ]"; exit 1

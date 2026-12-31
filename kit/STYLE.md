@@ -202,3 +202,6 @@ Model film: `parts/spin.js`, `parts/spin.lines.json`, `parts/spin.sound.py` ("Wh
 Learn the way it is told, never copy its words. Second person, present tense, short serious sentences, exact numbers and details.
 Each level: say who and where you are now, what you gained, what it cost, then end on one hard line. The arc carries over from level to level, and the last level pays off the first.
 Deadpan: funny pictures, serious voice. Example: `kit/pov101/newyear/story-v2.txt`.
+
+## WATCH THE HANDS (TikTok piano channel, look locked by the user on 2026-12-31)
+Every video uses `kit/watchhands/` exactly: read its README.md first. Only the song and its theme change.

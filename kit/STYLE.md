@@ -128,6 +128,13 @@ The user's words: don't just make them about history, make them about things tha
 - New tools: `bash stills.sh NAME t1 t2 ...` (exact moments side by side), `bash q1.sh FILE.mp4 entry.json` (film to the media branch without force, link check, waiting list, commit, push).
 - Real speed on Dec 31: a 92-second film took about 45 to 50 minutes, two while drawing. All four were drawn in about 50 minutes.
 
+- Added Jan 1, 2027: newer model films: icehorse.js and houseb.js (dusk), pisa.js and eclip.js (torch). New kit `horse.kit.js`: `pony` (a good horse with a moving face; walk, gallop, worry, look), `loft` (one smooth skin through ovals, for any animal), `strapB` (a strap or rope that follows hands), `inW`. Reusable pieces inside the films: `hboat` (two-story house on a dock), `liner2` (airliner), `tug`, `rainS` in houseb.js; `pisaT` (the Leaning Tower), `under` (ground cut open) in pisa.js; `soldier`, `war`, `army` (crowds with shields and spears), `eclipse` and `dim` (turns a burning sky into eclipse night) in eclip.js; `axe` and `swing` in icehorse.js.
+- The ground of a cutaway must stop behind the cut, or it hides everything below it. Mountains made with land() must start at height zero at their front edge, or only a thin line shows.
+- Two flat discs at the same far distance flicker into each other (the moon over the sun): draw both in one shader.
+- Light-coloured houses burn out yellow in dusk light: paint them a darker beige, window glow 0.4, point lights 5 to 7.
+- People stand at x -1.5 to 1.5 only when the camera is 8 or more away from them. Check the width before drawing.
+- For a story that is still going on, say "days later", not a date, so the line is still true when the film is posted.
+
 ## Must pass before posting
 Look at final.png and at full-size frames of any shot you doubt. Post only if all of these are true: every fact was checked; no cut-off heads, odd props or empty shots; captions spelled right and matching the voice; length 50 to 60 seconds; go.sh reported no black, frozen or silent stretch and max volume below 0 dB. If one fails, fix it and render again. If it still fails, do not post it, and say so.
 

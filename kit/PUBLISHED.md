@@ -49,6 +49,7 @@
 | 2026-12-31 | Your Life Trained by the Strongest Man Alive for 100 Days (same video) | pov_101__ TikTok | sent |
 | 2026-12-31 | In The Pool piano edit (falling notes, chainsaw theme, 1:05, made in chat) | watch_the_hands TikTok | sent |
 | 2026-12-31 | The Perfect Pair piano video (beabadoobee; first in the locked human-hands sunset style, 1:30, made in chat) | watch_the_hands TikTok | sent |
+| 2027-01-01 | Blackbird dogfight piano video (song name not given; SR-71 vs enemy jets, 1:10, made in chat) | watch_the_hands TikTok | sent |
 | 2027-01-01 | Your Life Trying to Keep One New Year's Resolution (POV 101 long video, 14:43, Knox voice, 12 levels, made in chat) | POV_101 YouTube (account 296595) | https://www.youtube.com/watch?v=rmrZ6dRC5-k |
 | 2027-01-01 | Hanno, Pope Leo X's white elephant, 1514-1516, bones found under the Vatican in 1962 (trend: Max the chow chow puppy joins Pope Leo XIV's household; CNN Dec 29, National Geographic Dec 30, 'chow chow' on US Google Trends Dec 28, 2026); torch look | Respawn_clips TikTok | sent |
 | 2027-01-01 | The South Atlantic Anomaly, the weak spot in Earth's magnetic field (trend: 'nasa south atlantic anomaly' on US Google Trends, last 7 days on Dec 31; ScienceAlert Dec 29, 2026); dusk look | A.R.C YouTube | https://www.youtube.com/shorts/7IjcCfnIFiM |

@@ -18,3 +18,8 @@ Reference frames: look-1.jpg, look-2.jpg.
 3. `python3 plan.py` (check: tip error p95 0, off screen 0), edit scenes.py and the title/SEQ/CUTS/timings in render.py, set DUR in plan.py and the fixed times in audio.py to the song's length.
 4. `python3 render.py still 3 5 20` -> still.jpg, look; `python3 audio.py` -> mix.wav; `bash go.sh 0 2 4 & bash go.sh 1 3 5` (325 frames each); concat, mux, crf 22.
 5. Posting: Windsor tiktok_organic account _000ZdFMoAjyBMnHOthz5nwl4_QzxYwNlGlJ (watch_the_hands); host the mp4 on the watchhands branch. No AI label (his standing rule).
+
+**Notes from the second video, The Perfect Pair (Dec 31, 2026)**
+- He asked for a more 3D background and piano, saw a real-3D preview, and said to go back to the old animation style. Keep the flat ink-outlined look above.
+- `songs/perfect-pair/` is the same style with a chill, comfy theme (two cats, 6 cozy scenes, heart gloves, 1:30). Start from it for calm songs.
+- If he sends a Falling Note VIDEO instead of a zip: `ext.py` scans the tiles and `notes.py` turns them into notes; then line them up with the sound.

@@ -211,4 +211,4 @@ Each level: say who and where you are now, what you gained, what it cost, then e
 Deadpan: funny pictures, serious voice. Example: `kit/pov101/newyear/story-v2.txt`.
 
 ## WATCH THE HANDS (TikTok piano channel, look locked by the user on 2026-12-31)
-Every video uses `kit/watchhands/` exactly: read its README.md first. Only the song and its theme change.
+Every video uses `kit/watchhands/` exactly: read its README.md first. Look: neon blue/red tiles, real 3D human hands in blue and red sleeves, sunset clouds (from The Perfect Pair). Only the song, title and timings change. `old-style-1/` is the retired glove look, do not use it.

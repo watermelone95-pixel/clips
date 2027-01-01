@@ -1,0 +1,9 @@
+hands/node_modules/
+hands/out/
+hands/frames.json
+hands/off.json
+__pycache__/
+*.mp4
+*.wav
+still.jpg
+full.jpg

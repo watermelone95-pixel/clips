@@ -1,0 +1,31 @@
+h1|This goose has robbed eleven banks.
+h2|Every cop in the city is scared of him.
+h3|So tonight, they sent you.
+L1|Level one. The Cadet.
+1a|You take the driving test. You hit every cone.
+1b|They give you a badge anyway. It's a sticker.
+L2|Level two. Patrol Officer.
+2a|You pull over a speeding car. It's the goose.
+2b|He writes you a ticket.
+2c|Then he leaves... in your police car.
+L3|Level three. The Detective.
+3a|You follow the red string for six days.
+3b|It's tied to your own shoe.
+3c|And the goose is eating the evidence.
+L4|Level four. The Sergeant.
+4a|You lead a squad. Two are asleep. One is a mop.
+4b|You kick down the door.
+4c|Wrong house. Happy birthday, Grandma.
+L5|Level five. The Captain.
+5a|They give you a helicopter. Nobody asks if you can fly.
+5b|You corner him on a roof. You jump.
+5c|He jumps too. But he has wings.
+L6|Level six. The Chief.
+6a|Your office door opens. It's the goose.
+6b|He gives back all the money. And slides you one piece of paper.
+6x|You read it. And your jaw hits the floor.
+6c|It's a job application.
+6d|He never wanted the money. He just wanted to be a cop.
+6e|So you hire him.
+6f|One year later, he's the Chief.
+6g|And you? You hit every cone.
